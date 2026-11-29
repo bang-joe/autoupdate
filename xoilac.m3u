@@ -1,90 +1,44 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"
 
 ########################################################
-## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
-########################################################
-
-#EXTINF:-1 tvg-id="23xmvkhy3k95qg8_srv1" tvg-name="Palmeiras vs Estudiantes LP" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh993q82w/image/small" group-title="LIVE | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Palmeiras vs Estudiantes LP (LIVE) (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel10.m3u8
-
-#EXTINF:-1 tvg-id="23xmvkhy3k95qg8_srv2" tvg-name="Palmeiras vs Estudiantes LP" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh993q82w/image/small" group-title="LIVE | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Palmeiras vs Estudiantes LP (LIVE) (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-10.flv?auth_key=3000001795900129-0-0-e112286d1b71445851a408f840572d6b
-
-#EXTINF:-1 tvg-id="y0or5jh8y3jdqwz_srv1" tvg-name="Vitoria Guimaraes vs Estrela Amadora" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kdj2ryoh021q1zp/image/small" group-title="LIVE | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",Vitoria Guimaraes vs Estrela Amadora (LIVE) (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel9.m3u8
-
-#EXTINF:-1 tvg-id="y0or5jh8y3jdqwz_srv2" tvg-name="Vitoria Guimaraes vs Estrela Amadora" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kdj2ryoh021q1zp/image/small" group-title="LIVE | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",Vitoria Guimaraes vs Estrela Amadora (LIVE) (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-9.flv?auth_key=3000001795900132-0-0-49e167e3d33d54119e2cb36c6f561518
-
-########################################################
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="23xmvkh6z351qg8_srv1" tvg-name="Inter Milan vs Genoa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghzl2moep/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 02:45 WIB] Inter Milan vs Genoa (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
-
-#EXTINF:-1 tvg-id="23xmvkh6z351qg8_srv2" tvg-name="Inter Milan vs Genoa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghzl2moep/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 02:45 WIB] Inter Milan vs Genoa (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-11.m3u8?auth_key=3000001795900123-0-0-8736bbc8f7b63a5aec42fd0a823d625a
-
-#EXTINF:-1 tvg-id="l5ergph4jezxr8k_srv1" tvg-name="OGC Nice vs Troyes" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7h5oeqdyj/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 02:45 WIB] OGC Nice vs Troyes (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
-
-#EXTINF:-1 tvg-id="l5ergph4jezxr8k_srv2" tvg-name="OGC Nice vs Troyes" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7h5oeqdyj/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 02:45 WIB] OGC Nice vs Troyes (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-24.m3u8?auth_key=3000001795900123-0-0-f319071ebdae71deea6f1ffdf71d1cf1
-
-#EXTINF:-1 tvg-id="jw2r09hkdjezrz8_srv1" tvg-name="PSG vs Lorient" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 02:45 WIB] PSG vs Lorient (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
-
-#EXTINF:-1 tvg-id="jw2r09hkdjezrz8_srv2" tvg-name="PSG vs Lorient" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 02:45 WIB] PSG vs Lorient (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-15.m3u8?auth_key=3000001795900124-0-0-bbd187552e57d560dcced3b840845e5e
-
-#EXTINF:-1 tvg-id="318q66hxd493qo9_srv1" tvg-name="Le Havre FC vs Strasbourg" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1hnj7mojx/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 02:45 WIB] Le Havre FC vs Strasbourg (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
-
-#EXTINF:-1 tvg-id="318q66hxd493qo9_srv2" tvg-name="Le Havre FC vs Strasbourg" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1hnj7mojx/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 02:45 WIB] Le Havre FC vs Strasbourg (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-21.m3u8?auth_key=3000001795900126-0-0-4e5a7f58329576006bc481990fb70e93
-
-#EXTINF:-1 tvg-id="dn1m1ghld35dmoe_srv1" tvg-name="Le Mans vs LOSC Lille" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnho4jm7vx/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 02:45 WIB] Le Mans vs LOSC Lille (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel20.m3u8
-
-#EXTINF:-1 tvg-id="dn1m1ghld35dmoe_srv2" tvg-name="Le Mans vs LOSC Lille" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnho4jm7vx/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 02:45 WIB] Le Mans vs LOSC Lille (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-20.m3u8?auth_key=3000001795900127-0-0-b76f58bafba81e9c913dc7367a8f1a00
-
-#EXTINF:-1 tvg-id="ednm9whw4e0jryo_srv1" tvg-name="Real Madrid vs Alavés" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h111q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 03:00 WIB] Real Madrid vs Alavés (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="ednm9whw4e0jryo_srv2" tvg-name="Real Madrid vs Alavés" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h111q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 03:00 WIB] Real Madrid vs Alavés (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001795900125-0-0-89accb9460b20fcd253cc7576523bef1
-
-#EXTINF:-1 tvg-id="ednm9whw4e0jryo_srv3" tvg-name="Real Madrid vs Alavés" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h111q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 03:00 WIB] Real Madrid vs Alavés (Server 3)
-https://live2.streamhaulcdn.com/livecdn/channel-12.m3u8?auth_key=3000001795900125-0-0-bdfb92e0a26c2076498022897dc331c1
-
-#EXTINF:-1 tvg-id="ednm9whw4e0jryo_srv4" tvg-name="Real Madrid vs Alavés" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h111q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 03:00 WIB] Real Madrid vs Alavés (Server 4)
-https://live1.quickscoreboardz.com/live/channel12.m3u8?wsSecret=d4848daf28865723411f26f391bce2ba&wsABSTime=1795943325
-
-#EXTINF:-1 tvg-id="2y8m4zh5d4zeql0_srv1" tvg-name="SC Cambuur vs Sparta Rotterdam" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzghegzq82w/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 03:00 WIB] SC Cambuur vs Sparta Rotterdam (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
-
-#EXTINF:-1 tvg-id="2y8m4zh5d4zeql0_srv2" tvg-name="SC Cambuur vs Sparta Rotterdam" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzghegzq82w/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 03:00 WIB] SC Cambuur vs Sparta Rotterdam (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-17.m3u8?auth_key=3000001795900131-0-0-abddc7b7f204c312811f277d06f03177
-
 #EXTINF:-1 tvg-id="23xmvkh67zj1qg8" tvg-name="Persipura Jayapura vs PSBS Biak" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h8x9yq86p/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 13:30 WIB] Persipura Jayapura vs PSBS Biak
-https://live1.quickscoreboardz.com/live/channel30.m3u8?wsSecret=a9628fac22e3da44052bffafa00a05a1&wsABSTime=1795943334
+https://live1.quickscoreboardz.com/live/channel30.m3u8?wsSecret=1d4752c94fafce0399e38b383b3abedd&wsABSTime=1795960826
 
 #EXTINF:-1 tvg-id="2y8m4zh5ky80ql0_srv1" tvg-name="Arema FC vs Persebaya" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 15:30 WIB] Arema FC vs Persebaya (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
 
 #EXTINF:-1 tvg-id="2y8m4zh5ky80ql0_srv2" tvg-name="Arema FC vs Persebaya" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 15:30 WIB] Arema FC vs Persebaya (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-11.m3u8?auth_key=3000001795900135-0-0-41cbfe663811fc34754d820ee0bb527c
+https://live2.streamhaulcdn.com/livecdn/channel-11.m3u8?auth_key=3000001795917626-0-0-4467987ad52a194be6231344be26f510
 
 #EXTINF:-1 tvg-id="8yomo4h1dlv7q0j_srv1" tvg-name="Persita vs Persib Bandung" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh137nm7vx/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 15:30 WIB] Persita vs Persib Bandung (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
 
 #EXTINF:-1 tvg-id="8yomo4h1dlv7q0j_srv2" tvg-name="Persita vs Persib Bandung" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh137nm7vx/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 15:30 WIB] Persita vs Persib Bandung (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-12.m3u8?auth_key=3000001795900136-0-0-5e2c0ad3bc25b974b0bb728572c4a3fc
+https://live2.streamhaulcdn.com/livecdn/channel-12.m3u8?auth_key=3000001795917627-0-0-cd3e4a588e906066d24c75c2bcd7ef1d
 
 #EXTINF:-1 tvg-id="jw2r09hk8d3nrz8" tvg-name="PSIS Semarang vs PSGC Ciamis" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghg26jr6od/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 15:30 WIB] PSIS Semarang vs PSGC Ciamis
-https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=f931327cc544721a3b5e9125c342346f&wsABSTime=1795943336
+https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=6c637591f11d8a91d52a38e091b897f1&wsABSTime=1795960828
 
-#EXTINF:-1 tvg-id="k82rekhgd410rep" tvg-name="Nottingham Forest vs Brighton" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdx6ql07/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 00:30 WIB] Nottingham Forest vs Brighton
-https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001795900133-0-0-44ac923510e4711a271a28194724bf29
+#EXTINF:-1 tvg-id="8yomo4h1j50jq0j_srv1" tvg-name="ADO Den Haag vs FC Utrecht" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8gh6v9r6od/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 18:15 WIB] ADO Den Haag vs FC Utrecht (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
+
+#EXTINF:-1 tvg-id="8yomo4h1j50jq0j_srv2" tvg-name="ADO Den Haag vs FC Utrecht" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8gh6v9r6od/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 18:15 WIB] ADO Den Haag vs FC Utrecht (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-6.m3u8?auth_key=3000001795917628-0-0-c9265e390a351a86163941a9af7c365c
+
+#EXTINF:-1 tvg-id="4wyrn4h618kvq86_srv1" tvg-name="Udinese vs Fiorentina" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkgryk0/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 18:30 WIB] Udinese vs Fiorentina (Server 1)
+https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=3ead947e3e24f07e2faff7bbf49104f7&wsABSTime=1795960824
+
+#EXTINF:-1 tvg-id="4wyrn4h618kvq86_srv2" tvg-name="Udinese vs Fiorentina" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkgryk0/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 18:30 WIB] Udinese vs Fiorentina (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-5.m3u8?auth_key=3000001795917624-0-0-8395063350d61e45b8b37aea7a7ceb62
+
+#EXTINF:-1 tvg-id="4wyrn4h618kvq86_srv3" tvg-name="Udinese vs Fiorentina" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkgryk0/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 18:30 WIB] Udinese vs Fiorentina (Server 3)
+https://live2.streamhaulcdn.com/livecdn/channel-2.m3u8?auth_key=3000001795917624-0-0-2b7ec52542723e51a90364a9633c73e1
+
+#EXTINF:-1 tvg-id="4wyrn4h618kvq86_srv4" tvg-name="Udinese vs Fiorentina" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkgryk0/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[29/11 18:30 WIB] Udinese vs Fiorentina (Server 4)
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
+
+#EXTINF:-1 tvg-id="zp5rzghge91xq82" tvg-name="Leeds United vs Ipswich Town" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 22:00 WIB] Leeds United vs Ipswich Town
+https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001795917625-0-0-9e233e4140c3134981fbf70a63b2e4d8
