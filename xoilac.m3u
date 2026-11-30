@@ -4,42 +4,69 @@
 ## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
 ########################################################
 
-#EXTINF:-1 tvg-id="dj2ryohl83pgq1z" tvg-name="Persiku Kudus vs PSMS Medan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1hxynmojx/image/small" group-title="LIVE | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",Persiku Kudus vs PSMS Medan (LIVE)
+#EXTINF:-1 tvg-id="k82rekh29vdgrep" tvg-name="Waterhouse FC vs Molynes United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4y2omoep/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Waterhouse FC vs Molynes United (LIVE)
 https://live2.jorvakstreamcache.com/live/channel16.m3u8
 
 ########################################################
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="4wyrn4h6j6keq86" tvg-name="Kenya Police FC vs Muranga" tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkhdx2yqg8n/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 17:30 WIB] Kenya Police FC vs Muranga
-https://live2.jorvakstreamcache.com/live/channel16.m3u8
+#EXTINF:-1 tvg-id="dn1m1gh9e4dxmoe" tvg-name="Arnett Gardens vs Chapelton" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h31n8mojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 08:00 WIB] Arnett Gardens vs Chapelton
+https://live1.quickscoreboardz.com/live/channel38.m3u8?wsSecret=6c574aa2dda92600bf8007baeec1db44&wsABSTime=1796121947
 
-#EXTINF:-1 tvg-id="2y8m4zh5ld7zql0" tvg-name="Putra Sinar Giri vs Semen Padang" tvg-logo="https://imgts.sportpulseapiz.com/football/team/ednm9whzyd4ryox/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:00 WIB] Putra Sinar Giri vs Semen Padang
-https://live2.jorvakstreamcache.com/live/channel16.m3u8
+#EXTINF:-1 tvg-id="dn1m1ghl5o2kmoe_srv1" tvg-name="Kashiwa Reysol vs Công An Hà Nội" tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhjv8qg8n/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] Kashiwa Reysol vs Công An Hà Nội (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
-#EXTINF:-1 tvg-id="3glrw7h4klewqdy" tvg-name="Welwalo Adigrat vs Ethiopia Nigd Bank" tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlh9j0gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:00 WIB] Welwalo Adigrat vs Ethiopia Nigd Bank
-https://live2.jorvakstreamcache.com/live/channel16.m3u8
+#EXTINF:-1 tvg-id="dn1m1ghl5o2kmoe_srv2" tvg-name="Kashiwa Reysol vs Công An Hà Nội" tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhjv8qg8n/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] Kashiwa Reysol vs Công An Hà Nội (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796078748-0-0-51f55665cf10be9484481e7e2b1d76ed
 
-#EXTINF:-1 tvg-id="l5ergph4z49vr8k" tvg-name="Mara Sugar FC vs Kakamega Homeboyz" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnhxl3nm7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:00 WIB] Mara Sugar FC vs Kakamega Homeboyz
-https://live1.quickscoreboardz.com/live/channel34.m3u8?wsSecret=697403186e07187e2ef26073c9431a12&wsABSTime=1796073760
+#EXTINF:-1 tvg-id="dn1m1ghl5o2kmoe_srv3" tvg-name="Kashiwa Reysol vs Công An Hà Nội" tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhjv8qg8n/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] Kashiwa Reysol vs Công An Hà Nội (Server 3)
+https://live2.streamhaulcdn.com/livecdn/channel-24.m3u8?auth_key=3000001796078748-0-0-40177bab06e1a39382825320a6dce5b6
 
-#EXTINF:-1 tvg-id="3glrw7h41w8oqdy" tvg-name="Umm Maghd CSSC vs Al Hilal SC Al Managil" tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllhdk15qvy9/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 20:00 WIB] Umm Maghd CSSC vs Al Hilal SC Al Managil
-https://live1.quickscoreboardz.com/live/channel36.m3u8?wsSecret=ea26e63a3c3c858ffd2c6e1da1703d19&wsABSTime=1796073762
+#EXTINF:-1 tvg-id="dn1m1ghl5o2kmoe_srv4" tvg-name="Kashiwa Reysol vs Công An Hà Nội" tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhjv8qg8n/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] Kashiwa Reysol vs Công An Hà Nội (Server 4)
+https://live1.quickscoreboardz.com/live/channel24.m3u8?wsSecret=440cd47db6a8b9b0069dec8db2443443&wsABSTime=1796121948
 
-#EXTINF:-1 tvg-id="dn1m1ghld463moe_srv1" tvg-name="Lecce vs Atalanta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 00:30 WIB] Lecce vs Atalanta (Server 1)
-https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=1f47c1d8325436e9da5609314e7480d2&wsABSTime=1796073757
+#EXTINF:-1 tvg-id="dj2ryohlwd4lq1z_srv1" tvg-name="Pohang Steelers vs Shanghai Port" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hp0oqo9j/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] Pohang Steelers vs Shanghai Port (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 
-#EXTINF:-1 tvg-id="dn1m1ghld463moe_srv2" tvg-name="Lecce vs Atalanta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 00:30 WIB] Lecce vs Atalanta (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-2.m3u8?auth_key=3000001796030557-0-0-25ad50cd12ca1716f355bf398f8067f8
+#EXTINF:-1 tvg-id="dj2ryohlwd4lq1z_srv2" tvg-name="Pohang Steelers vs Shanghai Port" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hp0oqo9j/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] Pohang Steelers vs Shanghai Port (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-15.m3u8?auth_key=3000001796078749-0-0-e4bacc0367dec29093a99d3a990818b9
 
-#EXTINF:-1 tvg-id="dn1m1ghld463moe_srv3" tvg-name="Lecce vs Atalanta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 00:30 WIB] Lecce vs Atalanta (Server 3)
-https://live2.streamhaulcdn.com/livecdn/channel-24.m3u8?auth_key=3000001796030558-0-0-bf53a768db99b7c6235c6d29eb290c00
+#EXTINF:-1 tvg-id="dj2ryohlwdelq1z_srv1" tvg-name="Vissel Kobe vs Newcastle Jets" tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nhd7kmd7o/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] Vissel Kobe vs Newcastle Jets (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
 
-#EXTINF:-1 tvg-id="dn1m1ghld463moe_srv4" tvg-name="Lecce vs Atalanta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 00:30 WIB] Lecce vs Atalanta (Server 4)
-https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
+#EXTINF:-1 tvg-id="dj2ryohlwdelq1z_srv2" tvg-name="Vissel Kobe vs Newcastle Jets" tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nhd7kmd7o/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] Vissel Kobe vs Newcastle Jets (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796078750-0-0-060a599a35cfeb61b43e399d4c699998
 
-#EXTINF:-1 tvg-id="dn1m1ghld463moe_srv5" tvg-name="Lecce vs Atalanta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 00:30 WIB] Lecce vs Atalanta (Server 5)
-https://live2.streamhaulcdn.com/livecdn/channel-2.m3u8?auth_key=3000001796030558-0-0-810b9bc47cf2e4ca2aac15e0fb0f1377
+#EXTINF:-1 tvg-id="965mkyhkjgoer1g_srv1" tvg-name="Beijing Guoan vs Ratchaburi" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9whlxkryox/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 19:15 WIB] Beijing Guoan vs Ratchaburi (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
 
-#EXTINF:-1 tvg-id="23xmvkh6e10dqg8" tvg-name="Real Betis vs Como" tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhz9nqg8n/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[10/12 00:45 WIB] Real Betis vs Como
-https://live2.jorvakstreamcache.com/live/channel16.m3u8
+#EXTINF:-1 tvg-id="965mkyhkjgoer1g_srv2" tvg-name="Beijing Guoan vs Ratchaburi" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9whlxkryox/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 19:15 WIB] Beijing Guoan vs Ratchaburi (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-2.m3u8?auth_key=3000001796078750-0-0-8c82e4274c6334f854511904f71bbcb9
+
+#EXTINF:-1 tvg-id="jw2r09hkep66rz8_srv1" tvg-name="Johor Darul Takzim vs Daejeon Hana Citizen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h3v19mojx/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 19:15 WIB] Johor Darul Takzim vs Daejeon Hana Citizen (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
+
+#EXTINF:-1 tvg-id="jw2r09hkep66rz8_srv2" tvg-name="Johor Darul Takzim vs Daejeon Hana Citizen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h3v19mojx/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 19:15 WIB] Johor Darul Takzim vs Daejeon Hana Citizen (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-6.m3u8?auth_key=3000001796078751-0-0-60d29d8706dc829de609063a6bbe9967
+
+#EXTINF:-1 tvg-id="l5ergph4z588r8k_srv1" tvg-name="Buriram United vs Kyoto Sanga" tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7hwjvyqdyj/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 19:15 WIB] Buriram United vs Kyoto Sanga (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
+
+#EXTINF:-1 tvg-id="l5ergph4z588r8k_srv2" tvg-name="Buriram United vs Kyoto Sanga" tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7hwjvyqdyj/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 19:15 WIB] Buriram United vs Kyoto Sanga (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-11.m3u8?auth_key=3000001796078751-0-0-d0072ce432e362684f2debe239d15675
+
+#EXTINF:-1 tvg-id="l7oqdehjngnwr51_srv1" tvg-name="Nữ Papua New Guinea vs Nữ Đài Loan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h8l61q86p/image/small" group-title="UPCOMING | FIFA World Cup" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 21:00 WIB] Nữ Papua New Guinea vs Nữ Đài Loan (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel9.m3u8
+
+#EXTINF:-1 tvg-id="l7oqdehjngnwr51_srv2" tvg-name="Nữ Papua New Guinea vs Nữ Đài Loan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h8l61q86p/image/small" group-title="UPCOMING | FIFA World Cup" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 21:00 WIB] Nữ Papua New Guinea vs Nữ Đài Loan (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-9.m3u8?auth_key=3000001796078752-0-0-ca38ba0791fb4f88dc33855dc97c537e
+
+#EXTINF:-1 tvg-id="dj2ryoh7klkoq1z_srv1" tvg-name="Nữ Uzbekistan vs Nữ Ghana" tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh3d53ql07/image/small" group-title="UPCOMING | FIFA World Cup" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 23:30 WIB] Nữ Uzbekistan vs Nữ Ghana (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel13.m3u8
+
+#EXTINF:-1 tvg-id="dj2ryoh7klkoq1z_srv2" tvg-name="Nữ Uzbekistan vs Nữ Ghana" tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh3d53ql07/image/small" group-title="UPCOMING | FIFA World Cup" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 23:30 WIB] Nữ Uzbekistan vs Nữ Ghana (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-13.m3u8?auth_key=3000001796078753-0-0-751d3b0f47e6af4293900ce02815e6da
+
+#EXTINF:-1 tvg-id="4wyrn4h6jponq86" tvg-name="LASK Linz vs Fenerbahce" tvg-logo="https://imgts.sportpulseapiz.com/football/team/ednm9whkkd0ryox/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[10/12 03:00 WIB] LASK Linz vs Fenerbahce
+https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796078748-0-0-51f55665cf10be9484481e7e2b1d76ed
