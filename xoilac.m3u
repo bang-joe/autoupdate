@@ -1,26 +1,45 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"
 
 ########################################################
+## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
+########################################################
+
+#EXTINF:-1 tvg-id="dj2ryohl83pgq1z" tvg-name="Persiku Kudus vs PSMS Medan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1hxynmojx/image/small" group-title="LIVE | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",Persiku Kudus vs PSMS Medan (LIVE)
+https://live2.jorvakstreamcache.com/live/channel16.m3u8
+
+########################################################
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="dj2ryohl83pgq1z" tvg-name="Persiku Kudus vs PSMS Medan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1hxynmojx/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 15:30 WIB] Persiku Kudus vs PSMS Medan
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=7e1038fffd455fb8385722e4fcee4cbc&wsABSTime=1796043436
+#EXTINF:-1 tvg-id="4wyrn4h6j6keq86" tvg-name="Kenya Police FC vs Muranga" tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkhdx2yqg8n/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 17:30 WIB] Kenya Police FC vs Muranga
+https://live2.jorvakstreamcache.com/live/channel16.m3u8
 
 #EXTINF:-1 tvg-id="2y8m4zh5ld7zql0" tvg-name="Putra Sinar Giri vs Semen Padang" tvg-logo="https://imgts.sportpulseapiz.com/football/team/ednm9whzyd4ryox/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:00 WIB] Putra Sinar Giri vs Semen Padang
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=b5c17d7459dde5366bf915a194023ee6&wsABSTime=1796043436
+https://live2.jorvakstreamcache.com/live/channel16.m3u8
 
 #EXTINF:-1 tvg-id="3glrw7h4klewqdy" tvg-name="Welwalo Adigrat vs Ethiopia Nigd Bank" tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlh9j0gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:00 WIB] Welwalo Adigrat vs Ethiopia Nigd Bank
-https://live1.quickscoreboardz.com/live/channel9.m3u8?wsSecret=24fd43bc6e17f0d106fc727d58afc73b&wsABSTime=1796043437
+https://live2.jorvakstreamcache.com/live/channel16.m3u8
+
+#EXTINF:-1 tvg-id="l5ergph4z49vr8k" tvg-name="Mara Sugar FC vs Kakamega Homeboyz" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnhxl3nm7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:00 WIB] Mara Sugar FC vs Kakamega Homeboyz
+https://live1.quickscoreboardz.com/live/channel34.m3u8?wsSecret=697403186e07187e2ef26073c9431a12&wsABSTime=1796073760
+
+#EXTINF:-1 tvg-id="3glrw7h41w8oqdy" tvg-name="Umm Maghd CSSC vs Al Hilal SC Al Managil" tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllhdk15qvy9/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 20:00 WIB] Umm Maghd CSSC vs Al Hilal SC Al Managil
+https://live1.quickscoreboardz.com/live/channel36.m3u8?wsSecret=ea26e63a3c3c858ffd2c6e1da1703d19&wsABSTime=1796073762
 
 #EXTINF:-1 tvg-id="dn1m1ghld463moe_srv1" tvg-name="Lecce vs Atalanta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 00:30 WIB] Lecce vs Atalanta (Server 1)
-https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=5a47ade09748578458a3c335d2836798&wsABSTime=1796043435
+https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=1f47c1d8325436e9da5609314e7480d2&wsABSTime=1796073757
 
 #EXTINF:-1 tvg-id="dn1m1ghld463moe_srv2" tvg-name="Lecce vs Atalanta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 00:30 WIB] Lecce vs Atalanta (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-2.m3u8?auth_key=3000001796000235-0-0-0d274f12985fa0e35184f3943cc2ee0c
+https://live2.streamhaulcdn.com/livecdn/channel-2.m3u8?auth_key=3000001796030557-0-0-25ad50cd12ca1716f355bf398f8067f8
 
 #EXTINF:-1 tvg-id="dn1m1ghld463moe_srv3" tvg-name="Lecce vs Atalanta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 00:30 WIB] Lecce vs Atalanta (Server 3)
-https://live2.streamhaulcdn.com/livecdn/channel-24.m3u8?auth_key=3000001796000235-0-0-20faf9017a35fc283c96bd417ce3c09e
+https://live2.streamhaulcdn.com/livecdn/channel-24.m3u8?auth_key=3000001796030558-0-0-bf53a768db99b7c6235c6d29eb290c00
 
 #EXTINF:-1 tvg-id="dn1m1ghld463moe_srv4" tvg-name="Lecce vs Atalanta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 00:30 WIB] Lecce vs Atalanta (Server 4)
 https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
+
+#EXTINF:-1 tvg-id="dn1m1ghld463moe_srv5" tvg-name="Lecce vs Atalanta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 00:30 WIB] Lecce vs Atalanta (Server 5)
+https://live2.streamhaulcdn.com/livecdn/channel-2.m3u8?auth_key=3000001796030558-0-0-810b9bc47cf2e4ca2aac15e0fb0f1377
+
+#EXTINF:-1 tvg-id="23xmvkh6e10dqg8" tvg-name="Real Betis vs Como" tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhz9nqg8n/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[10/12 00:45 WIB] Real Betis vs Como
+https://live2.jorvakstreamcache.com/live/channel16.m3u8
