@@ -1,30 +1,71 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"
 
 ########################################################
-## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
-########################################################
-
-#EXTINF:-1 tvg-id="4jwq2ghgk4xjm0v" tvg-name="Nữ Indonesia vs Nữ Bhutan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hev3rz84/image/small" group-title="LIVE | Timnas Putri Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",Nữ Indonesia vs Nữ Bhutan (LIVE)
-https://live2.jorvakstreamcache.com/live/channel16.m3u8
-
-########################################################
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="6ypq3nhv24npmd7" tvg-name="Jeonbuk Hyundai vs Gamba Osaka" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd42repz/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/12 17:00 WIB] Jeonbuk Hyundai vs Gamba Osaka
-https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796202786-0-0-65d0eb3fd2473fc5ac976353048037c3
+#EXTINF:-1 tvg-id="2y8m4zh524zxql0_srv1" tvg-name="Shanghai Shenhua vs Svay Rieng FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hjjnq0j6/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/12 17:00 WIB] Shanghai Shenhua vs Svay Rieng FC (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 
-#EXTINF:-1 tvg-id="3glrw7hnxlynqdy" tvg-name="Thể Công Viettel vs Persib Bandung" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dj2ryohy553q1zp/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/12 17:00 WIB] Thể Công Viettel vs Persib Bandung
-https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796202787-0-0-cf61446e156616a4b218a55c88b78f6c
+#EXTINF:-1 tvg-id="2y8m4zh524zxql0_srv2" tvg-name="Shanghai Shenhua vs Svay Rieng FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hjjnq0j6/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/12 17:00 WIB] Shanghai Shenhua vs Svay Rieng FC (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-15.m3u8?auth_key=3000001796297625-0-0-4fec8fc604b10a2c0767e29a049e1930
 
-#EXTINF:-1 tvg-id="8yomo4h1w5v0q0j" tvg-name="Seoul FC vs Melbourne Victory" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phd18m2wd/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/12 17:00 WIB] Seoul FC vs Melbourne Victory
-https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796202788-0-0-a1d90ff6c47340428e4076dcc0776528
+#EXTINF:-1 tvg-id="k82rekhg583vrep_srv1" tvg-name="Lion City vs Tai Po" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph9nzr8k0/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/12 17:00 WIB] Lion City vs Tai Po (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 
-#EXTINF:-1 tvg-id="ednm9whwjd2zryo" tvg-name="Port FC vs Kashima Antlers" tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyh7ykdr1ge/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/12 19:15 WIB] Port FC vs Kashima Antlers
-https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796202789-0-0-bbe59d8dacb1fa85ae866f9f7efc5efe
+#EXTINF:-1 tvg-id="k82rekhg583vrep_srv2" tvg-name="Lion City vs Tai Po" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph9nzr8k0/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/12 17:00 WIB] Lion City vs Tai Po (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-18.m3u8?auth_key=3000001796297625-0-0-59dbc3ec11aec02b6aaed6c22a72e0ae
 
-#EXTINF:-1 tvg-id="vjxm8ghe6x33r6o" tvg-name="Real Sociedad vs Real Madrid" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/12 01:00 WIB] Real Sociedad vs Real Madrid
-https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796202790-0-0-ed5b67ae94144d5757ff391b49f93201
+#EXTINF:-1 tvg-id="l7oqdehgveler51_srv1" tvg-name="Machida Zelvia vs Tampines Rovers" tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hoe05qo9j/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/12 17:00 WIB] Machida Zelvia vs Tampines Rovers (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
 
-#EXTINF:-1 tvg-id="y0or5jh8k1zwqwz" tvg-name="Barcelona vs RC Celta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Barcelona vs RC Celta
-https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796202788-0-0-a1d90ff6c47340428e4076dcc0776528
+#EXTINF:-1 tvg-id="l7oqdehgveler51_srv2" tvg-name="Machida Zelvia vs Tampines Rovers" tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hoe05qo9j/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/12 17:00 WIB] Machida Zelvia vs Tampines Rovers (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-19.m3u8?auth_key=3000001796297626-0-0-e080c01797e93931bb060eeb646f130f
+
+#EXTINF:-1 tvg-id="n54qllhnlk8yqvy_srv1" tvg-name="Adelaide United vs BG Pathum United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4nvdmoep/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/12 17:00 WIB] Adelaide United vs BG Pathum United (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
+
+#EXTINF:-1 tvg-id="n54qllhnlk8yqvy_srv2" tvg-name="Adelaide United vs BG Pathum United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4nvdmoep/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/12 17:00 WIB] Adelaide United vs BG Pathum United (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-11.m3u8?auth_key=3000001796297626-0-0-54b12eaf54eb85ab8ff69f43a5cb7642
+
+#EXTINF:-1 tvg-id="318q66hx97k0qo9_srv1" tvg-name="Phnom Penh Crown vs Gangwon FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh3egxql07/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/12 19:15 WIB] Phnom Penh Crown vs Gangwon FC (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="318q66hx97k0qo9_srv2" tvg-name="Phnom Penh Crown vs Gangwon FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh3egxql07/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/12 19:15 WIB] Phnom Penh Crown vs Gangwon FC (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796297626-0-0-1dfe2710250936370c1e6db1786cdd56
+
+#EXTINF:-1 tvg-id="dn1m1ghl5474moe" tvg-name="Middlesbrough U21 vs Monaco B" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh5ge9md7o/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 02:00 WIB] Middlesbrough U21 vs Monaco B
+https://live1.quickscoreboardz.com/live/channel17.m3u8?wsSecret=b030880e55b1ca8d85e960e080da5f72&wsABSTime=1796340827
+
+#EXTINF:-1 tvg-id="dn1m1ghldz3lmoe_srv1" tvg-name="Tottenham vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 03:00 WIB] Tottenham vs Fulham (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="dn1m1ghldz3lmoe_srv2" tvg-name="Tottenham vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 03:00 WIB] Tottenham vs Fulham (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796297627-0-0-4286a7d7daa2f50695dae69e2bc9e9b6
+
+#EXTINF:-1 tvg-id="dn1m1ghldz3lmoe_srv3" tvg-name="Tottenham vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 03:00 WIB] Tottenham vs Fulham (Server 3)
+https://live1.quickscoreboardz.com/live/channel18.m3u8?wsSecret=8f0f57368f0d94b7b0079439de1fcc4e&wsABSTime=1796340828
+
+#EXTINF:-1 tvg-id="dn1m1ghldz3lmoe_srv4" tvg-name="Tottenham vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 03:00 WIB] Tottenham vs Fulham (Server 4)
+https://live2.streamhaulcdn.com/livecdn/channel-18.m3u8?auth_key=3000001796297628-0-0-9d165293ea1d7e5dbab52da4a00f5590
+
+#EXTINF:-1 tvg-id="dn1m1ghldz3lmoe_srv5" tvg-name="Tottenham vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 03:00 WIB] Tottenham vs Fulham (Server 5)
+https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
+
+#EXTINF:-1 tvg-id="dn1m1ghldz3lmoe_srv6" tvg-name="Tottenham vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 03:00 WIB] Tottenham vs Fulham (Server 6)
+https://live2.streamhaulcdn.com/livecdn/channel-15.m3u8?auth_key=3000001796297628-0-0-d027e57d2ca54efdc2aac4c6f8cfa6fd
+
+#EXTINF:-1 tvg-id="6ypq3nhk50dxmd7" tvg-name="Portmore United vs Dunbeholden FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8gh4x9jr6od/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 08:00 WIB] Portmore United vs Dunbeholden FC
+https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=00e12507cd8d62a8f4d48dd67488719d&wsABSTime=1796340828
+
+#EXTINF:-1 tvg-id="3glrw7hnv2yyqdy" tvg-name="Persik Kediri vs Isenmulang Kalteng" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4h741nq0j6/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 15:30 WIB] Persik Kediri vs Isenmulang Kalteng
+https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796297629-0-0-91e5cf37a7a772f611838192b13bc02e
+
+#EXTINF:-1 tvg-id="pxwrxlhyk8j9ryk" tvg-name="Bali United vs PSM Makassar" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1ghe757moep/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 15:30 WIB] Bali United vs PSM Makassar
+https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796297629-0-0-91e5cf37a7a772f611838192b13bc02e
+
+#EXTINF:-1 tvg-id="l7oqdehjy4klr51" tvg-name="Mohammedan Dhaka vs Bangladesh Police" tvg-logo="https://imgts.sportpulseapiz.com/football/team/zp5rzghj1v9q82w/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 15:30 WIB] Mohammedan Dhaka vs Bangladesh Police
+https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=ab2e19015733f187e2ac8988e7fb528c&wsABSTime=1796340829
+
+#EXTINF:-1 tvg-id="8yomo4h1jvneq0j" tvg-name="Marseille vs OGC Nice" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hyl1rz84/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 02:45 WIB] Marseille vs OGC Nice
+https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796297627-0-0-4286a7d7daa2f50695dae69e2bc9e9b6
