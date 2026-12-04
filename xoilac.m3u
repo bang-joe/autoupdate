@@ -4,35 +4,71 @@
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="3glrw7hnv2yyqdy_srv1" tvg-name="Persik Kediri vs Isenmulang Kalteng" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4h741nq0j6/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 15:30 WIB] Persik Kediri vs Isenmulang Kalteng (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
+#EXTINF:-1 tvg-id="1l4rjnh9p3e2m7v_srv1" tvg-name="SC Telstar vs Groningen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhke5qwzv/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:00 WIB] SC Telstar vs Groningen (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
 
-#EXTINF:-1 tvg-id="3glrw7hnv2yyqdy_srv2" tvg-name="Persik Kediri vs Isenmulang Kalteng" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4h741nq0j6/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 15:30 WIB] Persik Kediri vs Isenmulang Kalteng (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-4.m3u8?auth_key=3000001796368998-0-0-a6d7cab737d07d6d00a7ca5afddbb626
+#EXTINF:-1 tvg-id="1l4rjnh9p3e2m7v_srv2" tvg-name="SC Telstar vs Groningen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhke5qwzv/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:00 WIB] SC Telstar vs Groningen (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-21.m3u8?auth_key=3000001796400620-0-0-8bb7906621e48298d44790a674516e14
 
-#EXTINF:-1 tvg-id="pxwrxlhyk8j9ryk_srv1" tvg-name="Bali United vs PSM Makassar" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1ghe757moep/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 15:30 WIB] Bali United vs PSM Makassar (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
+#EXTINF:-1 tvg-id="y39mp1h6nklemoj_srv1" tvg-name="Bayern Munich vs Paderborn 07" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:30 WIB] Bayern Munich vs Paderborn 07 (Server 1)
+https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=81a62f9a9d45eabcefe7bd613544c85f&wsABSTime=1796443817
 
-#EXTINF:-1 tvg-id="pxwrxlhyk8j9ryk_srv2" tvg-name="Bali United vs PSM Makassar" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1ghe757moep/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 15:30 WIB] Bali United vs PSM Makassar (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-6.m3u8?auth_key=3000001796368999-0-0-f95f95873d60137a01b18b79b3e82b03
+#EXTINF:-1 tvg-id="y39mp1h6nklemoj_srv2" tvg-name="Bayern Munich vs Paderborn 07" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:30 WIB] Bayern Munich vs Paderborn 07 (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796400617-0-0-ca5381c9882388bc7767c67d6bacc812
 
-#EXTINF:-1 tvg-id="l7oqdehjy4klr51" tvg-name="Mohammedan Dhaka vs Bangladesh Police" tvg-logo="https://imgts.sportpulseapiz.com/football/team/zp5rzghj1v9q82w/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 15:30 WIB] Mohammedan Dhaka vs Bangladesh Police
-https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=f927cd490f00baf5804a37f3a358a2c4&wsABSTime=1796412200
+#EXTINF:-1 tvg-id="y39mp1h6nklemoj_srv3" tvg-name="Bayern Munich vs Paderborn 07" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:30 WIB] Bayern Munich vs Paderborn 07 (Server 3)
+https://live2.streamhaulcdn.com/livecdn/channel-12.m3u8?auth_key=3000001796400617-0-0-72ab975dd459824dbb89a7a468c309ee
 
-#EXTINF:-1 tvg-id="vjxm8ghezd8pr6o_srv1" tvg-name="Dewa United FC vs Madura United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllh8z1pqvy9/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 19:00 WIB] Dewa United FC vs Madura United (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
-
-#EXTINF:-1 tvg-id="vjxm8ghezd8pr6o_srv2" tvg-name="Dewa United FC vs Madura United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllh8z1pqvy9/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 19:00 WIB] Dewa United FC vs Madura United (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-11.m3u8?auth_key=3000001796369002-0-0-2e87fe743ffb01b3e0fda9e4840a97c4
-
-#EXTINF:-1 tvg-id="x7lm7phj1ywpm2w_srv1" tvg-name="Bhayangkara Presisi vs Persija Jakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4hex4dq86p/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 19:00 WIB] Bhayangkara Presisi vs Persija Jakarta (Server 1)
+#EXTINF:-1 tvg-id="y39mp1h6nklemoj_srv4" tvg-name="Bayern Munich vs Paderborn 07" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:30 WIB] Bayern Munich vs Paderborn 07 (Server 4)
 https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
 
-#EXTINF:-1 tvg-id="x7lm7phj1ywpm2w_srv2" tvg-name="Bhayangkara Presisi vs Persija Jakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4hex4dq86p/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 19:00 WIB] Bhayangkara Presisi vs Persija Jakarta (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-12.m3u8?auth_key=3000001796369004-0-0-7573de201a822d130ff2194d8dbf88ac
+#EXTINF:-1 tvg-id="y39mp1h6nklemoj_srv5" tvg-name="Bayern Munich vs Paderborn 07" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:30 WIB] Bayern Munich vs Paderborn 07 (Server 5)
+https://live2.streamhaulcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796400618-0-0-e1772205b6d580e45c0087ebc6cdadba
 
-#EXTINF:-1 tvg-id="l5ergphk061or8k" tvg-name="Ethio Electric FC vs Wolaita Dicha" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jh4pppqwzv/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[04/12 19:30 WIB] Ethio Electric FC vs Wolaita Dicha
-https://live1.quickscoreboardz.com/live/channel9.m3u8?wsSecret=eafdb8f716d0c5ec33a73f16d07e0baf&wsABSTime=1796412204
+#EXTINF:-1 tvg-id="x7lm7phjdw49m2w_srv1" tvg-name="Toulouse FC vs PSG" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kdj2ryoh6k5q1zp/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:45 WIB] Toulouse FC vs PSG (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="x7lm7phjdw49m2w_srv2" tvg-name="Toulouse FC vs PSG" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kdj2ryoh6k5q1zp/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:45 WIB] Toulouse FC vs PSG (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796400618-0-0-5438f3fba48720d57555b2a72ccba2e6
+
+#EXTINF:-1 tvg-id="x7lm7phjdw49m2w_srv3" tvg-name="Toulouse FC vs PSG" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kdj2ryoh6k5q1zp/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:45 WIB] Toulouse FC vs PSG (Server 3)
+https://live2.streamhaulcdn.com/livecdn/channel-16.m3u8?auth_key=3000001796400618-0-0-95104b7e8976250047ec051d382838aa
+
+#EXTINF:-1 tvg-id="x7lm7phjdw49m2w_srv4" tvg-name="Toulouse FC vs PSG" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kdj2ryoh6k5q1zp/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:45 WIB] Toulouse FC vs PSG (Server 4)
+https://live1.quickscoreboardz.com/live/channel16.m3u8?wsSecret=6946cd4f6e817b58d663f3bd5db39cd2&wsABSTime=1796443818
+
+#EXTINF:-1 tvg-id="zp5rzghgejkkq82_srv1" tvg-name="Bologna vs AS Roma" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdw6ql07/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:45 WIB] Bologna vs AS Roma (Server 1)
+https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=75fc3c3338394a131b4c18678c8f98c2&wsABSTime=1796443819
+
+#EXTINF:-1 tvg-id="zp5rzghgejkkq82_srv2" tvg-name="Bologna vs AS Roma" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdw6ql07/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:45 WIB] Bologna vs AS Roma (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-6.m3u8?auth_key=3000001796400619-0-0-b2eed5e4dce38d1e257f94547a21f151
+
+#EXTINF:-1 tvg-id="zp5rzghgejkkq82_srv3" tvg-name="Bologna vs AS Roma" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdw6ql07/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:45 WIB] Bologna vs AS Roma (Server 3)
+https://live2.streamhaulcdn.com/livecdn/channel-24.m3u8?auth_key=3000001796400619-0-0-33ecc3294d8ebf3391bb4d17cac8332b
+
+#EXTINF:-1 tvg-id="zp5rzghgejkkq82_srv4" tvg-name="Bologna vs AS Roma" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdw6ql07/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 02:45 WIB] Bologna vs AS Roma (Server 4)
+https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
+
+#EXTINF:-1 tvg-id="pxwrxlhyovx5ryk_srv1" tvg-name="Alavés vs Espanyol" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph6lkr8k0/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 03:00 WIB] Alavés vs Espanyol (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
+
+#EXTINF:-1 tvg-id="pxwrxlhyovx5ryk_srv2" tvg-name="Alavés vs Espanyol" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph6lkr8k0/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 03:00 WIB] Alavés vs Espanyol (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-15.m3u8?auth_key=3000001796400621-0-0-64b533d9b7d5a3840e930e4a403b335b
+
+#EXTINF:-1 tvg-id="pxwrxlhyovx5ryk_srv3" tvg-name="Alavés vs Espanyol" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph6lkr8k0/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 03:00 WIB] Alavés vs Espanyol (Server 3)
+https://live2.streamhaulcdn.com/livecdn/channel-18.m3u8?auth_key=3000001796400621-0-0-19edf3fe32bef28355173ff2be7e8367
+
+#EXTINF:-1 tvg-id="pxwrxlhyovx5ryk_srv4" tvg-name="Alavés vs Espanyol" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph6lkr8k0/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 03:00 WIB] Alavés vs Espanyol (Server 4)
+https://live1.quickscoreboardz.com/live/channel18.m3u8?wsSecret=051bb2272108478901ca07b4bc1f95f2&wsABSTime=1796443821
+
+#EXTINF:-1 tvg-id="pxwrxlhyovx5ryk_srv5" tvg-name="Alavés vs Espanyol" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph6lkr8k0/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 03:00 WIB] Alavés vs Espanyol (Server 5)
+https://live2.streamhaulcdn.com/livecdn/channel-15.m3u8?auth_key=3000001796400622-0-0-1ee7ff904882942980a2ba4169eb203e
+
+#EXTINF:-1 tvg-id="k82rekhgpo69rep_srv1" tvg-name="Sporting CP vs Maritimo" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllhyydqvy9/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 03:15 WIB] Sporting CP vs Maritimo (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
+
+#EXTINF:-1 tvg-id="k82rekhgpo69rep_srv2" tvg-name="Sporting CP vs Maritimo" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllhyydqvy9/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 03:15 WIB] Sporting CP vs Maritimo (Server 2)
+https://live2.streamhaulcdn.com/livecdn/channel-14.m3u8?auth_key=3000001796400622-0-0-8a3171f22afbd758a90e7fd7c94604b3
 
 #EXTINF:-1 tvg-id="8yomo4h1wl60q0j" tvg-name="Viking vs Feyenoord" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghz8emoep/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 00:45 WIB] Viking vs Feyenoord
-https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796369001-0-0-026f256f3f92299715928b049c44fdde
+https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796400620-0-0-dfcf931b206b0d459b283cd9e0d7d46d
