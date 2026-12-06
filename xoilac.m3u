@@ -1,96 +1,47 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"
 
 ########################################################
-## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
-########################################################
-
-#EXTINF:-1 tvg-id="23xmvkh61kw1qg8" tvg-name="Sporting Braga vs FC Arouca" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8ghoojr6od/image/small" group-title="LIVE | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",Sporting Braga vs FC Arouca (LIVE)
-https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
-
-########################################################
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
-
-#EXTINF:-1 tvg-id="vjxm8gheo4z0r6o_srv1" tvg-name="Napoli vs Lecce" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzghvdoq82w/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 02:45 WIB] Napoli vs Lecce (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
-
-#EXTINF:-1 tvg-id="vjxm8gheo4z0r6o_srv2" tvg-name="Napoli vs Lecce" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzghvdoq82w/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 02:45 WIB] Napoli vs Lecce (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-12.m3u8?auth_key=3000001796506174-0-0-5fe147213f0707f1c2bf0eaf65c1ab80
-
-#EXTINF:-1 tvg-id="6ypq3nhvdwx0md7_srv1" tvg-name="AS Monaco vs Angers" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph6ner8k0/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 02:45 WIB] AS Monaco vs Angers (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
-
-#EXTINF:-1 tvg-id="6ypq3nhvdwx0md7_srv2" tvg-name="AS Monaco vs Angers" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph6ner8k0/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 02:45 WIB] AS Monaco vs Angers (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-14.m3u8?auth_key=3000001796506178-0-0-a608a4a0d701a9ecafc7173f13c2c48a
-
-#EXTINF:-1 tvg-id="dj2ryohl3gwwq1z_srv1" tvg-name="RC Lens vs Le Havre FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4jjryox/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 02:45 WIB] RC Lens vs Le Havre FC (Server 1)
-https://live1.quickscoreboardz.com/live/channel22.m3u8?wsSecret=2a4a0af819d2e7e66bc56d9970b70739&wsABSTime=1796549378
-
-#EXTINF:-1 tvg-id="dj2ryohl3gwwq1z_srv2" tvg-name="RC Lens vs Le Havre FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4jjryox/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 02:45 WIB] RC Lens vs Le Havre FC (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-22.m3u8?auth_key=3000001796506179-0-0-249e1045e8ece74449f04f48072132d1
-
-#EXTINF:-1 tvg-id="pxwrxlhywjd1ryk_srv1" tvg-name="Paris FC vs Le Mans" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9nvq82w/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 02:45 WIB] Paris FC vs Le Mans (Server 1)
-https://live1.quickscoreboardz.com/live/channel8.m3u8?wsSecret=ee00f4a0d9cc182f35af4773a7db47d2&wsABSTime=1796549379
-
-#EXTINF:-1 tvg-id="pxwrxlhywjd1ryk_srv2" tvg-name="Paris FC vs Le Mans" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9nvq82w/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 02:45 WIB] Paris FC vs Le Mans (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-8.m3u8?auth_key=3000001796506179-0-0-7e895d11ed7a16638ecba3d6e486b3c4
-
-#EXTINF:-1 tvg-id="vjxm8gheo8y8r6o_srv1" tvg-name="Strasbourg vs Lorient" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhd66ql07/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 02:45 WIB] Strasbourg vs Lorient (Server 1)
-https://live1.quickscoreboardz.com/live/channel13.m3u8?wsSecret=a81e556536c90a2fa4403355196e1282&wsABSTime=1796549380
-
-#EXTINF:-1 tvg-id="vjxm8gheo8y8r6o_srv2" tvg-name="Strasbourg vs Lorient" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhd66ql07/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 02:45 WIB] Strasbourg vs Lorient (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-13.m3u8?auth_key=3000001796506180-0-0-2f4e63779ce733bd735e815ae6677c88
-
-#EXTINF:-1 tvg-id="y0or5jh8k1zwqwz_srv1" tvg-name="Barcelona vs RC Celta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Barcelona vs RC Celta (Server 1)
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=3c991eb79e6be678c1f56d6e8aeab9dd&wsABSTime=1796549374
-
-#EXTINF:-1 tvg-id="y0or5jh8k1zwqwz_srv2" tvg-name="Barcelona vs RC Celta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Barcelona vs RC Celta (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796506174-0-0-44d0f3f710e72401661d628f19cdc0f0
-
-#EXTINF:-1 tvg-id="y0or5jh8k1zwqwz_srv3" tvg-name="Barcelona vs RC Celta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Barcelona vs RC Celta (Server 3)
-https://live2.streamhaulcdn.com/livecdn/channel-2.m3u8?auth_key=3000001796506174-0-0-ea6f72e9e08b2b7371abcdbccdb6433c
-
-#EXTINF:-1 tvg-id="y0or5jh8k1zwqwz_srv4" tvg-name="Barcelona vs RC Celta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Barcelona vs RC Celta (Server 4)
-https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
-
-#EXTINF:-1 tvg-id="y0or5jh8k1zwqwz_srv5" tvg-name="Barcelona vs RC Celta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Barcelona vs RC Celta (Server 5)
-https://live2.streamhaulcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796506175-0-0-914f35049060629ba5ba8313dadc3cc7
-
-#EXTINF:-1 tvg-id="6ypq3nhvdoljmd7_srv1" tvg-name="Brentford vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Brentford vs Manchester City (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="6ypq3nhvdoljmd7_srv2" tvg-name="Brentford vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Brentford vs Manchester City (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796506176-0-0-91aac142a173f69494c91a7a6db8fb36
-
-#EXTINF:-1 tvg-id="6ypq3nhvdoljmd7_srv3" tvg-name="Brentford vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Brentford vs Manchester City (Server 3)
-https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=b9fb8b1d0cb184b716f59ce6daa4075b&wsABSTime=1796549376
-
-#EXTINF:-1 tvg-id="6ypq3nhvdoljmd7_srv4" tvg-name="Brentford vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Brentford vs Manchester City (Server 4)
-https://live2.streamhaulcdn.com/livecdn/channel-15.m3u8?auth_key=3000001796506176-0-0-0a3fee9df4ae5fb967e26a68e71ec638
-
-#EXTINF:-1 tvg-id="6ypq3nhvdoljmd7_srv5" tvg-name="Brentford vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Brentford vs Manchester City (Server 5)
-https://live2.streamhaulcdn.com/livecdn/channel-3.m3u8?auth_key=3000001796506176-0-0-045a840bac624dbb03f5f2a211ec00cd
-
-#EXTINF:-1 tvg-id="6ypq3nhvdoljmd7_srv6" tvg-name="Brentford vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Brentford vs Manchester City (Server 6)
-https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
-
-#EXTINF:-1 tvg-id="6ypq3nhvdoljmd7_srv7" tvg-name="Brentford vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Brentford vs Manchester City (Server 7)
-https://live2.streamhaulcdn.com/livecdn/channel-15.m3u8?auth_key=3000001796506177-0-0-987161cb837d40c742590130778d7780
-
-#EXTINF:-1 tvg-id="23xmvkh6zgxxqg8_srv1" tvg-name="Fortuna Sittard vs PEC Zwolle" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh9y4r1ge/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Fortuna Sittard vs PEC Zwolle (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
-
-#EXTINF:-1 tvg-id="23xmvkh6zgxxqg8_srv2" tvg-name="Fortuna Sittard vs PEC Zwolle" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh9y4r1ge/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 03:00 WIB] Fortuna Sittard vs PEC Zwolle (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-18.m3u8?auth_key=3000001796506181-0-0-a402607b1d68c1e1ccde34499b3cb772
 
 #EXTINF:-1 tvg-id="zp5rzghglvpwq82_srv1" tvg-name="Persebaya vs Persib Bandung" tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekh931jrepz/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 15:30 WIB] Persebaya vs Persib Bandung (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
 
 #EXTINF:-1 tvg-id="zp5rzghglvpwq82_srv2" tvg-name="Persebaya vs Persib Bandung" tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekh931jrepz/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 15:30 WIB] Persebaya vs Persib Bandung (Server 2)
-https://live2.streamhaulcdn.com/livecdn/channel-24.m3u8?auth_key=3000001796506183-0-0-2eb86345c014efddbe90756a4ad1f0de
+https://live1920.myloventransitcdn.com/livecdn/channel-24.m3u8?auth_key=3000001796524488-0-0-fe00f106cb949c1be1c80bfe997bfcda
 
 #EXTINF:-1 tvg-id="y39mp1h678g3moj" tvg-name="Deltras Sidoarjo vs Persipura Jayapura" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphojn7r8k0/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 15:30 WIB] Deltras Sidoarjo vs Persipura Jayapura
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=fb34d93338ec2a87e2802ccb788148b8&wsABSTime=1796549384
+https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=a1e4a3ce2dbf727d7a0b731134d892b7&wsABSTime=1796567689
 
 #EXTINF:-1 tvg-id="pxwrxlhydwn7ryk" tvg-name="Semen Padang vs Persikad Depok" tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zhjzloql07/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 15:30 WIB] Semen Padang vs Persikad Depok
-https://live1.quickscoreboardz.com/live/channel7.m3u8?wsSecret=addf104d26b4855d70c297f4b2dc1054&wsABSTime=1796549385
+https://live1.quickscoreboardz.com/live/channel7.m3u8?wsSecret=016e25c1d9cb9195d4a620cad27c75f1&wsABSTime=1796567690
+
+#EXTINF:-1 tvg-id="n54qllhnykdjqvy_srv1" tvg-name="SC Heerenveen vs SC Cambuur" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9ygq82w/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 18:15 WIB] SC Heerenveen vs SC Cambuur (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
+
+#EXTINF:-1 tvg-id="n54qllhnykdjqvy_srv2" tvg-name="SC Heerenveen vs SC Cambuur" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9ygq82w/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 18:15 WIB] SC Heerenveen vs SC Cambuur (Server 2)
+https://live1920.myloventransitcdn.com/livecdn/channel-18.m3u8?auth_key=3000001796524490-0-0-f44e30375eb6e00ec2e12e0837f99683
+
+#EXTINF:-1 tvg-id="pxwrxlhywg6yryk_srv1" tvg-name="Genoa vs Torino" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhkkzqwzv/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 18:30 WIB] Genoa vs Torino (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="pxwrxlhywg6yryk_srv2" tvg-name="Genoa vs Torino" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhkkzqwzv/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 18:30 WIB] Genoa vs Torino (Server 2)
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796524487-0-0-608bb7812c06a16d65b927c3e7d50475
+
+#EXTINF:-1 tvg-id="pxwrxlhywg6yryk_srv3" tvg-name="Genoa vs Torino" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhkkzqwzv/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 18:30 WIB] Genoa vs Torino (Server 3)
+https://live1920.myloventransitcdn.com/livecdn/channel-4.m3u8?auth_key=3000001796524487-0-0-aefa584e4cdd2c5d57bdb258d68f5bc0
+
+#EXTINF:-1 tvg-id="pxwrxlhywg6yryk_srv4" tvg-name="Genoa vs Torino" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhkkzqwzv/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 18:30 WIB] Genoa vs Torino (Server 4)
+https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=53e36449adc21be988bab78085887529&wsABSTime=1796567687
+
+#EXTINF:-1 tvg-id="1l4rjnh9woxjm7v_srv1" tvg-name="PSS Sleman vs Persita" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergph3lnzr8k0/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 19:00 WIB] PSS Sleman vs Persita (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel10.m3u8
+
+#EXTINF:-1 tvg-id="1l4rjnh9woxjm7v_srv2" tvg-name="PSS Sleman vs Persita" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergph3lnzr8k0/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 19:00 WIB] PSS Sleman vs Persita (Server 2)
+https://live1920.myloventransitcdn.com/livecdn/channel-10.m3u8?auth_key=3000001796524491-0-0-73651be490d138c6f7f772a6bb4ea00f
+
+#EXTINF:-1 tvg-id="23xmvkh6jxpjqg8_srv1" tvg-name="Osasuna vs Elche CF" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehkx5r510/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 20:00 WIB] Osasuna vs Elche CF (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
+
+#EXTINF:-1 tvg-id="23xmvkh6jxpjqg8_srv2" tvg-name="Osasuna vs Elche CF" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehkx5r510/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 20:00 WIB] Osasuna vs Elche CF (Server 2)
+https://live1920.myloventransitcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796524492-0-0-62f61a91f0a25b333a051ea2da55fbe5
