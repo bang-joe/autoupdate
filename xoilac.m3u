@@ -1,60 +1,44 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"
 
 ########################################################
-## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
-########################################################
-
-#EXTINF:-1 tvg-id="zp5rzghgvp0kq82_srv1" tvg-name="Estoril vs Vitoria Guimaraes" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66h548qo9j/image/small" group-title="LIVE | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",Estoril vs Vitoria Guimaraes (LIVE) (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
-
-#EXTINF:-1 tvg-id="zp5rzghgvp0kq82_srv2" tvg-name="Estoril vs Vitoria Guimaraes" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66h548qo9j/image/small" group-title="LIVE | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",Estoril vs Vitoria Guimaraes (LIVE) (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796583460-0-0-bfb63ba065a66788ce92caf2c1e07179
-
-########################################################
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="n54qllhn6dpyqvy_srv1" tvg-name="Getafe vs Valencia CF" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz33r510/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 00:30 WIB] Getafe vs Valencia CF (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
-
-#EXTINF:-1 tvg-id="n54qllhn6dpyqvy_srv2" tvg-name="Getafe vs Valencia CF" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz33r510/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 00:30 WIB] Getafe vs Valencia CF (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-11.m3u8?auth_key=3000001796583457-0-0-4fa21519facb6061e8e415c4c59260ca
-
-#EXTINF:-1 tvg-id="k82rekhgdv79rep_srv1" tvg-name="AC Milan vs Parma" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph63er8k0/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 02:45 WIB] AC Milan vs Parma (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
-
-#EXTINF:-1 tvg-id="k82rekhgdv79rep_srv2" tvg-name="AC Milan vs Parma" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph63er8k0/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 02:45 WIB] AC Milan vs Parma (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796583458-0-0-4236b74ea1638242341c5242e3868092
-
-#EXTINF:-1 tvg-id="8yomo4h1jvneq0j_srv1" tvg-name="Marseille vs OGC Nice" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hyl1rz84/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 02:45 WIB] Marseille vs OGC Nice (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
-
-#EXTINF:-1 tvg-id="8yomo4h1jvneq0j_srv2" tvg-name="Marseille vs OGC Nice" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hyl1rz84/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 02:45 WIB] Marseille vs OGC Nice (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-2.m3u8?auth_key=3000001796583462-0-0-3a99d4cedf375f7030f6224e017e4d69
-
-#EXTINF:-1 tvg-id="x7lm7phjep3vm2w_srv1" tvg-name="Atletico Madrid vs Real Betis" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8ghodjr6od/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 03:00 WIB] Atletico Madrid vs Real Betis (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
-
-#EXTINF:-1 tvg-id="x7lm7phjep3vm2w_srv2" tvg-name="Atletico Madrid vs Real Betis" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8ghodjr6od/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 03:00 WIB] Atletico Madrid vs Real Betis (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-15.m3u8?auth_key=3000001796583463-0-0-552f6e686090b92d644c697fc5b57451
-
-#EXTINF:-1 tvg-id="4jwq2ghnyx68m0v_srv1" tvg-name="FC Famalicao vs Viseu" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h3yk3mojx/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 03:30 WIB] FC Famalicao vs Viseu (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
-
-#EXTINF:-1 tvg-id="4jwq2ghnyx68m0v_srv2" tvg-name="FC Famalicao vs Viseu" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h3yk3mojx/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 03:30 WIB] FC Famalicao vs Viseu (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-14.m3u8?auth_key=3000001796583463-0-0-24f7ef2678ec3156d1e1007d750f2f7f
-
 #EXTINF:-1 tvg-id="8yomo4h1nj8zq0j" tvg-name="Persiku Kudus vs Sumsel United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1hxynmojx/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 15:30 WIB] Persiku Kudus vs Sumsel United
-https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=55d1e5b41d3223c93df2b1d918288f47&wsABSTime=1796626664
+https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=5755280ea961c95f3b9d2ba21211d590&wsABSTime=1796648054
 
 #EXTINF:-1 tvg-id="k82rekhgldp9rep" tvg-name="Rans Nusantara FC vs Barito Putera" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4hewp7q86p/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 15:30 WIB] Rans Nusantara FC vs Barito Putera
-https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=b75f2357cd1da5fbbc5bd4db3c6d402f&wsABSTime=1796626665
+https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=ff2e461ebdae8bb870689414cd5fc5e4&wsABSTime=1796648054
 
 #EXTINF:-1 tvg-id="k82rekhg58nvrep" tvg-name="Pakhtakor vs Tractor S.C." tvg-logo="https://imgts.sportpulseapiz.com/football/team/dj2ryohk27yq1zp/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 20:45 WIB] Pakhtakor vs Tractor S.C.
-https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796583465-0-0-42f0fde989eee3c0f9e225145a676662
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796604854-0-0-730dd1845ef3ff6609b38c04228236b4
 
 #EXTINF:-1 tvg-id="y0or5jh8v0j2qwz" tvg-name="Al-Wasl SC vs Al Ittihad(KSA)" tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7hwnkkqdyj/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 23:00 WIB] Al-Wasl SC vs Al Ittihad(KSA)
-https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796583466-0-0-3e71d44760cdf26c6c59a1357583b1f4
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796604855-0-0-22442a6c0f09b51dd102b898b00a5517
 
 #EXTINF:-1 tvg-id="pxwrxlhy6275ryk" tvg-name="Al Qadsiah vs Al-Shamal Sports Club" tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkh5p0qg8n/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[07/12 23:00 WIB] Al Qadsiah vs Al-Shamal Sports Club
-https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796583467-0-0-0971847f51eff14c608465e842c21198
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796604855-0-0-22442a6c0f09b51dd102b898b00a5517
+
+#EXTINF:-1 tvg-id="x7lm7phjdk12m2w" tvg-name="Venezia vs Sassuolo" tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nhjjymd7o/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 00:30 WIB] Venezia vs Sassuolo
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796604854-0-0-730dd1845ef3ff6609b38c04228236b4
+
+#EXTINF:-1 tvg-id="2y8m4zh524xvql0" tvg-name="Al Hilal vs Al-Ain FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kdj2ryohw6wq1zp/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 01:15 WIB] Al Hilal vs Al-Ain FC
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796604855-0-0-22442a6c0f09b51dd102b898b00a5517
+
+#EXTINF:-1 tvg-id="2y8m4zh5244xql0" tvg-name="Al-Sadd Sports Club vs Al Quwa Al Jawiya" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhdn6ryk0/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 01:15 WIB] Al-Sadd Sports Club vs Al Quwa Al Jawiya
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796604855-0-0-22442a6c0f09b51dd102b898b00a5517
+
+#EXTINF:-1 tvg-id="dn1m1ghl5oonmoe" tvg-name="Esteghlal Tehran vs Neftchi Fergana" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l7oqdehn4y5r510/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 01:15 WIB] Esteghlal Tehran vs Neftchi Fergana
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796604855-0-0-22442a6c0f09b51dd102b898b00a5517
+
+#EXTINF:-1 tvg-id="dn1m1ghld453moe" tvg-name="Fiorentina vs Cagliari" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 02:45 WIB] Fiorentina vs Cagliari
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796604856-0-0-2a939e1da94a6c71f107122a281cc4ee
+
+#EXTINF:-1 tvg-id="4jwq2ghnj1z3m0v" tvg-name="Sevilla vs Malaga" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hokxq0j6/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 03:00 WIB] Sevilla vs Malaga
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796604856-0-0-2a939e1da94a6c71f107122a281cc4ee
+
+#EXTINF:-1 tvg-id="n54qllhng896qvy" tvg-name="Alverca vs Moreirense" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhkgkql07/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 03:15 WIB] Alverca vs Moreirense
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796604856-0-0-2a939e1da94a6c71f107122a281cc4ee
+
+#EXTINF:-1 tvg-id="8yomo4hyk7jwq0j" tvg-name="Racing United vs Cavalier FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/ednm9whev1dryox/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 08:00 WIB] Racing United vs Cavalier FC
+https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=d5d41cf99585550fc2386328eb9bd55d&wsABSTime=1796648056
