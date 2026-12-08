@@ -1,201 +1,200 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"
 
 ########################################################
-## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
-########################################################
-
-#EXTINF:-1 tvg-id="l5ergphk3ojjr8k" tvg-name="Molynes United vs Humble Lions" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphv19zr8k0/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Molynes United vs Humble Lions (LIVE)
-https://live2.jorvakstreamcache.com/live/channel16.m3u8
-
-########################################################
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
-
-#EXTINF:-1 tvg-id="8yomo4hyk7jwq0j_srv1" tvg-name="Racing United vs Cavalier FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/ednm9whev1dryox/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 08:00 WIB] Racing United vs Cavalier FC (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
-
-#EXTINF:-1 tvg-id="8yomo4hyk7jwq0j_srv2" tvg-name="Racing United vs Cavalier FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/ednm9whev1dryox/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 08:00 WIB] Racing United vs Cavalier FC (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-21.m3u8?auth_key=3000001796683827-0-0-a45d57ad2122c4463f6217337c2cf992
 
 #EXTINF:-1 tvg-id="4jwq2ghn3yxem0v_srv1" tvg-name="PSM Makassar vs Persik Kediri" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh6699m7vx/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 15:30 WIB] PSM Makassar vs Persik Kediri (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="4jwq2ghn3yxem0v_srv2" tvg-name="PSM Makassar vs Persik Kediri" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh6699m7vx/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 15:30 WIB] PSM Makassar vs Persik Kediri (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796683828-0-0-4f4cad4bf3c620b56c677f0acb1425dd
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796716662-0-0-40ee292c288aa96c8bbeb5a1f9274cfe
 
 #EXTINF:-1 tvg-id="dn1m1ghl6dy3moe" tvg-name="Persiba Balikpapan vs Persis Solo FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zhj835ql07/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 15:30 WIB] Persiba Balikpapan vs Persis Solo FC
-https://live1.quickscoreboardz.com/live/channel7.m3u8?wsSecret=cff62c81cd27a414170101146675ef70&wsABSTime=1796727030
+https://live1.quickscoreboardz.com/live/channel7.m3u8?wsSecret=57554408ed0e80223621613c9836cfef&wsABSTime=1796759862
 
 #EXTINF:-1 tvg-id="965mkyhk6de8r1g_srv1" tvg-name="Madura United vs Bali United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7h1381qdyj/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 19:00 WIB] Madura United vs Bali United (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
 
 #EXTINF:-1 tvg-id="965mkyhk6de8r1g_srv2" tvg-name="Madura United vs Bali United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7h1381qdyj/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 19:00 WIB] Madura United vs Bali United (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796683831-0-0-d4f12e1420dd353d38444fec54d44537
+https://live1920.myloventransitcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796716664-0-0-49ab5ad54ec85f64a30e2515c4fd92da
 
 #EXTINF:-1 tvg-id="ednm9whw3yvwryo_srv1" tvg-name="Isenmulang Kalteng vs Persija Jakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh16p9md7o/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 19:00 WIB] Isenmulang Kalteng vs Persija Jakarta (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
 
 #EXTINF:-1 tvg-id="ednm9whw3yvwryo_srv2" tvg-name="Isenmulang Kalteng vs Persija Jakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh16p9md7o/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 19:00 WIB] Isenmulang Kalteng vs Persija Jakarta (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-19.m3u8?auth_key=3000001796683832-0-0-88728dfd2151dd472fcee8fd2803fe16
-
-#EXTINF:-1 tvg-id="vjxm8ghkv7ggr6o" tvg-name="Al Nejmeh SC vs Shabab Sahel SC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh0lzvmd7o/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 19:15 WIB] Al Nejmeh SC vs Shabab Sahel SC
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=28e519d6250c6ecabf5c48a0ce50130a&wsABSTime=1796727033
+https://live1920.myloventransitcdn.com/livecdn/channel-19.m3u8?auth_key=3000001796716665-0-0-0bb78e093d176735f3450accf427f7a5
 
 #EXTINF:-1 tvg-id="l7oqdehjy52nr51_srv1" tvg-name="Kazma vs Al-Ettifaq" tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllh2d7pqvy9/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 21:00 WIB] Kazma vs Al-Ettifaq (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel10.m3u8
 
 #EXTINF:-1 tvg-id="l7oqdehjy52nr51_srv2" tvg-name="Kazma vs Al-Ettifaq" tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllh2d7pqvy9/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 21:00 WIB] Kazma vs Al-Ettifaq (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-10.m3u8?auth_key=3000001796683834-0-0-c7bbea09bb255f53dec16c6aadb6a3db
+https://live1920.myloventransitcdn.com/livecdn/channel-10.m3u8?auth_key=3000001796716665-0-0-d73d4a8a761121d5f9e416db1a5e4662
 
 #EXTINF:-1 tvg-id="dj2ryoh7vz4yq1z_srv1" tvg-name="Erbil SC vs Ajman" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jhlejwqwzv/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 22:30 WIB] Erbil SC vs Ajman (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
 
 #EXTINF:-1 tvg-id="dj2ryoh7vz4yq1z_srv2" tvg-name="Erbil SC vs Ajman" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jhlejwqwzv/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 22:30 WIB] Erbil SC vs Ajman (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-8.m3u8?auth_key=3000001796683835-0-0-f5778a6ec3e412e059c4e71f7fb7bcd4
+https://live1920.myloventransitcdn.com/livecdn/channel-8.m3u8?auth_key=3000001796716666-0-0-801462a42cea44e16c6e176cce98026d
 
 #EXTINF:-1 tvg-id="l7oqdehjy5dnr51_srv1" tvg-name="Al-Shabab SC (Seeb) vs Al Duhail Sports Club" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4zojmoep/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 22:30 WIB] Al-Shabab SC (Seeb) vs Al Duhail Sports Club (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel9.m3u8
 
 #EXTINF:-1 tvg-id="l7oqdehjy5dnr51_srv2" tvg-name="Al-Shabab SC (Seeb) vs Al Duhail Sports Club" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4zojmoep/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 22:30 WIB] Al-Shabab SC (Seeb) vs Al Duhail Sports Club (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-9.m3u8?auth_key=3000001796683836-0-0-c9552b753e1b13b29d7410d4b4ce7b17
+https://live1920.myloventransitcdn.com/livecdn/channel-9.m3u8?auth_key=3000001796716666-0-0-761bc45e804efd3c1b216f1539b603b0
 
 #EXTINF:-1 tvg-id="1l4rjnh98337m7v_srv1" tvg-name="Al-Gharafa Sports Club vs Al Nassr" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergpho0nlr8k0/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 23:00 WIB] Al-Gharafa Sports Club vs Al Nassr (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
 
 #EXTINF:-1 tvg-id="1l4rjnh98337m7v_srv2" tvg-name="Al-Gharafa Sports Club vs Al Nassr" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergpho0nlr8k0/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 23:00 WIB] Al-Gharafa Sports Club vs Al Nassr (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-4.m3u8?auth_key=3000001796683829-0-0-283de64a06410e45fe4545e2420853b3
+https://live1920.myloventransitcdn.com/livecdn/channel-4.m3u8?auth_key=3000001796716663-0-0-bd4c0289de6f380a2337dbf87fee3b8e
 
 #EXTINF:-1 tvg-id="1l4rjnh98337m7v_srv3" tvg-name="Al-Gharafa Sports Club vs Al Nassr" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergpho0nlr8k0/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 23:00 WIB] Al-Gharafa Sports Club vs Al Nassr (Server 3)
-https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=3edda87897b78c76d1d1e5dcecf63ef2&wsABSTime=1796727029
+https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=7a3feca9153e29cfb919c2496757705a&wsABSTime=1796759863
 
 #EXTINF:-1 tvg-id="1l4rjnh98337m7v_srv4" tvg-name="Al-Gharafa Sports Club vs Al Nassr" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergpho0nlr8k0/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 23:00 WIB] Al-Gharafa Sports Club vs Al Nassr (Server 4)
-https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796683829-0-0-98f6a289f11adc3c7f14416fcd1e0f4e
+https://live1920.myloventransitcdn.com/livecdn/channel-6.m3u8?auth_key=3000001796716663-0-0-6c8eec5f241fd4c767411383c3394b13
 
 #EXTINF:-1 tvg-id="965mkyhkjg3xr1g_srv1" tvg-name="Al Hussein SC vs Al Seeb SC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergpho3v6r8k0/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 23:00 WIB] Al Hussein SC vs Al Seeb SC (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 
 #EXTINF:-1 tvg-id="965mkyhkjg3xr1g_srv2" tvg-name="Al Hussein SC vs Al Seeb SC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergpho3v6r8k0/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 23:00 WIB] Al Hussein SC vs Al Seeb SC (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-18.m3u8?auth_key=3000001796683837-0-0-92108c9b989cbe2c2a168dc28bc95e7a
+https://live1920.myloventransitcdn.com/livecdn/channel-18.m3u8?auth_key=3000001796716667-0-0-f5f8031704ae960bfe5501c2687a853a
 
 #EXTINF:-1 tvg-id="dn1m1ghl5on5moe" tvg-name="Al Shorta vs East Bengal" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1gh67kmoep/image/small" group-title="UPCOMING | Kompetisi Resmi AFC" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 23:00 WIB] Al Shorta vs East Bengal
-https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796683838-0-0-58dfb883e8f5b014f8f0ae6c1f724bc4
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796716668-0-0-4db8b9a981ca912d9ef9f9932d02792f
+
+#EXTINF:-1 tvg-id="vjxm8ghkv7ggr6o" tvg-name="Al Nejmeh SC vs Shabab Sahel SC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh0lzvmd7o/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 00:00 WIB] Al Nejmeh SC vs Shabab Sahel SC
+https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=0241ba736fda5d9676794f2343e12a65&wsABSTime=1796759869
 
 #EXTINF:-1 tvg-id="8yomo4h1wl60q0j_srv1" tvg-name="Viking vs Feyenoord" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghz8emoep/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 00:45 WIB] Viking vs Feyenoord (Server 1)
-https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=8ba9ed197213f2697cc62242a7141eb6&wsABSTime=1796727039
+https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=276a6b86422bd85a08fc2a2a60e17f1e&wsABSTime=1796759869
 
 #EXTINF:-1 tvg-id="8yomo4h1wl60q0j_srv2" tvg-name="Viking vs Feyenoord" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghz8emoep/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 00:45 WIB] Viking vs Feyenoord (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-13.m3u8?auth_key=3000001796683839-0-0-1e3f72d5167aebbe34a85cbdcdbb1128
+https://live1920.myloventransitcdn.com/livecdn/channel-13.m3u8?auth_key=3000001796716669-0-0-97dbf5c87c6cae6d67a161276d1ee074
 
 #EXTINF:-1 tvg-id="8yomo4h1wl60q0j_srv3" tvg-name="Viking vs Feyenoord" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghz8emoep/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 00:45 WIB] Viking vs Feyenoord (Server 3)
 https://live3979.zundrixmediapipeline.com/live/channel13.m3u8
 
 #EXTINF:-1 tvg-id="8yomo4h1wl60q0j_srv4" tvg-name="Viking vs Feyenoord" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghz8emoep/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 00:45 WIB] Viking vs Feyenoord (Server 4)
-https://live1920.myloventransitcdn.com/livecdn/channel-2.m3u8?auth_key=3000001796683840-0-0-68d546057c7a4b2eab6a696a448694f1
+https://live1920.myloventransitcdn.com/livecdn/channel-2.m3u8?auth_key=3000001796716669-0-0-06f45ff966ab52bf8b8149654bc2435e
 
 #EXTINF:-1 tvg-id="x7lm7phjly27m2w_srv1" tvg-name="Villarreal vs Sabah FK" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvwwrz84/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 00:45 WIB] Villarreal vs Sabah FK (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 
 #EXTINF:-1 tvg-id="x7lm7phjly27m2w_srv2" tvg-name="Villarreal vs Sabah FK" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvwwrz84/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 00:45 WIB] Villarreal vs Sabah FK (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-15.m3u8?auth_key=3000001796683841-0-0-9ff6e3ee9bb3d68d5ae5598a70841e4e
+https://live1920.myloventransitcdn.com/livecdn/channel-15.m3u8?auth_key=3000001796716670-0-0-d30db0d80bc33151bcaf9d3b6b0ee10a
 
 #EXTINF:-1 tvg-id="318q66hx9727qo9_srv1" tvg-name="Al Ahli SC vs Shabab Al Ahli" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphgy8r8k0/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 01:15 WIB] Al Ahli SC vs Shabab Al Ahli (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel20.m3u8
 
 #EXTINF:-1 tvg-id="318q66hx9727qo9_srv2" tvg-name="Al Ahli SC vs Shabab Al Ahli" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphgy8r8k0/image/small" group-title="UPCOMING | AFC Champions League Elite" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 01:15 WIB] Al Ahli SC vs Shabab Al Ahli (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-20.m3u8?auth_key=3000001796683842-0-0-670931ba75f30ff0c8def0f15deb8297
+https://live1920.myloventransitcdn.com/livecdn/channel-20.m3u8?auth_key=3000001796716671-0-0-634e972654cad5bb7606396d919e1d27
 
 #EXTINF:-1 tvg-id="1l4rjnh98o2km7v_srv1" tvg-name="AEK Athens vs Galatasaray" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zh9y8ql07/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] AEK Athens vs Galatasaray (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
 
 #EXTINF:-1 tvg-id="1l4rjnh98o2km7v_srv2" tvg-name="AEK Athens vs Galatasaray" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zh9y8ql07/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] AEK Athens vs Galatasaray (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-14.m3u8?auth_key=3000001796683843-0-0-640f21ca21341b9645b454ae2a6a5f56
+https://live1920.myloventransitcdn.com/livecdn/channel-14.m3u8?auth_key=3000001796716671-0-0-3d383d0b3cd6f218e2d7c309b17a7623
 
 #EXTINF:-1 tvg-id="965mkyhkjd51r1g_srv1" tvg-name="Aston Villa vs PSG" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Aston Villa vs PSG (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 
 #EXTINF:-1 tvg-id="965mkyhkjd51r1g_srv2" tvg-name="Aston Villa vs PSG" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Aston Villa vs PSG (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-15.m3u8?auth_key=3000001796683844-0-0-1d5c86c0df3ee6c564baa11fc6dd168a
+https://live1920.myloventransitcdn.com/livecdn/channel-15.m3u8?auth_key=3000001796716672-0-0-e2ff94734246782aa3c416c637c3479e
 
 #EXTINF:-1 tvg-id="965mkyhkjd51r1g_srv3" tvg-name="Aston Villa vs PSG" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Aston Villa vs PSG (Server 3)
-https://live1.quickscoreboardz.com/live/channel21.m3u8?wsSecret=7ec82876b793da6715cb8492ce88d1f5&wsABSTime=1796727044
+https://live1.quickscoreboardz.com/live/channel21.m3u8?wsSecret=c1de76db0f3e0243a76fac743bd82fa3&wsABSTime=1796759872
 
 #EXTINF:-1 tvg-id="965mkyhkjd51r1g_srv4" tvg-name="Aston Villa vs PSG" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Aston Villa vs PSG (Server 4)
-https://live1920.myloventransitcdn.com/livecdn/channel-21.m3u8?auth_key=3000001796683844-0-0-f45096a2a51e1ad26aed044e07624f7a
+https://live1920.myloventransitcdn.com/livecdn/channel-21.m3u8?auth_key=3000001796716672-0-0-f1f5defda979c0429a6a6030c674ce41
 
 #EXTINF:-1 tvg-id="965mkyhkjd51r1g_srv5" tvg-name="Aston Villa vs PSG" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Aston Villa vs PSG (Server 5)
 https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
 
 #EXTINF:-1 tvg-id="965mkyhkjd51r1g_srv6" tvg-name="Aston Villa vs PSG" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Aston Villa vs PSG (Server 6)
-https://live1920.myloventransitcdn.com/livecdn/channel-4.m3u8?auth_key=3000001796683845-0-0-4f593c1d4b5fc5608cd23b78dedd79f5
+https://live1920.myloventransitcdn.com/livecdn/channel-4.m3u8?auth_key=3000001796716672-0-0-8138408aebc7112fba47b15090333bf9
 
 #EXTINF:-1 tvg-id="dn1m1ghl5y2dmoe_srv1" tvg-name="Napoli vs Club Brugge" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzghvdoq82w/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Napoli vs Club Brugge (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel3.m3u8
 
 #EXTINF:-1 tvg-id="dn1m1ghl5y2dmoe_srv2" tvg-name="Napoli vs Club Brugge" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzghvdoq82w/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Napoli vs Club Brugge (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-22.m3u8?auth_key=3000001796683846-0-0-fa1068f3c67293f6b5ef8593ce91a849
+https://live1920.myloventransitcdn.com/livecdn/channel-22.m3u8?auth_key=3000001796716673-0-0-68af1177e7eb0440d4732a427af5787d
 
 #EXTINF:-1 tvg-id="dn1m1ghl5y2dmoe_srv3" tvg-name="Napoli vs Club Brugge" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzghvdoq82w/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Napoli vs Club Brugge (Server 3)
-https://live1.quickscoreboardz.com/live/channel22.m3u8?wsSecret=c4bfbc04be756821c2b6fe8accc53dd0&wsABSTime=1796727046
+https://live1.quickscoreboardz.com/live/channel22.m3u8?wsSecret=c2412912f830444690e25370ab52e0f1&wsABSTime=1796759873
 
 #EXTINF:-1 tvg-id="dn1m1ghl5y2dmoe_srv4" tvg-name="Napoli vs Club Brugge" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzghvdoq82w/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Napoli vs Club Brugge (Server 4)
-https://live1920.myloventransitcdn.com/livecdn/channel-3.m3u8?auth_key=3000001796683846-0-0-c2ff1da104c9b7f0c55868614b01bbdb
+https://live1920.myloventransitcdn.com/livecdn/channel-3.m3u8?auth_key=3000001796716673-0-0-25b76f08f109d1fb04dab34fc117cbda
 
 #EXTINF:-1 tvg-id="l7oqdehgvw29r51_srv1" tvg-name="Barcelona vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Barcelona vs Manchester City (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="l7oqdehgvw29r51_srv2" tvg-name="Barcelona vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Barcelona vs Manchester City (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796683847-0-0-5a2268ab94be290abc2607f0c788c691
+https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796716674-0-0-a1d727cfb22206638c628bf9c84cd27e
 
 #EXTINF:-1 tvg-id="l7oqdehgvw29r51_srv3" tvg-name="Barcelona vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Barcelona vs Manchester City (Server 3)
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=6b8627776b06722052cd7cec39af645d&wsABSTime=1796727047
+https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=c40ef793ac89e48a67489e7625ff60f3&wsABSTime=1796759874
 
 #EXTINF:-1 tvg-id="l7oqdehgvw29r51_srv4" tvg-name="Barcelona vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Barcelona vs Manchester City (Server 4)
-https://live1920.myloventransitcdn.com/livecdn/channel-6.m3u8?auth_key=3000001796683848-0-0-d56bc9d2b5541fb596910d4083c94001
+https://live1920.myloventransitcdn.com/livecdn/channel-6.m3u8?auth_key=3000001796716674-0-0-4bc589510a0649fcaea40ce8eec2e701
 
 #EXTINF:-1 tvg-id="l7oqdehgvw29r51_srv5" tvg-name="Barcelona vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Barcelona vs Manchester City (Server 5)
-https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=7c4cf73fe074ab494dc8bd415ad95a94&wsABSTime=1796727048
+https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=a0b25c60e7555bb0e22be6686114381b&wsABSTime=1796759874
 
 #EXTINF:-1 tvg-id="l7oqdehgvw29r51_srv6" tvg-name="Barcelona vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Barcelona vs Manchester City (Server 6)
-https://live1920.myloventransitcdn.com/livecdn/channel-11.m3u8?auth_key=3000001796683848-0-0-bf476f8d3a0a7586abdaba81f0fe3e63
+https://live1920.myloventransitcdn.com/livecdn/channel-11.m3u8?auth_key=3000001796716674-0-0-9ba95500bdcad9c9219b9d6ad7f0a5a9
 
 #EXTINF:-1 tvg-id="l7oqdehgvw29r51_srv7" tvg-name="Barcelona vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Barcelona vs Manchester City (Server 7)
 https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 
 #EXTINF:-1 tvg-id="l7oqdehgvw29r51_srv8" tvg-name="Barcelona vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Barcelona vs Manchester City (Server 8)
-https://live1920.myloventransitcdn.com/livecdn/channel-18.m3u8?auth_key=3000001796683848-0-0-95abd4f36d658694439377e4219e05f7
+https://live1920.myloventransitcdn.com/livecdn/channel-18.m3u8?auth_key=3000001796716674-0-0-29622466c34a6bddddd157a3fbafc919
 
 #EXTINF:-1 tvg-id="l7oqdehgvw29r51_srv9" tvg-name="Barcelona vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Barcelona vs Manchester City (Server 9)
 https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
 
 #EXTINF:-1 tvg-id="l7oqdehgvw29r51_srv10" tvg-name="Barcelona vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Barcelona vs Manchester City (Server 10)
-https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=f56f85742ccc51e2b6c16e2ec3c50a8b&wsABSTime=1796727048
+https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=5a898382e302c73495360bc371a12318&wsABSTime=1796759874
 
 #EXTINF:-1 tvg-id="vjxm8ghend3yr6o_srv1" tvg-name="Bayern Munich vs SK Slavia Praha" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Bayern Munich vs SK Slavia Praha (Server 1)
-https://live1.quickscoreboardz.com/live/channel19.m3u8?wsSecret=e2eb5993e35a03ddb3403c766b2d005a&wsABSTime=1796727049
+https://live1.quickscoreboardz.com/live/channel19.m3u8?wsSecret=5a83574d4b080a4d7d072309efd44254&wsABSTime=1796759875
 
 #EXTINF:-1 tvg-id="vjxm8ghend3yr6o_srv2" tvg-name="Bayern Munich vs SK Slavia Praha" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Bayern Munich vs SK Slavia Praha (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-17.m3u8?auth_key=3000001796683850-0-0-1a6eb327e5984e9ca5d96689a3c177c3
+https://live1920.myloventransitcdn.com/livecdn/channel-17.m3u8?auth_key=3000001796716675-0-0-e2b1a699e9a08a855770190a3e8a4608
 
 #EXTINF:-1 tvg-id="vjxm8ghend3yr6o_srv3" tvg-name="Bayern Munich vs SK Slavia Praha" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Bayern Munich vs SK Slavia Praha (Server 3)
 https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
 
 #EXTINF:-1 tvg-id="vjxm8ghend3yr6o_srv4" tvg-name="Bayern Munich vs SK Slavia Praha" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Bayern Munich vs SK Slavia Praha (Server 4)
-https://live1920.myloventransitcdn.com/livecdn/channel-19.m3u8?auth_key=3000001796683850-0-0-ed44d5a7fb8bf10f6ecd05374e906139
+https://live1920.myloventransitcdn.com/livecdn/channel-19.m3u8?auth_key=3000001796716675-0-0-aca32fe4d675cded2fa27b0ddea46c10
 
 #EXTINF:-1 tvg-id="y39mp1h6xgzdmoj_srv1" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Manchester United vs RB Leipzig (Server 1)
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=f55e38cd88b29b9d7518c654723fcf56&wsABSTime=1796727051
+https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=dd3fdd4078382dcd42ab198da0134701&wsABSTime=1796759876
 
 #EXTINF:-1 tvg-id="y39mp1h6xgzdmoj_srv2" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Manchester United vs RB Leipzig (Server 2)
-https://live1920.myloventransitcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796683851-0-0-4544e451fbf7bceb7cce068d2cb9207c
+https://live1920.myloventransitcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796716676-0-0-8a506dae36e6e0924c52971bdbd78f32
 
 #EXTINF:-1 tvg-id="y39mp1h6xgzdmoj_srv3" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Manchester United vs RB Leipzig (Server 3)
 https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
 
 #EXTINF:-1 tvg-id="y39mp1h6xgzdmoj_srv4" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Manchester United vs RB Leipzig (Server 4)
-https://live1920.myloventransitcdn.com/livecdn/channel-16.m3u8?auth_key=3000001796683851-0-0-9d6698f55c89e8b728c9ea4e3ac4ae59
+https://live1920.myloventransitcdn.com/livecdn/channel-16.m3u8?auth_key=3000001796716676-0-0-eb473dc0ae69e38769b9b959f3746706
 
 #EXTINF:-1 tvg-id="y39mp1h6xgzdmoj_srv5" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Manchester United vs RB Leipzig (Server 5)
-https://live1.quickscoreboardz.com/live/channel24.m3u8?wsSecret=b28906bede89820657e05653bfa3ae84&wsABSTime=1796727052
+https://live1.quickscoreboardz.com/live/channel24.m3u8?wsSecret=41a2aed36822e6d64b7e85685c9172e0&wsABSTime=1796759876
 
 #EXTINF:-1 tvg-id="y39mp1h6xgzdmoj_srv6" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] Manchester United vs RB Leipzig (Server 6)
-https://live1920.myloventransitcdn.com/livecdn/channel-24.m3u8?auth_key=3000001796683852-0-0-b3955aa184492afcffbc9b2c8e44b5e4
+https://live1920.myloventransitcdn.com/livecdn/channel-24.m3u8?auth_key=3000001796716676-0-0-c0f36a1140d542fb5b28954507972f09
+
+#EXTINF:-1 tvg-id="zp5rzghgnv4pq82_srv1" tvg-name="AS Roma vs Sporting CP" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] AS Roma vs Sporting CP (Server 1)
+https://live1.quickscoreboardz.com/live/channel12.m3u8?wsSecret=f81788c40b08ec4364f247522337fd44&wsABSTime=1796759877
+
+#EXTINF:-1 tvg-id="zp5rzghgnv4pq82_srv2" tvg-name="AS Roma vs Sporting CP" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] AS Roma vs Sporting CP (Server 2)
+https://live1920.myloventransitcdn.com/livecdn/channel-9.m3u8?auth_key=3000001796716677-0-0-553dafdc76dad167b36efd6050cf7687
+
+#EXTINF:-1 tvg-id="zp5rzghgnv4pq82_srv3" tvg-name="AS Roma vs Sporting CP" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] AS Roma vs Sporting CP (Server 3)
+https://live3979.zundrixmediapipeline.com/live/channel9.m3u8
+
+#EXTINF:-1 tvg-id="zp5rzghgnv4pq82_srv4" tvg-name="AS Roma vs Sporting CP" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small" group-title="UPCOMING | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] AS Roma vs Sporting CP (Server 4)
+https://live1920.myloventransitcdn.com/livecdn/channel-12.m3u8?auth_key=3000001796716677-0-0-bcafa694d54acfcc36976aa019e58ec0
