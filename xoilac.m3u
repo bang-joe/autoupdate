@@ -1,13 +1,6 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"
 
 ########################################################
-## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
-########################################################
-
-#EXTINF:-1 tvg-id="965mkyh8l042r1g" tvg-name="Shabab Sahel SC vs Akhaa Ahli Aley" tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlhgxo2ryk0/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Shabab Sahel SC vs Akhaa Ahli Aley (LIVE)
-https://live2.jorvakstreamcache.com/live/channel16.m3u8
-
-########################################################
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
@@ -15,16 +8,19 @@ https://live2.jorvakstreamcache.com/live/channel16.m3u8
 https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
 
 #EXTINF:-1 tvg-id="x7lm7phj1y9pm2w_srv2" tvg-name="Persija Jakarta vs Madura United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergpho7p8r8k0/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 15:30 WIB] Persija Jakarta vs Madura United (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-4.m3u8?auth_key=3000001797340993-0-0-08b06fe5fe1f70db7ee9ab6adb3cea21
+https://live3909.quarnexedgedelivery.com/livecdn/channel-4.m3u8?auth_key=3000001797403324-0-0-e800a5ff35ba36173a0bbce29b3ffe80
 
 #EXTINF:-1 tvg-id="l7oqdehjnw45r51_srv1" tvg-name="PSG vs Mamelodi Sundowns" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small" group-title="UPCOMING | FIFA Intercontinental Cup" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 23:00 WIB] PSG vs Mamelodi Sundowns (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="l7oqdehjnw45r51_srv2" tvg-name="PSG vs Mamelodi Sundowns" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small" group-title="UPCOMING | FIFA Intercontinental Cup" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 23:00 WIB] PSG vs Mamelodi Sundowns (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797340995-0-0-4f895ea462b3ad298a637f2891aa3b7b
+https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797403325-0-0-0eab80110c16d6b7731297bd4532e941
 
 #EXTINF:-1 tvg-id="l7oqdehjnw45r51_srv3" tvg-name="PSG vs Mamelodi Sundowns" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small" group-title="UPCOMING | FIFA Intercontinental Cup" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 23:00 WIB] PSG vs Mamelodi Sundowns (Server 3)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-2.m3u8?auth_key=3000001797340995-0-0-0f94aae2f48c4fe2f6384f6bd0fbd5e6
+https://live3909.quarnexedgedelivery.com/livecdn/channel-2.m3u8?auth_key=3000001797403325-0-0-81a01f3c6a91d781aa0de5ddab7fe6bc
 
 #EXTINF:-1 tvg-id="l7oqdehjnw45r51_srv4" tvg-name="PSG vs Mamelodi Sundowns" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small" group-title="UPCOMING | FIFA Intercontinental Cup" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 23:00 WIB] PSG vs Mamelodi Sundowns (Server 4)
 https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
+
+#EXTINF:-1 tvg-id="6ypq3nhk50dxmd7" tvg-name="Portmore United vs Dunbeholden FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8gh4x9jr6od/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 08:00 WIB] Portmore United vs Dunbeholden FC
+https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=114e3c1dd98e3300ae35cb106f3168a2&wsABSTime=1797446526
