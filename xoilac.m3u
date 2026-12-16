@@ -4,23 +4,35 @@
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="x7lm7phj1y9pm2w_srv1" tvg-name="Persija Jakarta vs Madura United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergpho7p8r8k0/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 15:30 WIB] Persija Jakarta vs Madura United (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
-
-#EXTINF:-1 tvg-id="x7lm7phj1y9pm2w_srv2" tvg-name="Persija Jakarta vs Madura United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergpho7p8r8k0/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 15:30 WIB] Persija Jakarta vs Madura United (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-4.m3u8?auth_key=3000001797403324-0-0-e800a5ff35ba36173a0bbce29b3ffe80
-
 #EXTINF:-1 tvg-id="l7oqdehjnw45r51_srv1" tvg-name="PSG vs Mamelodi Sundowns" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small" group-title="UPCOMING | FIFA Intercontinental Cup" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 23:00 WIB] PSG vs Mamelodi Sundowns (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="l7oqdehjnw45r51_srv2" tvg-name="PSG vs Mamelodi Sundowns" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small" group-title="UPCOMING | FIFA Intercontinental Cup" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 23:00 WIB] PSG vs Mamelodi Sundowns (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797403325-0-0-0eab80110c16d6b7731297bd4532e941
+https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797442577-0-0-a47175b281d24dab0ad34b9e14b28741
 
 #EXTINF:-1 tvg-id="l7oqdehjnw45r51_srv3" tvg-name="PSG vs Mamelodi Sundowns" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small" group-title="UPCOMING | FIFA Intercontinental Cup" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 23:00 WIB] PSG vs Mamelodi Sundowns (Server 3)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-2.m3u8?auth_key=3000001797403325-0-0-81a01f3c6a91d781aa0de5ddab7fe6bc
+https://live3909.quarnexedgedelivery.com/livecdn/channel-2.m3u8?auth_key=3000001797442577-0-0-a4c4e7af0be97a4df4fb30ff64959995
 
 #EXTINF:-1 tvg-id="l7oqdehjnw45r51_srv4" tvg-name="PSG vs Mamelodi Sundowns" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small" group-title="UPCOMING | FIFA Intercontinental Cup" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 23:00 WIB] PSG vs Mamelodi Sundowns (Server 4)
 https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
 
-#EXTINF:-1 tvg-id="6ypq3nhk50dxmd7" tvg-name="Portmore United vs Dunbeholden FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8gh4x9jr6od/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 08:00 WIB] Portmore United vs Dunbeholden FC
-https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=114e3c1dd98e3300ae35cb106f3168a2&wsABSTime=1797446526
+#EXTINF:-1 tvg-id="6ypq3nhk50dxmd7_srv1" tvg-name="Portmore United vs Dunbeholden FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8gh4x9jr6od/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 08:00 WIB] Portmore United vs Dunbeholden FC (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel7.m3u8
+
+#EXTINF:-1 tvg-id="6ypq3nhk50dxmd7_srv2" tvg-name="Portmore United vs Dunbeholden FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8gh4x9jr6od/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 08:00 WIB] Portmore United vs Dunbeholden FC (Server 2)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-7.m3u8?auth_key=3000001797442579-0-0-9062a1bfeefb756561bd3da6ac1211b3
+
+#EXTINF:-1 tvg-id="y0or5jh82yg0qwz_srv1" tvg-name="PSM Makassar vs Garudayaksa FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh6699m7vx/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 15:30 WIB] PSM Makassar vs Garudayaksa FC (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel3.m3u8
+
+#EXTINF:-1 tvg-id="y0or5jh82yg0qwz_srv2" tvg-name="PSM Makassar vs Garudayaksa FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh6699m7vx/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 15:30 WIB] PSM Makassar vs Garudayaksa FC (Server 2)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-3.m3u8?auth_key=3000001797442580-0-0-22e093a5b8c01f699fde453ad4e30f82
+
+#EXTINF:-1 tvg-id="n54qllhnogj9qvy_srv1" tvg-name="Dewa United FC vs Isenmulang Kalteng" tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllh8z1pqvy9/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 19:00 WIB] Dewa United FC vs Isenmulang Kalteng (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
+
+#EXTINF:-1 tvg-id="n54qllhnogj9qvy_srv2" tvg-name="Dewa United FC vs Isenmulang Kalteng" tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllh8z1pqvy9/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 19:00 WIB] Dewa United FC vs Isenmulang Kalteng (Server 2)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-18.m3u8?auth_key=3000001797442581-0-0-1911d30e53d2fae8110528f74bab8702
+
+#EXTINF:-1 tvg-id="n54qllhnl2z0qvy" tvg-name="Brighton U21 vs Porto U21" tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phon39m2wd/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 02:00 WIB] Brighton U21 vs Porto U21
+https://live1.quickscoreboardz.com/live/channel1.m3u8?wsSecret=ed3fb882b34d8849696227ef10e202e0&wsABSTime=1797485782
