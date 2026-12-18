@@ -4,95 +4,62 @@
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="zp5rzgh373z7q82" tvg-name="GMSC vs Mumbai Port Trust" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphv49kr8k0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 11:30 WIB] GMSC vs Mumbai Port Trust
-https://live1.quickscoreboardz.com/live/channel30.m3u8?wsSecret=d4cf0226c1af92a88dea55dd5b16637d&wsABSTime=1797611447
-
-#EXTINF:-1 tvg-id="23xmvkh6n149qg8_srv1" tvg-name="Persik Kediri vs Java United F.C." tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4h741nq0j6/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 15:30 WIB] Persik Kediri vs Java United F.C. (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
-
-#EXTINF:-1 tvg-id="23xmvkh6n149qg8_srv2" tvg-name="Persik Kediri vs Java United F.C." tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4h741nq0j6/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 15:30 WIB] Persik Kediri vs Java United F.C. (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-22.m3u8?auth_key=3000001797568248-0-0-99c14594521e90e25afce4458a7ddb49
-
-#EXTINF:-1 tvg-id="zp5rzghglvxwq82_srv1" tvg-name="PSS Sleman vs Persijap Jepara" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergph3lnzr8k0/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 15:30 WIB] PSS Sleman vs Persijap Jepara (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
-
-#EXTINF:-1 tvg-id="zp5rzghglvxwq82_srv2" tvg-name="PSS Sleman vs Persijap Jepara" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergph3lnzr8k0/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 15:30 WIB] PSS Sleman vs Persijap Jepara (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-17.m3u8?auth_key=3000001797568248-0-0-a0510e116a3dc1f49a7bb95836ad17d7
-
-#EXTINF:-1 tvg-id="zp5rzgh3yz9eq82" tvg-name="Brothers Union vs Bashundhara Kings" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dj2ryohy76xq1zp/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 15:30 WIB] Brothers Union vs Bashundhara Kings
-https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=e38cb528fed6b93941aea8191028efef&wsABSTime=1797611449
-
-#EXTINF:-1 tvg-id="dj2ryohl8364q1z" tvg-name="Rans Nusantara FC vs Persis Solo FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4hewp7q86p/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 15:30 WIB] Rans Nusantara FC vs Persis Solo FC
-https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=8a46cdb154434f2549ca2bc7a6f3d1f9&wsABSTime=1797611450
-
-#EXTINF:-1 tvg-id="4jwq2ghgovjym0v" tvg-name="Fortis FC vs PWD Sports Club" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4hv5l7q0j6/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 15:30 WIB] Fortis FC vs PWD Sports Club
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=c5109b501be1d38732169a2cb665bb59&wsABSTime=1797611451
-
-#EXTINF:-1 tvg-id="1l4rjnhnyz00m7v" tvg-name="Chattogram City FC vs Rahmatgonj MFS" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h9ej8mojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 15:30 WIB] Chattogram City FC vs Rahmatgonj MFS
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=7353c55925bb8ad21a1b6e8483b82118&wsABSTime=1797611451
-
-#EXTINF:-1 tvg-id="965mkyh8l3x6r1g" tvg-name="Arambagh KS vs FUMC Club" tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlh1l8lryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 15:30 WIB] Arambagh KS vs FUMC Club
-https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=8fbcaaf4a2c4caf4fe8b1ac15d362e97&wsABSTime=1797611452
-
 #EXTINF:-1 tvg-id="1l4rjnh9wokjm7v_srv1" tvg-name="Bali United vs PSIM Yogyakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1ghe757moep/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 19:00 WIB] Bali United vs PSIM Yogyakarta (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
 
 #EXTINF:-1 tvg-id="1l4rjnh9wokjm7v_srv2" tvg-name="Bali United vs PSIM Yogyakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1ghe757moep/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 19:00 WIB] Bali United vs PSIM Yogyakarta (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-4.m3u8?auth_key=3000001797568253-0-0-31dfc5c5c776b260771e6c897f9442f5
+https://live3909.quarnexedgedelivery.com/livecdn/channel-4.m3u8?auth_key=3000001797590844-0-0-8b55eae1a86cffde0fd78d750c7c5a81
 
 #EXTINF:-1 tvg-id="4jwq2ghn3y7em0v_srv1" tvg-name="Persita vs Persebaya" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh137nm7vx/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 19:00 WIB] Persita vs Persebaya (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
 
 #EXTINF:-1 tvg-id="4jwq2ghn3y7em0v_srv2" tvg-name="Persita vs Persebaya" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh137nm7vx/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 19:00 WIB] Persita vs Persebaya (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-2.m3u8?auth_key=3000001797568256-0-0-3f6d25f43f6dcb39d2f1694505ead386
+https://live3909.quarnexedgedelivery.com/livecdn/channel-2.m3u8?auth_key=3000001797590845-0-0-5fefa52edd9e73f6b083e5b66af9acef
 
 #EXTINF:-1 tvg-id="1l4rjnh9vpgdm7v" tvg-name="Semen Padang vs PSGC Ciamis" tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zhjzloql07/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 19:00 WIB] Semen Padang vs PSGC Ciamis
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=1e9b20bb707db3fe1c22443af0a8b9b9&wsABSTime=1797611457
+https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=25b19ccb73e9b8dc81b5923b2e45ba5d&wsABSTime=1797634045
 
 #EXTINF:-1 tvg-id="y39mp1h683x3moj_srv1" tvg-name="Frosinone vs Lazio" tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nho80md7o/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 00:30 WIB] Frosinone vs Lazio (Server 1)
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=f4afbe8d90d530d3cf1d7dab20404799&wsABSTime=1797611454
+https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=25b19ccb73e9b8dc81b5923b2e45ba5d&wsABSTime=1797634045
 
 #EXTINF:-1 tvg-id="y39mp1h683x3moj_srv2" tvg-name="Frosinone vs Lazio" tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nho80md7o/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 00:30 WIB] Frosinone vs Lazio (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-5.m3u8?auth_key=3000001797568254-0-0-557dfae06c4eaa0fd4595daf96f89234
+https://live3909.quarnexedgedelivery.com/livecdn/channel-5.m3u8?auth_key=3000001797590845-0-0-64fa98d6efdf71e4c29ebdaa450b7c45
 
 #EXTINF:-1 tvg-id="y39mp1h683x3moj_srv3" tvg-name="Frosinone vs Lazio" tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nho80md7o/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 00:30 WIB] Frosinone vs Lazio (Server 3)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-24.m3u8?auth_key=3000001797568255-0-0-7b3665c587a9d078b5a9ac7fc00b527d
+https://live3909.quarnexedgedelivery.com/livecdn/channel-24.m3u8?auth_key=3000001797590845-0-0-cb44b53df7c5e09ce7f9bce1eeeaa151
 
 #EXTINF:-1 tvg-id="y39mp1h683x3moj_srv4" tvg-name="Frosinone vs Lazio" tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nho80md7o/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 00:30 WIB] Frosinone vs Lazio (Server 4)
 https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
-
-#EXTINF:-1 tvg-id="y39mp1h683x3moj_srv5" tvg-name="Frosinone vs Lazio" tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nho80md7o/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 00:30 WIB] Frosinone vs Lazio (Server 5)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-5.m3u8?auth_key=3000001797568255-0-0-ea009a5c985135308eb56267ef850e8c
 
 #EXTINF:-1 tvg-id="vjxm8gheo22gr6o_srv1" tvg-name="SC Telstar vs Willem II" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhke5qwzv/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:00 WIB] SC Telstar vs Willem II (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
 
 #EXTINF:-1 tvg-id="vjxm8gheo22gr6o_srv2" tvg-name="SC Telstar vs Willem II" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhke5qwzv/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:00 WIB] SC Telstar vs Willem II (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-19.m3u8?auth_key=3000001797568258-0-0-bb444013f20195b4e639042b405afe9b
+https://live3909.quarnexedgedelivery.com/livecdn/channel-19.m3u8?auth_key=3000001797590846-0-0-56e9fa7129798d3aa51ea1f3b02db6f8
 
 #EXTINF:-1 tvg-id="vjxm8ghe62e1r6o_srv1" tvg-name="Bayern Munich vs Werder Bremen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:30 WIB] Bayern Munich vs Werder Bremen (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="vjxm8ghe62e1r6o_srv2" tvg-name="Bayern Munich vs Werder Bremen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:30 WIB] Bayern Munich vs Werder Bremen (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797568259-0-0-5edb72f7da3f2b30ad3b1919e23bb326
+https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797590846-0-0-60475481ade2346ccf1da835fcb33b78
 
 #EXTINF:-1 tvg-id="vjxm8ghe62e1r6o_srv3" tvg-name="Bayern Munich vs Werder Bremen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:30 WIB] Bayern Munich vs Werder Bremen (Server 3)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-4.m3u8?auth_key=3000001797568259-0-0-90123a917d98561fb76a07053503cc18
+https://live3909.quarnexedgedelivery.com/livecdn/channel-4.m3u8?auth_key=3000001797590846-0-0-7124748b707ebd0c3843dbd8199d9c5d
 
 #EXTINF:-1 tvg-id="vjxm8ghe62e1r6o_srv4" tvg-name="Bayern Munich vs Werder Bremen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:30 WIB] Bayern Munich vs Werder Bremen (Server 4)
-https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=4f11827a7526febc290aa38cfd1fc7ce&wsABSTime=1797611460
-
-#EXTINF:-1 tvg-id="vjxm8ghe62e1r6o_srv5" tvg-name="Bayern Munich vs Werder Bremen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:30 WIB] Bayern Munich vs Werder Bremen (Server 5)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797568260-0-0-a0b1ae3ec1f1069ca3489e5153cfa6da
+https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=c11415b4d8e18b10fe81cdb4824e9a1a&wsABSTime=1797634046
 
 #EXTINF:-1 tvg-id="dn1m1ghld4w3moe_srv1" tvg-name="Lecce vs Inter Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:45 WIB] Lecce vs Inter Milan (Server 1)
-https://live1.quickscoreboardz.com/live/channel15.m3u8?wsSecret=d9de3168857bcb54cb70fb308cfa9bb9&wsABSTime=1797611461
+https://live1.quickscoreboardz.com/live/channel15.m3u8?wsSecret=a8d825b529d72668bdf980aa601dacbe&wsABSTime=1797634046
 
 #EXTINF:-1 tvg-id="dn1m1ghld4w3moe_srv2" tvg-name="Lecce vs Inter Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:45 WIB] Lecce vs Inter Milan (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-15.m3u8?auth_key=3000001797568261-0-0-8c5cbf1273e12f208307cce37ba7b0da
+https://live3909.quarnexedgedelivery.com/livecdn/channel-15.m3u8?auth_key=3000001797590846-0-0-176307d3af08a722a95bd363e71332a8
 
 #EXTINF:-1 tvg-id="dn1m1ghld4w3moe_srv3" tvg-name="Lecce vs Inter Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:45 WIB] Lecce vs Inter Milan (Server 3)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-16.m3u8?auth_key=3000001797568261-0-0-df17ce62a1232970f7c9d6e18ecd1bb1
+https://live3909.quarnexedgedelivery.com/livecdn/channel-16.m3u8?auth_key=3000001797590846-0-0-a296c7146027b3e9652525aa4128ab80
 
 #EXTINF:-1 tvg-id="dn1m1ghld4w3moe_srv4" tvg-name="Lecce vs Inter Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:45 WIB] Lecce vs Inter Milan (Server 4)
 https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
+
+#EXTINF:-1 tvg-id="dn1m1ghld4w3moe_srv5" tvg-name="Lecce vs Inter Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:45 WIB] Lecce vs Inter Milan (Server 5)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-15.m3u8?auth_key=3000001797590847-0-0-56c4af8852912c27183494b4e9e68e5e
