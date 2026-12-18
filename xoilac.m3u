@@ -1,69 +1,47 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"
 
 ########################################################
-## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
-########################################################
-
-#EXTINF:-1 tvg-id="dn1m1ghld4w3moe_srv1" tvg-name="Lecce vs Inter Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="LIVE | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",Lecce vs Inter Milan (LIVE) (Server 1)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797626856-0-0-1975d5cf9fad2e83ec2e0ce802666019
-
-#EXTINF:-1 tvg-id="dn1m1ghld4w3moe_srv2" tvg-name="Lecce vs Inter Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="LIVE | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",Lecce vs Inter Milan (LIVE) (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797626856-0-0-f5bc94a3ceb80074dfa3213a607c536b
-
-#EXTINF:-1 tvg-id="dn1m1ghld4w3moe_srv3" tvg-name="Lecce vs Inter Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="LIVE | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",Lecce vs Inter Milan (LIVE) (Server 3)
-https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
-
-#EXTINF:-1 tvg-id="dn1m1ghld4w3moe_srv4" tvg-name="Lecce vs Inter Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small" group-title="LIVE | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",Lecce vs Inter Milan (LIVE) (Server 4)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797626858-0-0-73ae814dbcca58cbabf1f2fdfa57d175
-
-########################################################
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="vjxm8gheo22gr6o_srv1" tvg-name="SC Telstar vs Willem II" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhke5qwzv/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:00 WIB] SC Telstar vs Willem II (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
-
-#EXTINF:-1 tvg-id="vjxm8gheo22gr6o_srv2" tvg-name="SC Telstar vs Willem II" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhke5qwzv/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:00 WIB] SC Telstar vs Willem II (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-19.m3u8?auth_key=3000001797626859-0-0-bc1badbe2657d98846d15a9bff4cb457
-
-#EXTINF:-1 tvg-id="vjxm8ghe62e1r6o_srv1" tvg-name="Bayern Munich vs Werder Bremen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:30 WIB] Bayern Munich vs Werder Bremen (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="vjxm8ghe62e1r6o_srv2" tvg-name="Bayern Munich vs Werder Bremen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:30 WIB] Bayern Munich vs Werder Bremen (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797626853-0-0-0096f2dfafdfbca632b7d6b2d3bcb27b
-
-#EXTINF:-1 tvg-id="vjxm8ghe62e1r6o_srv3" tvg-name="Bayern Munich vs Werder Bremen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:30 WIB] Bayern Munich vs Werder Bremen (Server 3)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-4.m3u8?auth_key=3000001797626853-0-0-6c836d229104e75e5a43e45cc304d985
-
-#EXTINF:-1 tvg-id="vjxm8ghe62e1r6o_srv4" tvg-name="Bayern Munich vs Werder Bremen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:30 WIB] Bayern Munich vs Werder Bremen (Server 4)
-https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=719b9196e221c49b16e1df1dbac7ac41&wsABSTime=1797670054
-
-#EXTINF:-1 tvg-id="vjxm8ghe62e1r6o_srv5" tvg-name="Bayern Munich vs Werder Bremen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 02:30 WIB] Bayern Munich vs Werder Bremen (Server 5)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797626854-0-0-03c742b8b4ac7fdd46ed990fe5c55f91
-
-#EXTINF:-1 tvg-id="y39mp1hdvjnxmoj" tvg-name="MSPCC City Club vs Dhaka Wanderers" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh1glymd7o/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 15:30 WIB] MSPCC City Club vs Dhaka Wanderers
-https://live1.quickscoreboardz.com/live/channel1.m3u8?wsSecret=6d7785c8f6ac0367c19b21af892aaf42&wsABSTime=1797670059
-
 #EXTINF:-1 tvg-id="ednm9wh58z4nryo" tvg-name="Abahani Limited vs Mohammedan Dhaka" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4heweoq86p/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 15:30 WIB] Abahani Limited vs Mohammedan Dhaka
-https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=d1cae6a10aad5a2479c951adf1a2b62a&wsABSTime=1797670060
+https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=b032c39cb75610795483f407f1c24ba0&wsABSTime=1797681565
 
 #EXTINF:-1 tvg-id="2y8m4zh5ldypql0" tvg-name="De Red FC vs Persela Lamongan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jhgjzwqwzv/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 15:30 WIB] De Red FC vs Persela Lamongan
-https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=6252d584cd5f6584e925049e68157e12&wsABSTime=1797670060
+https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=c62ee0187454735627d955129fa8b836&wsABSTime=1797681566
 
 #EXTINF:-1 tvg-id="8yomo4h1njlgq0j" tvg-name="Deltras Sidoarjo vs Kendal Tornado FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphojn7r8k0/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 19:00 WIB] Deltras Sidoarjo vs Kendal Tornado FC
-https://live1.quickscoreboardz.com/live/channel10.m3u8?wsSecret=b6f82cf0e32ffe1af7d4d549b9222563&wsABSTime=1797670060
+https://live1.quickscoreboardz.com/live/channel10.m3u8?wsSecret=4f31831dc88f2969515c0ed322b20816&wsABSTime=1797681566
 
 #EXTINF:-1 tvg-id="4jwq2ghnldwdm0v" tvg-name="Persiku Kudus vs Persikad Depok" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1hxynmojx/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 19:00 WIB] Persiku Kudus vs Persikad Depok
-https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=5cdc698809fc7afb4fdb7948fb78858d&wsABSTime=1797670060
+https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=088f7f2d506f827fad0b6b76210a036b&wsABSTime=1797681567
 
 #EXTINF:-1 tvg-id="n54qllhny699qvy_srv1" tvg-name="Brentford vs Newcastle United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 19:30 WIB] Brentford vs Newcastle United (Server 1)
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=082ca0c2edd7cc21453ea30e48b4af7f&wsABSTime=1797670061
+https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=339dadffa075fabd88fa62e6a8659c82&wsABSTime=1797681564
 
 #EXTINF:-1 tvg-id="n54qllhny699qvy_srv2" tvg-name="Brentford vs Newcastle United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 19:30 WIB] Brentford vs Newcastle United (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-5.m3u8?auth_key=3000001797626861-0-0-98731a5c6de117b2f7b4c72c04c4c142
+https://live3909.quarnexedgedelivery.com/livecdn/channel-5.m3u8?auth_key=3000001797638364-0-0-2a546f9b20cd6b58bf3c615ed330961e
 
 #EXTINF:-1 tvg-id="n54qllhny699qvy_srv3" tvg-name="Brentford vs Newcastle United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 19:30 WIB] Brentford vs Newcastle United (Server 3)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-18.m3u8?auth_key=3000001797626861-0-0-fdd90e22af77cf9e592f2dde0495c387
+https://live3909.quarnexedgedelivery.com/livecdn/channel-18.m3u8?auth_key=3000001797638364-0-0-ce6b68c7e370db7b136a02385a21736e
 
 #EXTINF:-1 tvg-id="n54qllhny699qvy_srv4" tvg-name="Brentford vs Newcastle United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 19:30 WIB] Brentford vs Newcastle United (Server 4)
 https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
+
+#EXTINF:-1 tvg-id="n54qllhny699qvy_srv5" tvg-name="Brentford vs Newcastle United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 19:30 WIB] Brentford vs Newcastle United (Server 5)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-5.m3u8?auth_key=3000001797638365-0-0-6448b77184d93ed3b3c76fa2931330a9
+
+#EXTINF:-1 tvg-id="n54qllhn6d7yqvy_srv1" tvg-name="Sevilla vs Racing Santander" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hokxq0j6/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 20:00 WIB] Sevilla vs Racing Santander (Server 1)
+https://live1.quickscoreboardz.com/live/channel19.m3u8?wsSecret=4740d8e53978d720df74337a6787b713&wsABSTime=1797681568
+
+#EXTINF:-1 tvg-id="n54qllhn6d7yqvy_srv2" tvg-name="Sevilla vs Racing Santander" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hokxq0j6/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 20:00 WIB] Sevilla vs Racing Santander (Server 2)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-19.m3u8?auth_key=3000001797638368-0-0-6f3150c357bb12c4035b03b4e3b2dc50
+
+#EXTINF:-1 tvg-id="n54qllhn6d7yqvy_srv3" tvg-name="Sevilla vs Racing Santander" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hokxq0j6/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 20:00 WIB] Sevilla vs Racing Santander (Server 3)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-17.m3u8?auth_key=3000001797638368-0-0-08561d3af9e0a049f91cfaba4405b8bc
+
+#EXTINF:-1 tvg-id="n54qllhn6d7yqvy_srv4" tvg-name="Sevilla vs Racing Santander" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hokxq0j6/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 20:00 WIB] Sevilla vs Racing Santander (Server 4)
+https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
+
+#EXTINF:-1 tvg-id="n54qllhn6d7yqvy_srv5" tvg-name="Sevilla vs Racing Santander" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hokxq0j6/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 20:00 WIB] Sevilla vs Racing Santander (Server 5)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-5.m3u8?auth_key=3000001797638368-0-0-f53dcce4dc45a653e3d1697a24d59196
