@@ -4,198 +4,144 @@
 ## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
 ########################################################
 
-#EXTINF:-1 tvg-id="4jwq2ghnj0gvm0v_srv1" tvg-name="Bayer Leverkusen vs Eintracht Frankfurt" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzghewnq82w/image/small" group-title="LIVE | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",Bayer Leverkusen vs Eintracht Frankfurt (LIVE) (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
-
-#EXTINF:-1 tvg-id="4jwq2ghnj0gvm0v_srv2" tvg-name="Bayer Leverkusen vs Eintracht Frankfurt" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzghewnq82w/image/small" group-title="LIVE | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",Bayer Leverkusen vs Eintracht Frankfurt (LIVE) (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-2.flv?auth_key=3000001797693813-0-0-e437dd3b42d556bc6791191bd5967a67
-
-#EXTINF:-1 tvg-id="6ypq3nhvo4kdmd7_srv1" tvg-name="SV 07 Elversberg vs Hamburger SV" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hop0q0j6/image/small" group-title="LIVE | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",SV 07 Elversberg vs Hamburger SV (LIVE) (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel13.m3u8
-
-#EXTINF:-1 tvg-id="6ypq3nhvo4kdmd7_srv2" tvg-name="SV 07 Elversberg vs Hamburger SV" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hop0q0j6/image/small" group-title="LIVE | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",SV 07 Elversberg vs Hamburger SV (LIVE) (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797693815-0-0-59c221a5af15502fa3221abc6f6245e1
-
-#EXTINF:-1 tvg-id="dn1m1ghlzo97moe_srv1" tvg-name="Augsburg vs Paderborn 07" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehzvnr510/image/small" group-title="LIVE | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",Augsburg vs Paderborn 07 (LIVE) (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
-
-#EXTINF:-1 tvg-id="dn1m1ghlzo97moe_srv2" tvg-name="Augsburg vs Paderborn 07" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehzvnr510/image/small" group-title="LIVE | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",Augsburg vs Paderborn 07 (LIVE) (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-22.flv?auth_key=3000001797693816-0-0-7445836798024428d109241734d960bc
-
-#EXTINF:-1 tvg-id="vjxm8ghe62k1r6o_srv1" tvg-name="Mainz 05 vs FC Köln" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9whl2kryox/image/small" group-title="LIVE | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",Mainz 05 vs FC Köln (LIVE) (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
-
-#EXTINF:-1 tvg-id="vjxm8ghe62k1r6o_srv2" tvg-name="Mainz 05 vs FC Köln" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9whl2kryox/image/small" group-title="LIVE | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",Mainz 05 vs FC Köln (LIVE) (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797693818-0-0-dec4886bdb82240cdaa97931453f190a
-
-#EXTINF:-1 tvg-id="dn1m1ghldzkzmoe_srv1" tvg-name="Leeds United vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Leeds United vs Fulham (LIVE) (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
-
-#EXTINF:-1 tvg-id="dn1m1ghldzkzmoe_srv2" tvg-name="Leeds United vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Leeds United vs Fulham (LIVE) (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797693794-0-0-2d66d0ceab7f134c02a26f395f625aea
-
-#EXTINF:-1 tvg-id="dn1m1ghldzkzmoe_srv3" tvg-name="Leeds United vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Leeds United vs Fulham (LIVE) (Server 3)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797693794-0-0-16e38ec345dcb79f502bf3f97700b912
-
-#EXTINF:-1 tvg-id="dn1m1ghldzkzmoe_srv4" tvg-name="Leeds United vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Leeds United vs Fulham (LIVE) (Server 4)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797693797-0-0-b419575814788349f84a28e18bf280d9
-
-#EXTINF:-1 tvg-id="8yomo4h1jox7q0j_srv1" tvg-name="Manchester City vs Hull City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Manchester City vs Hull City (LIVE) (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="8yomo4h1jox7q0j_srv2" tvg-name="Manchester City vs Hull City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Manchester City vs Hull City (LIVE) (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797693799-0-0-5400b9738921a982514c0d4fe75bc49a
-
-#EXTINF:-1 tvg-id="8yomo4h1jox7q0j_srv3" tvg-name="Manchester City vs Hull City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Manchester City vs Hull City (LIVE) (Server 3)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797693800-0-0-24f57da1ac522379fafa17da478d65d5
-
-#EXTINF:-1 tvg-id="8yomo4h1jox7q0j_srv4" tvg-name="Manchester City vs Hull City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Manchester City vs Hull City (LIVE) (Server 4)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797693802-0-0-75a3184713cc549ba924f578d764a1d7
-
-#EXTINF:-1 tvg-id="8yomo4h1jox7q0j_srv5" tvg-name="Manchester City vs Hull City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Manchester City vs Hull City (LIVE) (Server 5)
-https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
-
-#EXTINF:-1 tvg-id="8yomo4h1jox7q0j_srv6" tvg-name="Manchester City vs Hull City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Manchester City vs Hull City (LIVE) (Server 6)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797693803-0-0-9174ef8990522bb487d000ce58cb109a
-
-#EXTINF:-1 tvg-id="3glrw7hne50yqdy_srv1" tvg-name="AFC Bournemouth vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",AFC Bournemouth vs Coventry City (LIVE) (Server 1)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797693806-0-0-5d4454fbd4cdd9554404b9a36beb2311
-
-#EXTINF:-1 tvg-id="3glrw7hne50yqdy_srv2" tvg-name="AFC Bournemouth vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",AFC Bournemouth vs Coventry City (LIVE) (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797693807-0-0-6ef9028f363b266e87f1cb657c279dc9
-
-#EXTINF:-1 tvg-id="3glrw7hne50yqdy_srv3" tvg-name="AFC Bournemouth vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",AFC Bournemouth vs Coventry City (LIVE) (Server 3)
+#EXTINF:-1 tvg-id="6ypq3nhvywe3md7_srv1" tvg-name="Alverca vs Gil Vicente" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhkgkql07/image/small" group-title="LIVE | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",Alverca vs Gil Vicente (LIVE) (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
 
-#EXTINF:-1 tvg-id="3glrw7hne50yqdy_srv4" tvg-name="AFC Bournemouth vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",AFC Bournemouth vs Coventry City (LIVE) (Server 4)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797693808-0-0-cc68738a842dfb1984be573fa1508d5a
-
-#EXTINF:-1 tvg-id="23xmvkh6jx8jqg8_srv1" tvg-name="Valencia CF vs Espanyol" tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nhd2lmd7o/image/small" group-title="LIVE | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",Valencia CF vs Espanyol (LIVE) (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
-
-#EXTINF:-1 tvg-id="23xmvkh6jx8jqg8_srv2" tvg-name="Valencia CF vs Espanyol" tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nhd2lmd7o/image/small" group-title="LIVE | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",Valencia CF vs Espanyol (LIVE) (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797693820-0-0-36369f547bb2d598b9360961f4060088
+#EXTINF:-1 tvg-id="6ypq3nhvywe3md7_srv2" tvg-name="Alverca vs Gil Vicente" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhkgkql07/image/small" group-title="LIVE | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",Alverca vs Gil Vicente (LIVE) (Server 2)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797707508-0-0-da8986a068b3c46e1189840b0f1ef138
 
 ########################################################
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="3glrw7hnewv4qdy_srv1" tvg-name="Sassuolo vs Parma" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8gh49xpr6od/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 21:00 WIB] Sassuolo vs Parma (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
-
-#EXTINF:-1 tvg-id="3glrw7hnewv4qdy_srv2" tvg-name="Sassuolo vs Parma" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8gh49xpr6od/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 21:00 WIB] Sassuolo vs Parma (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-14.m3u8?auth_key=3000001797693812-0-0-4ae8cef09b5b2019024689b6f0796e67
-
-#EXTINF:-1 tvg-id="dj2ryohl3d2oq1z_srv1" tvg-name="Excelsior SBV vs AZ Alkmaar" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhd8xqwzv/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 22:30 WIB] Excelsior SBV vs AZ Alkmaar (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
-
-#EXTINF:-1 tvg-id="dj2ryohl3d2oq1z_srv2" tvg-name="Excelsior SBV vs AZ Alkmaar" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhd8xqwzv/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 22:30 WIB] Excelsior SBV vs AZ Alkmaar (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-17.m3u8?auth_key=3000001797693821-0-0-c692010eee396a6a015cd1429c653539
-
-#EXTINF:-1 tvg-id="8yomo4h1j7ngq0j_srv1" tvg-name="AC Milan vs Como" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph63er8k0/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:00 WIB] AC Milan vs Como (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
-
-#EXTINF:-1 tvg-id="8yomo4h1j7ngq0j_srv2" tvg-name="AC Milan vs Como" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph63er8k0/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:00 WIB] AC Milan vs Como (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-19.m3u8?auth_key=3000001797693822-0-0-d591972bb798957bfc19238f1915d8df
-
-#EXTINF:-1 tvg-id="8yomo4h1j7ngq0j_srv3" tvg-name="AC Milan vs Como" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph63er8k0/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:00 WIB] AC Milan vs Como (Server 3)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-8.m3u8?auth_key=3000001797693822-0-0-a140a4a5aa30b22859e5ec7f328f41f8
-
-#EXTINF:-1 tvg-id="8yomo4h1j7ngq0j_srv4" tvg-name="AC Milan vs Como" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph63er8k0/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:00 WIB] AC Milan vs Como (Server 4)
-https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
-
 #EXTINF:-1 tvg-id="jw2r09hkdv7orz8_srv1" tvg-name="Liverpool vs Tottenham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] Liverpool vs Tottenham (Server 1)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797693809-0-0-f759415e8260c3448bed0d1bf5615ffa
+https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797707504-0-0-1ab2364a63b599d0b8ef2cc384fe44a1
 
 #EXTINF:-1 tvg-id="jw2r09hkdv7orz8_srv2" tvg-name="Liverpool vs Tottenham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] Liverpool vs Tottenham (Server 2)
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="jw2r09hkdv7orz8_srv3" tvg-name="Liverpool vs Tottenham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] Liverpool vs Tottenham (Server 3)
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=f4c58a06494268854fd3ce19474053cf&wsABSTime=1797737010
+https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=0bde0030de9fb2a7f2b565999e10cdaa&wsABSTime=1797750704
 
 #EXTINF:-1 tvg-id="jw2r09hkdv7orz8_srv4" tvg-name="Liverpool vs Tottenham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] Liverpool vs Tottenham (Server 4)
 https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 
 #EXTINF:-1 tvg-id="jw2r09hkdv7orz8_srv5" tvg-name="Liverpool vs Tottenham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] Liverpool vs Tottenham (Server 5)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-2.m3u8?auth_key=3000001797693810-0-0-3b87ad4eca113a8ce502128358311797
+https://live3909.quarnexedgedelivery.com/livecdn/channel-2.m3u8?auth_key=3000001797707505-0-0-cb0e7eed285cf5ab15b12c4285a81f67
 
 #EXTINF:-1 tvg-id="jw2r09hkdv7orz8_srv6" tvg-name="Liverpool vs Tottenham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] Liverpool vs Tottenham (Server 6)
 https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
 
 #EXTINF:-1 tvg-id="jw2r09hkdv7orz8_srv7" tvg-name="Liverpool vs Tottenham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] Liverpool vs Tottenham (Server 7)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-5.m3u8?auth_key=3000001797693810-0-0-9517bb8b236aaae1b647787085805966
+https://live3909.quarnexedgedelivery.com/livecdn/channel-5.m3u8?auth_key=3000001797707505-0-0-1bc16e34c7bf98c6f59482471db0a1be
 
 #EXTINF:-1 tvg-id="jw2r09hkdv7orz8_srv8" tvg-name="Liverpool vs Tottenham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] Liverpool vs Tottenham (Server 8)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-15.m3u8?auth_key=3000001797693810-0-0-748199eb0d0f6ee00e60bbf7f72832d5
+https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=14c50f7cfa05694aa8fb680c690b4d2d&wsABSTime=1797750705
 
 #EXTINF:-1 tvg-id="jw2r09hkdv7orz8_srv9" tvg-name="Liverpool vs Tottenham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] Liverpool vs Tottenham (Server 9)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-2.m3u8?auth_key=3000001797693811-0-0-ba5aa799fd69e796199f059a3b834ec2
+https://live3909.quarnexedgedelivery.com/livecdn/channel-15.m3u8?auth_key=3000001797707505-0-0-7060e7bb06673308ce04840cf1969ffa
 
 #EXTINF:-1 tvg-id="jw2r09hkdv7orz8_srv10" tvg-name="Liverpool vs Tottenham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] Liverpool vs Tottenham (Server 10)
-https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=e2a321c955db6c830c8c4c198385a71f&wsABSTime=1797737011
+https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=aafc3d3e472dc0752bae9861924406a7&wsABSTime=1797750706
 
 #EXTINF:-1 tvg-id="jw2r09hkdv7orz8_srv11" tvg-name="Liverpool vs Tottenham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] Liverpool vs Tottenham (Server 11)
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=13d4f8bdc4d0cba32c3dadd255b183eb&wsABSTime=1797737011
+https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=72b69e20f57dfb932ad32dbed87f5f86&wsABSTime=1797750706
+
+#EXTINF:-1 tvg-id="23xmvkh6jgyvqg8_srv1" tvg-name="RB Leipzig vs Dortmund" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdleqo9j/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] RB Leipzig vs Dortmund (Server 1)
+https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=ed0a9332b13e044506c20dbc7e9de5c6&wsABSTime=1797750706
+
+#EXTINF:-1 tvg-id="23xmvkh6jgyvqg8_srv2" tvg-name="RB Leipzig vs Dortmund" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdleqo9j/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] RB Leipzig vs Dortmund (Server 2)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-11.m3u8?auth_key=3000001797707506-0-0-0c3d94f39f2a9e188328fa6a8b96d935
 
 #EXTINF:-1 tvg-id="x7lm7phjepzvm2w_srv1" tvg-name="Osasuna vs Villarreal" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehkx5r510/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] Osasuna vs Villarreal (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
 
 #EXTINF:-1 tvg-id="x7lm7phjepzvm2w_srv2" tvg-name="Osasuna vs Villarreal" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehkx5r510/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] Osasuna vs Villarreal (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-24.m3u8?auth_key=3000001797693823-0-0-7b70fdacaa45be5b2a8d10b8fe77586f
-
-#EXTINF:-1 tvg-id="23xmvkh6jgyvqg8_srv1" tvg-name="RB Leipzig vs Dortmund" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdleqo9j/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] RB Leipzig vs Dortmund (Server 1)
-https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=ad8ad41e0f46e9cddd85c0db72e37ac0&wsABSTime=1797737024
-
-#EXTINF:-1 tvg-id="23xmvkh6jgyvqg8_srv2" tvg-name="RB Leipzig vs Dortmund" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdleqo9j/image/small" group-title="UPCOMING | Bundesliga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] RB Leipzig vs Dortmund (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-11.m3u8?auth_key=3000001797693824-0-0-d9be10546d0d387063ba8bb975916268
+https://live3909.quarnexedgedelivery.com/livecdn/channel-24.m3u8?auth_key=3000001797707507-0-0-e0e5c283f18940889a33cd77ed80b9b4
 
 #EXTINF:-1 tvg-id="3glrw7hnellwqdy_srv1" tvg-name="Fortuna Sittard vs Sparta Rotterdam" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh9y4r1ge/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:45 WIB] Fortuna Sittard vs Sparta Rotterdam (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 
 #EXTINF:-1 tvg-id="3glrw7hnellwqdy_srv2" tvg-name="Fortuna Sittard vs Sparta Rotterdam" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh9y4r1ge/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:45 WIB] Fortuna Sittard vs Sparta Rotterdam (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-18.m3u8?auth_key=3000001797693825-0-0-2c2dee2b1f0ea3a155810d159d54eaa8
-
-#EXTINF:-1 tvg-id="6ypq3nhvywe3md7_srv1" tvg-name="Alverca vs Gil Vicente" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhkgkql07/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 01:00 WIB] Alverca vs Gil Vicente (Server 1)
-https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
-
-#EXTINF:-1 tvg-id="6ypq3nhvywe3md7_srv2" tvg-name="Alverca vs Gil Vicente" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhkgkql07/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 01:00 WIB] Alverca vs Gil Vicente (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-4.m3u8?auth_key=3000001797693826-0-0-73efad92c83cb7ccb4d659420d3c9350
+https://live3909.quarnexedgedelivery.com/livecdn/channel-18.m3u8?auth_key=3000001797707507-0-0-6f49a238971e2b76723c8cab4eedceb0
 
 #EXTINF:-1 tvg-id="zp5rzghge7yjq82_srv1" tvg-name="AS Roma vs Juventus" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 02:45 WIB] AS Roma vs Juventus (Server 1)
-https://live1.quickscoreboardz.com/live/channel15.m3u8?wsSecret=12652a8f851128ec4020acffcb089553&wsABSTime=1797737026
+https://live1.quickscoreboardz.com/live/channel15.m3u8?wsSecret=c61a591be4cd4ea7c399b5f4d892f518&wsABSTime=1797750710
 
 #EXTINF:-1 tvg-id="zp5rzghge7yjq82_srv2" tvg-name="AS Roma vs Juventus" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 02:45 WIB] AS Roma vs Juventus (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-15.m3u8?auth_key=3000001797693826-0-0-be13ba71536c22df7796e0201005f744
+https://live3909.quarnexedgedelivery.com/livecdn/channel-15.m3u8?auth_key=3000001797707510-0-0-21c3cf1c8cdf0e475af07c5bf13ec008
 
 #EXTINF:-1 tvg-id="zp5rzghge7yjq82_srv3" tvg-name="AS Roma vs Juventus" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 02:45 WIB] AS Roma vs Juventus (Server 3)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-16.m3u8?auth_key=3000001797693827-0-0-a43841c68dbff4c69c5a58e8e8730581
+https://live3909.quarnexedgedelivery.com/livecdn/channel-16.m3u8?auth_key=3000001797707510-0-0-85771b31ad30b03f0b5048ad0465a715
 
 #EXTINF:-1 tvg-id="zp5rzghge7yjq82_srv4" tvg-name="AS Roma vs Juventus" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 02:45 WIB] AS Roma vs Juventus (Server 4)
 https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
 
 #EXTINF:-1 tvg-id="zp5rzghge7yjq82_srv5" tvg-name="AS Roma vs Juventus" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 02:45 WIB] AS Roma vs Juventus (Server 5)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-15.m3u8?auth_key=3000001797693827-0-0-b35a22d6f6db3dce4ef45ebe218a510c
+https://live3909.quarnexedgedelivery.com/livecdn/channel-15.m3u8?auth_key=3000001797707511-0-0-7d8901265dc08d797767316e686947ea
 
 #EXTINF:-1 tvg-id="3glrw7hn5o7nqdy_srv1" tvg-name="Barcelona vs Real Sociedad" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 03:00 WIB] Barcelona vs Real Sociedad (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="3glrw7hn5o7nqdy_srv2" tvg-name="Barcelona vs Real Sociedad" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 03:00 WIB] Barcelona vs Real Sociedad (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797693828-0-0-24b6ae0acdcbc845fea74bf5b03d91b4
+https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797707506-0-0-433d809c9086e95b0d70298f78b3a269
 
 #EXTINF:-1 tvg-id="3glrw7hn5o7nqdy_srv3" tvg-name="Barcelona vs Real Sociedad" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 03:00 WIB] Barcelona vs Real Sociedad (Server 3)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-3.m3u8?auth_key=3000001797693828-0-0-d9a4121c7ad0f2da038cd23611c9e807
+https://live3909.quarnexedgedelivery.com/livecdn/channel-3.m3u8?auth_key=3000001797707507-0-0-f0d05500b38cab36f446db6534fad0fa
 
 #EXTINF:-1 tvg-id="3glrw7hn5o7nqdy_srv4" tvg-name="Barcelona vs Real Sociedad" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 03:00 WIB] Barcelona vs Real Sociedad (Server 4)
-https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=19e57102c678b36729dfa782533ef78b&wsABSTime=1797737028
+https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=c0ab6940852fcece95713331afd9be51&wsABSTime=1797750707
+
+#EXTINF:-1 tvg-id="3glrw7hn5o7nqdy_srv5" tvg-name="Barcelona vs Real Sociedad" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 03:00 WIB] Barcelona vs Real Sociedad (Server 5)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797707507-0-0-90c2cf104c50b06159cdcab2a0f77de3
 
 #EXTINF:-1 tvg-id="x7lm7phjd550m2w_srv1" tvg-name="FC Utrecht vs SC Heerenveen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhdzyqwzv/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 03:00 WIB] FC Utrecht vs SC Heerenveen (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
 
 #EXTINF:-1 tvg-id="x7lm7phjd550m2w_srv2" tvg-name="FC Utrecht vs SC Heerenveen" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhdzyqwzv/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 03:00 WIB] FC Utrecht vs SC Heerenveen (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-22.m3u8?auth_key=3000001797693829-0-0-48e9aae124904fd64aa682dc34bfea02
+https://live3909.quarnexedgedelivery.com/livecdn/channel-22.m3u8?auth_key=3000001797707511-0-0-890a520403d71b0165f6891c8fa317d0
 
 #EXTINF:-1 tvg-id="pxwrxlhy8jeyryk_srv1" tvg-name="FC Arouca vs Casa Pia AC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h8ydkq86p/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 03:30 WIB] FC Arouca vs Casa Pia AC (Server 1)
 https://live3979.zundrixmediapipeline.com/live/channel23.m3u8
 
 #EXTINF:-1 tvg-id="pxwrxlhy8jeyryk_srv2" tvg-name="FC Arouca vs Casa Pia AC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h8ydkq86p/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 03:30 WIB] FC Arouca vs Casa Pia AC (Server 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-23.m3u8?auth_key=3000001797693830-0-0-64470140ef0d676e461d6c0c1fdcfc2c
+https://live3909.quarnexedgedelivery.com/livecdn/channel-23.m3u8?auth_key=3000001797707511-0-0-dfbd554d32219ccd5ac29eec69ec97ec
+
+#EXTINF:-1 tvg-id="965mkyhk6dn8r1g_srv1" tvg-name="Arema FC vs Persib Bandung" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 15:30 WIB] Arema FC vs Persib Bandung (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
+
+#EXTINF:-1 tvg-id="965mkyhk6dn8r1g_srv2" tvg-name="Arema FC vs Persib Bandung" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 15:30 WIB] Arema FC vs Persib Bandung (Server 2)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-6.m3u8?auth_key=3000001797707511-0-0-4d5a1809276f21d0d92c03884cc6c8b4
+
+#EXTINF:-1 tvg-id="ednm9whw3ygwryo_srv1" tvg-name="Bhayangkara Presisi vs Borneo FC Samarinda" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4hex4dq86p/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 15:30 WIB] Bhayangkara Presisi vs Borneo FC Samarinda (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
+
+#EXTINF:-1 tvg-id="ednm9whw3ygwryo_srv2" tvg-name="Bhayangkara Presisi vs Borneo FC Samarinda" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4hex4dq86p/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 15:30 WIB] Bhayangkara Presisi vs Borneo FC Samarinda (Server 2)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-11.m3u8?auth_key=3000001797707512-0-0-007c7a6dc9cf62dfcb6ce01b4589e103
+
+#EXTINF:-1 tvg-id="965mkyhkp9wdr1g" tvg-name="PSPS Riau vs Sumsel United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phw49ym2wd/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 15:30 WIB] PSPS Riau vs Sumsel United
+https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=dce2c9afcef70c8a60fb1817c6d460f2&wsABSTime=1797750712
+
+#EXTINF:-1 tvg-id="6ypq3nhvxdy3md7" tvg-name="Barito Putera vs PSBS Biak" tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekh989lrepz/image/small" group-title="UPCOMING | Liga 2 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 15:30 WIB] Barito Putera vs PSBS Biak
+https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=704cfdbca8890a4679f2ab7f0bfa97c3&wsABSTime=1797750712
+
+#EXTINF:-1 tvg-id="6ypq3nhvd41xmd7_srv1" tvg-name="NEC Nijmegen vs ADO Den Haag" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekh4yzrepz/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 18:15 WIB] NEC Nijmegen vs ADO Den Haag (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
+
+#EXTINF:-1 tvg-id="6ypq3nhvd41xmd7_srv2" tvg-name="NEC Nijmegen vs ADO Den Haag" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekh4yzrepz/image/small" group-title="UPCOMING | Eredivisie" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 18:15 WIB] NEC Nijmegen vs ADO Den Haag (Server 2)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-16.m3u8?auth_key=3000001797707513-0-0-6aa38ed04946f88398a258c1b74dc3c2
+
+#EXTINF:-1 tvg-id="l5ergph4jo9pr8k_srv1" tvg-name="Fiorentina vs Bologna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 18:30 WIB] Fiorentina vs Bologna (Server 1)
+https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
+
+#EXTINF:-1 tvg-id="l5ergph4jo9pr8k_srv2" tvg-name="Fiorentina vs Bologna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 18:30 WIB] Fiorentina vs Bologna (Server 2)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-15.m3u8?auth_key=3000001797707513-0-0-368c0df257dd94d4b3ecf89197cf7dc3
+
+#EXTINF:-1 tvg-id="l5ergph4jo9pr8k_srv3" tvg-name="Fiorentina vs Bologna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 18:30 WIB] Fiorentina vs Bologna (Server 3)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-2.m3u8?auth_key=3000001797707514-0-0-b6e9a86d4f8b0295d7f4453e9aa1336b
+
+#EXTINF:-1 tvg-id="l5ergph4jo9pr8k_srv4" tvg-name="Fiorentina vs Bologna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 18:30 WIB] Fiorentina vs Bologna (Server 4)
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
+
+#EXTINF:-1 tvg-id="l5ergph4jo9pr8k_srv5" tvg-name="Fiorentina vs Bologna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 18:30 WIB] Fiorentina vs Bologna (Server 5)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-15.m3u8?auth_key=3000001797707514-0-0-97fd8974f6c911b6f02e56a9a00f7e0a
