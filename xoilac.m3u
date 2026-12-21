@@ -1,66 +1,95 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"
 
 ########################################################
-## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
-########################################################
-
-#EXTINF:-1 tvg-id="zp5rzgh37ge6q82" tvg-name="Waterhouse FC vs Portmore United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4y2omoep/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Waterhouse FC vs Portmore United (LIVE)
-https://live2.jorvakstreamcache.com/live/channel16.m3u8
-
-########################################################
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="y39mp1h62g1omoj" tvg-name="Isenmulang Kalteng vs PSM Makassar" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh16p9md7o/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[21/12 15:30 WIB] Isenmulang Kalteng vs PSM Makassar
-https://live2686.quazrixlivedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797809432-0-0-66154cdf91201319237f04ff2f60d85a
+#EXTINF:-1 tvg-id="y39mp1h62g1omoj_srv1" tvg-name="Isenmulang Kalteng vs PSM Makassar" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh16p9md7o/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[21/12 15:30 WIB] Isenmulang Kalteng vs PSM Makassar (Server 1)
+https://live1080.nyxelledgepipeline.com/live/channel16.m3u8
+
+#EXTINF:-1 tvg-id="y39mp1h62g1omoj_srv2" tvg-name="Isenmulang Kalteng vs PSM Makassar" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh16p9md7o/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[21/12 15:30 WIB] Isenmulang Kalteng vs PSM Makassar (Server 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-16.m3u8?auth_key=3000001797820731-0-0-9ccab41bbb7428c4b290133b9f26da12
 
 #EXTINF:-1 tvg-id="1l4rjnh98980m7v" tvg-name="Mara Sugar FC vs Muranga" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnhxl3nm7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[21/12 19:00 WIB] Mara Sugar FC vs Muranga
-https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=f8e3f22dbd75f9e645c6d8510f2c9164&wsABSTime=1797852634
+https://live1.zelvarmediatransit.com/live/channel2.m3u8?wsSecret=fdd6f0283080d34b648c6724b2ff6837&wsABSTime=1797863932
 
 #EXTINF:-1 tvg-id="23xmvkh6e6elqg8" tvg-name="Tusker vs 3K FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyh732pr1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[21/12 20:00 WIB] Tusker vs 3K FC
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=2360e6013624aa92af335ba5f2b9ac7e&wsABSTime=1797852637
+https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=30bdcb25141d2774749f57654b097939&wsABSTime=1797863932
 
 #EXTINF:-1 tvg-id="23xmvkhyvj5yqg8" tvg-name="Negele Arsi vs Welwalo Adigrat" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghxvgjr6od/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[21/12 20:00 WIB] Negele Arsi vs Welwalo Adigrat
-https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=fba965e3ce25bcb6bf6171b13fbb3566&wsABSTime=1797852638
+https://live1.zelvarmediatransit.com/live/channel11.m3u8?wsSecret=f375cd487fb39795697e4ae03f55a076&wsABSTime=1797863933
 
 #EXTINF:-1 tvg-id="n54qllhnlyw5qvy" tvg-name="Ranchers Bees vs Kun Khalifat FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7hv9gqdyj/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[21/12 22:00 WIB] Ranchers Bees vs Kun Khalifat FC
-https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=bceaf7a7bd5d23adc8d088ebf82877f7&wsABSTime=1797852640
+https://live1.zelvarmediatransit.com/live/channel4.m3u8?wsSecret=44cc268690c4f40f7f838457d3e1ed13&wsABSTime=1797863933
 
-#EXTINF:-1 tvg-id="n54qllhng816qvy" tvg-name="Rio Ave vs Benfica" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hp5dq0j6/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 01:45 WIB] Rio Ave vs Benfica
-https://live2686.quazrixlivedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797809441-0-0-afb6c98cf4a76bff54165ffe8113fa95
+#EXTINF:-1 tvg-id="n54qllhng816qvy_srv1" tvg-name="Rio Ave vs Benfica" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hp5dq0j6/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 01:45 WIB] Rio Ave vs Benfica (Server 1)
+https://live1080.nyxelledgepipeline.com/live/channel12.m3u8
+
+#EXTINF:-1 tvg-id="n54qllhng816qvy_srv2" tvg-name="Rio Ave vs Benfica" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hp5dq0j6/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 01:45 WIB] Rio Ave vs Benfica (Server 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-12.m3u8?auth_key=3000001797820734-0-0-ccbdca0a23e3336ef50cdee4b6ff3d96
 
 #EXTINF:-1 tvg-id="l5ergph4zo82r8k" tvg-name="Nottingham Forest U21 vs Borussia Dortmund II" tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlh1j8wryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 02:00 WIB] Nottingham Forest U21 vs Borussia Dortmund II
-https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=aab529e128991ab7ce05029aaa7dacd9&wsABSTime=1797852642
+https://live1.zelvarmediatransit.com/live/channel3.m3u8?wsSecret=3ba08cbd1bdc275c39c04aa01e9c191c&wsABSTime=1797863934
 
-#EXTINF:-1 tvg-id="318q66hxdpndqo9" tvg-name="Chelsea vs Aston Villa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:00 WIB] Chelsea vs Aston Villa
-https://live2686.quazrixlivedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797809435-0-0-4f13ca3fbb6cfeb1cea87278bab19d9a
+#EXTINF:-1 tvg-id="318q66hxdpndqo9_srv1" tvg-name="Chelsea vs Aston Villa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:00 WIB] Chelsea vs Aston Villa (Server 1)
+https://live1.zelvarmediatransit.com/live/channel15.m3u8?wsSecret=d7748ec07fee43d48161f618c4ca64ff&wsABSTime=1797863932
 
-#EXTINF:-1 tvg-id="8yomo4h1oz34q0j" tvg-name="Athletic Bilbao vs Real Betis" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhd6yqwzv/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:00 WIB] Athletic Bilbao vs Real Betis
-https://live2686.quazrixlivedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797809444-0-0-cca8b4c48061ee12c29ba1a64d7a34db
+#EXTINF:-1 tvg-id="318q66hxdpndqo9_srv2" tvg-name="Chelsea vs Aston Villa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:00 WIB] Chelsea vs Aston Villa (Server 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-15.m3u8?auth_key=3000001797820732-0-0-383d4e8b2aa97f89223b6e833ec09465
 
-#EXTINF:-1 tvg-id="x7lm7phjyw82m2w" tvg-name="FC Famalicao vs FC Porto" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h3yk3mojx/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:45 WIB] FC Famalicao vs FC Porto
-https://live2686.quazrixlivedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797809445-0-0-e4b0781a33aba25bf8771bb53b562d88
+#EXTINF:-1 tvg-id="318q66hxdpndqo9_srv3" tvg-name="Chelsea vs Aston Villa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:00 WIB] Chelsea vs Aston Villa (Server 3)
+https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
+
+#EXTINF:-1 tvg-id="318q66hxdpndqo9_srv4" tvg-name="Chelsea vs Aston Villa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:00 WIB] Chelsea vs Aston Villa (Server 4)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-11.m3u8?auth_key=3000001797820733-0-0-e68aa98906ae46b81636d92b6c6d728c
+
+#EXTINF:-1 tvg-id="318q66hxdpndqo9_srv5" tvg-name="Chelsea vs Aston Villa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:00 WIB] Chelsea vs Aston Villa (Server 5)
+https://live1.zelvarmediatransit.com/live/channel16.m3u8?wsSecret=8529da2d5335ec472693f70c2e23a191&wsABSTime=1797863933
+
+#EXTINF:-1 tvg-id="318q66hxdpndqo9_srv6" tvg-name="Chelsea vs Aston Villa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:00 WIB] Chelsea vs Aston Villa (Server 6)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-16.m3u8?auth_key=3000001797820733-0-0-60c97ded8bbe9690e1e0397a1298a354
+
+#EXTINF:-1 tvg-id="8yomo4h1oz34q0j_srv1" tvg-name="Athletic Bilbao vs Real Betis" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhd6yqwzv/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:00 WIB] Athletic Bilbao vs Real Betis (Server 1)
+https://live1080.nyxelledgepipeline.com/live/channel2.m3u8
+
+#EXTINF:-1 tvg-id="8yomo4h1oz34q0j_srv2" tvg-name="Athletic Bilbao vs Real Betis" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhd6yqwzv/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:00 WIB] Athletic Bilbao vs Real Betis (Server 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-2.m3u8?auth_key=3000001797820735-0-0-4987d0fa7c75a672cac9ba55de81f565
+
+#EXTINF:-1 tvg-id="8yomo4h1oz34q0j_srv3" tvg-name="Athletic Bilbao vs Real Betis" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhd6yqwzv/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:00 WIB] Athletic Bilbao vs Real Betis (Server 3)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-4.m3u8?auth_key=3000001797820735-0-0-78af4398c0f739062ac7069ad49c1afd
+
+#EXTINF:-1 tvg-id="8yomo4h1oz34q0j_srv4" tvg-name="Athletic Bilbao vs Real Betis" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhd6yqwzv/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:00 WIB] Athletic Bilbao vs Real Betis (Server 4)
+https://live1.zelvarmediatransit.com/live/channel4.m3u8?wsSecret=d2d7fd3fb01f7a3b567617c808786ecc&wsABSTime=1797863935
+
+#EXTINF:-1 tvg-id="x7lm7phjyw82m2w_srv1" tvg-name="FC Famalicao vs FC Porto" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h3yk3mojx/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:45 WIB] FC Famalicao vs FC Porto (Server 1)
+https://live1080.nyxelledgepipeline.com/live/channel3.m3u8
+
+#EXTINF:-1 tvg-id="x7lm7phjyw82m2w_srv2" tvg-name="FC Famalicao vs FC Porto" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h3yk3mojx/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 03:45 WIB] FC Famalicao vs FC Porto (Server 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-3.m3u8?auth_key=3000001797820736-0-0-fda3126c2ebcc35cfdcb5b697e28e9d1
 
 #EXTINF:-1 tvg-id="1l4rjnhn19p4m7v" tvg-name="Chapelton vs Montego Bay Utd" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4hv91eq86p/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 05:05 WIB] Chapelton vs Montego Bay Utd
-https://live1.quickscoreboardz.com/live/channel1.m3u8?wsSecret=b25b983be01816e233e409329466c9f3&wsABSTime=1797852646
+https://live1.zelvarmediatransit.com/live/channel1.m3u8?wsSecret=7eb29bdb13af3684197dde89a654b645&wsABSTime=1797863936
 
-#EXTINF:-1 tvg-id="4jwq2ghgkndnm0v" tvg-name="Arnett Gardens vs Racing United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h31n8mojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 08:00 WIB] Arnett Gardens vs Racing United
-https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=4fab61e53f8fbe5f00cf5991f520e010&wsABSTime=1797852648
+#EXTINF:-1 tvg-id="4jwq2ghgkndnm0v_srv1" tvg-name="Arnett Gardens vs Racing United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h31n8mojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 08:00 WIB] Arnett Gardens vs Racing United (Server 1)
+https://live1080.nyxelledgepipeline.com/live/channel17.m3u8
+
+#EXTINF:-1 tvg-id="4jwq2ghgkndnm0v_srv2" tvg-name="Arnett Gardens vs Racing United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h31n8mojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 08:00 WIB] Arnett Gardens vs Racing United (Server 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-17.m3u8?auth_key=3000001797820736-0-0-bc419b8fefc10b79277380ffd42afab5
 
 #EXTINF:-1 tvg-id="318q66hx5yjdqo9" tvg-name="Java United F.C. vs PSS Sleman" tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekh324grepz/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 15:30 WIB] Java United F.C. vs PSS Sleman
-https://live2686.quazrixlivedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797809449-0-0-8f7d963956bf8fe13b5db9806224e273
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001797820737-0-0-ee5800a795f00853656441859c14b80b
 
 #EXTINF:-1 tvg-id="dn1m1ghlwy8zmoe" tvg-name="PSIM Yogyakarta vs Garudayaksa FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh51zzmd7o/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 15:30 WIB] PSIM Yogyakarta vs Garudayaksa FC
-https://live2686.quazrixlivedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797809451-0-0-a73cfb3ec169695c3e60ee7bd589c193
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001797820737-0-0-ee5800a795f00853656441859c14b80b
 
 #EXTINF:-1 tvg-id="k82rekhg7p3jrep" tvg-name="Dewa United FC vs Bali United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllh8z1pqvy9/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 15:30 WIB] Dewa United FC vs Bali United
-https://live2686.quazrixlivedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797809452-0-0-3e2ed3b0118a155857196a9566854962
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001797820737-0-0-ee5800a795f00853656441859c14b80b
 
 #EXTINF:-1 tvg-id="4wyrn4h6kpvpq86" tvg-name="Persebaya vs Persik Kediri" tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekh931jrepz/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 19:00 WIB] Persebaya vs Persik Kediri
-https://live2686.quazrixlivedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797809453-0-0-f746307a28208918a85a0fd6cb942034
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001797820737-0-0-ee5800a795f00853656441859c14b80b
 
 #EXTINF:-1 tvg-id="l5ergph49xn1r8k" tvg-name="Persijap Jepara vs Persija Jakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hldwdrz84/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 19:00 WIB] Persijap Jepara vs Persija Jakarta
-https://live2686.quazrixlivedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797809455-0-0-a483eaaa1426a32a963516ea67c753c8
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001797820737-0-0-ee5800a795f00853656441859c14b80b
 
 #EXTINF:-1 tvg-id="8yomo4hyk2d4q0j" tvg-name="Merreikh Al Thagher vs Al Shorta Club Al Qadarif" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphpg13r8k0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[22/12 21:00 WIB] Merreikh Al Thagher vs Al Shorta Club Al Qadarif
-https://live1.quickscoreboardz.com/live/channel10.m3u8?wsSecret=091ddfb6eeb1fcb29f9d0a0e455fd0a3&wsABSTime=1797852656
+https://live1.zelvarmediatransit.com/live/channel10.m3u8?wsSecret=50e1d8da73dcb0b46f8a02ba207796e1&wsABSTime=1797863937
