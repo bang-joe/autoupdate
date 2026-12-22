@@ -1,53 +1,54 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"
 
 ########################################################
-## [JADWAL] PERTANDINGAN MENDATANG
+## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
 ########################################################
 
-#EXTINF:-1 tvg-id="3glrw7hn2y64qdy_srv1" tvg-name="Sporting Braga vs Viseu" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8ghoojr6od/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 01:45 WIB] Sporting Braga vs Viseu (Server 1)
-https://live1080.nyxelledgepipeline.com/live/channel15.m3u8
+#EXTINF:-1 tvg-id="y39mp1h6ne2kmoj" tvg-name="Caernarfon vs Haverfordwest County" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phe9ym2wd/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Caernarfon vs Haverfordwest County (LIVE)
+https://live2.jorvakstreamcache.com/live/channel16.m3u8
 
-#EXTINF:-1 tvg-id="3glrw7hn2y64qdy_srv2" tvg-name="Sporting Braga vs Viseu" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8ghoojr6od/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 01:45 WIB] Sporting Braga vs Viseu (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-15.m3u8?auth_key=3000001797953287-0-0-4e15436db52acd2bce5bb0548f65510a
-
-#EXTINF:-1 tvg-id="zp5rzghgvp4kq82_srv1" tvg-name="Sporting CP vs Estoril" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllhyydqvy9/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 03:45 WIB] Sporting CP vs Estoril (Server 1)
+#EXTINF:-1 tvg-id="zp5rzghgvp4kq82_srv1" tvg-name="Sporting CP vs Estoril" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllhyydqvy9/image/small" group-title="LIVE | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",Sporting CP vs Estoril (LIVE) (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel22.m3u8
 
-#EXTINF:-1 tvg-id="zp5rzghgvp4kq82_srv2" tvg-name="Sporting CP vs Estoril" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllhyydqvy9/image/small" group-title="UPCOMING | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 03:45 WIB] Sporting CP vs Estoril (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-22.m3u8?auth_key=3000001797953289-0-0-4ffe4022485b805bb7a91dd838c6f015
+#EXTINF:-1 tvg-id="zp5rzghgvp4kq82_srv2" tvg-name="Sporting CP vs Estoril" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllhyydqvy9/image/small" group-title="LIVE | Primeira Liga Portugal" tvg-country="ID" tvg-language="Indonesian" catchup="false",Sporting CP vs Estoril (LIVE) (Server 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001797973032-0-0-0a3163f062288ddd1019b2e6b4895b85
+
+########################################################
+## [JADWAL] PERTANDINGAN MENDATANG
+########################################################
 
 #EXTINF:-1 tvg-id="l7oqdehg5wlvr51_srv1" tvg-name="Madura United vs Persita" tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7h1381qdyj/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 15:30 WIB] Madura United vs Persita (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
 
 #EXTINF:-1 tvg-id="l7oqdehg5wlvr51_srv2" tvg-name="Madura United vs Persita" tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7h1381qdyj/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 15:30 WIB] Madura United vs Persita (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-11.m3u8?auth_key=3000001797953290-0-0-89857238c25481b553ccf91b150dc05b
+https://live2.vortexstreamnodecdn.com/livecdn/channel-11.m3u8?auth_key=3000001797973034-0-0-5d63dd4f02dac6829f8396f2b329ffd3
 
 #EXTINF:-1 tvg-id="dj2ryohlz6n8q1z_srv1" tvg-name="Persib Bandung vs Bhayangkara Presisi" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8gh4z7xr6od/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 19:00 WIB] Persib Bandung vs Bhayangkara Presisi (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel12.m3u8
 
 #EXTINF:-1 tvg-id="dj2ryohlz6n8q1z_srv2" tvg-name="Persib Bandung vs Bhayangkara Presisi" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8gh4z7xr6od/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 19:00 WIB] Persib Bandung vs Bhayangkara Presisi (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-12.m3u8?auth_key=3000001797953291-0-0-2eb9d60a166ef633120357dc098d32e5
+https://live2.vortexstreamnodecdn.com/livecdn/channel-12.m3u8?auth_key=3000001797973035-0-0-63ce99528ce3977f3204f1291ae31f60
 
 #EXTINF:-1 tvg-id="vjxm8ghkv7vgr6o" tvg-name="Al-Abbassieh FC vs Al Ansar SC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyhnz06r1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 19:15 WIB] Al-Abbassieh FC vs Al Ansar SC
-https://live1.zelvarmediatransit.com/live/channel2.m3u8?wsSecret=09d7dc10cfe03970921bf14c9586b4d5&wsABSTime=1797996492
+https://live1.zelvarmediatransit.com/live/channel2.m3u8?wsSecret=90fbb9b20baad2dc972368a41e02c6db&wsABSTime=1798016237
 
 #EXTINF:-1 tvg-id="y0or5jh94zzpqwz" tvg-name="Homs Al Fidaa SC vs Al-Karamah" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph9d2r8k0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 20:00 WIB] Homs Al Fidaa SC vs Al-Karamah
-https://live1.zelvarmediatransit.com/live/channel3.m3u8?wsSecret=1c1aa2a6d284edce67ee9784b0468871&wsABSTime=1797996493
+https://live1.zelvarmediatransit.com/live/channel3.m3u8?wsSecret=a7a88ec71986b7b2ac9e8f7fb70dcb2c&wsABSTime=1798016238
 
-#EXTINF:-1 tvg-id="3glrw7h41jvnqdy" tvg-name="Al Taqadom vs Al Hilal ESC El Fasher" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh18dvmd7o/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 21:00 WIB] Al Taqadom vs Al Hilal ESC El Fasher
-https://live1.zelvarmediatransit.com/live/channel4.m3u8?wsSecret=9598798239e2445616a431c5eed51b0e&wsABSTime=1797996495
+#EXTINF:-1 tvg-id="3glrw7h41jvnqdy" tvg-name="Al Taqadom vs Al Hilal ESC El Fasher" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh18dvmd7o/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 20:00 WIB] Al Taqadom vs Al Hilal ESC El Fasher
+https://live1.zelvarmediatransit.com/live/channel4.m3u8?wsSecret=e050198031dcea6906ed048c018cdde6&wsABSTime=1798016239
 
 #EXTINF:-1 tvg-id="dj2ryoh7y7vxq1z" tvg-name="Portmore United vs Cavalier FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8gh4x9jr6od/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 03:00 WIB] Portmore United vs Cavalier FC
-https://live1.zelvarmediatransit.com/live/channel9.m3u8?wsSecret=188c9fe1fd06c5dc786921e497688b48&wsABSTime=1797996496
+https://live1.zelvarmediatransit.com/live/channel9.m3u8?wsSecret=7aeb88884771acce2b99cc677f76496a&wsABSTime=1798016240
 
 #EXTINF:-1 tvg-id="8yomo4hykye3q0j_srv1" tvg-name="Waterhouse FC vs Humble Lions" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4y2omoep/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 06:00 WIB] Waterhouse FC vs Humble Lions (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel4.m3u8
 
 #EXTINF:-1 tvg-id="8yomo4hykye3q0j_srv2" tvg-name="Waterhouse FC vs Humble Lions" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4y2omoep/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 06:00 WIB] Waterhouse FC vs Humble Lions (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-4.m3u8?auth_key=3000001797953297-0-0-205cf9aecad7d4499fc30265ad0025a0
+https://live2.vortexstreamnodecdn.com/livecdn/channel-4.m3u8?auth_key=3000001797973041-0-0-6875d1826ce4860b7eaf1bd88dd6e1ad
 
 #EXTINF:-1 tvg-id="jw2r09hkoyworz8_srv1" tvg-name="Borneo FC Samarinda vs Arema FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghg2jlr6od/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 15:30 WIB] Borneo FC Samarinda vs Arema FC (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel5.m3u8
 
 #EXTINF:-1 tvg-id="jw2r09hkoyworz8_srv2" tvg-name="Borneo FC Samarinda vs Arema FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghg2jlr6od/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 15:30 WIB] Borneo FC Samarinda vs Arema FC (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001797953298-0-0-ea99264888f09ae9f7426657b54e8255
+https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001797973043-0-0-e04eec3bce1954fd4334986ec00f7f0f
