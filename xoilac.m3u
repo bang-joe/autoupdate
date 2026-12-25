@@ -1,159 +1,179 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"
 
 ########################################################
-## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
-########################################################
-
-#EXTINF:-1 tvg-id="4jwq2ghgkdevm0v" tvg-name="AS Douanes Nouakchott vs ASC Police" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jhewd6qwzv/image/small" group-title="LIVE | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",AS Douanes Nouakchott vs ASC Police (LIVE)
-https://live2.jorvakstreamcache.com/live/channel16.m3u8
-
-########################################################
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
-
-#EXTINF:-1 tvg-id="l5ergphko65gr8k" tvg-name="Al Ahly Benghazi vs Al Sadaqa FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh64zem7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[25/12 23:00 WIB] Al Ahly Benghazi vs Al Sadaqa FC
-https://live1.zelvarmediatransit.com/live/channel10.m3u8?wsSecret=ab8e132d301e64ed7340cb0f25dca375&wsABSTime=1798263901
-
-#EXTINF:-1 tvg-id="l7oqdehj4nezr51" tvg-name="ODI SC vs Club Eagles" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh18v5m0ve/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[25/12 23:00 WIB] ODI SC vs Club Eagles
-https://live1.zelvarmediatransit.com/live/channel16.m3u8?wsSecret=737b88d7c28797cf0ada6df105d25066&wsABSTime=1798263903
-
-#EXTINF:-1 tvg-id="k82rekh29dw8rep" tvg-name="ASC Gendrim vs Nouakchott King" tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyhnlk8r1ge/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 02:50 WIB] ASC Gendrim vs Nouakchott King
-https://live1.zelvarmediatransit.com/live/channel13.m3u8?wsSecret=23d3d30bd82f55658b35c07499b12b55&wsABSTime=1798263907
 
 #EXTINF:-1 tvg-id="2y8m4zh5ky10ql0_srv1" tvg-name="Bali United vs Persebaya" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1ghe757moep/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 15:30 WIB] Bali United vs Persebaya (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel19.m3u8
 
 #EXTINF:-1 tvg-id="2y8m4zh5ky10ql0_srv2" tvg-name="Bali United vs Persebaya" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1ghe757moep/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 15:30 WIB] Bali United vs Persebaya (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-19.m3u8?auth_key=3000001798220710-0-0-588c9303c895b71e5d58c2159fbf4d37
+https://live2.vortexstreamnodecdn.com/livecdn/channel-19.m3u8?auth_key=3000001798236719-0-0-7c6fec26cb975c854e13f2c1420e9373
 
 #EXTINF:-1 tvg-id="8yomo4h1dlz7q0j_srv1" tvg-name="Java United F.C. vs Dewa United FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekh324grepz/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 15:30 WIB] Java United F.C. vs Dewa United FC (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel6.m3u8
 
 #EXTINF:-1 tvg-id="8yomo4h1dlz7q0j_srv2" tvg-name="Java United F.C. vs Dewa United FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekh324grepz/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 15:30 WIB] Java United F.C. vs Dewa United FC (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798220711-0-0-6cec13466bf59d11c30f5967039e987b
+https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798236720-0-0-3ce7a221c716867b85f81beca2b5a533
 
 #EXTINF:-1 tvg-id="4wyrn4hyzdpeq86" tvg-name="FUMC Club vs Brothers Union" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jh4yxkqwzv/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 15:30 WIB] FUMC Club vs Brothers Union
-https://live1.zelvarmediatransit.com/live/channel9.m3u8?wsSecret=a12126fd0f7f97674156947558bc536b&wsABSTime=1798263912
+https://live1.zelvarmediatransit.com/live/channel9.m3u8?wsSecret=5358c8f7b3354d374982e455a4ad5265&wsABSTime=1798279921
 
 #EXTINF:-1 tvg-id="dn1m1gh9vny4moe_srv1" tvg-name="MSPCC City Club vs Abahani Limited" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh1glymd7o/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 15:30 WIB] MSPCC City Club vs Abahani Limited (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel8.m3u8
 
 #EXTINF:-1 tvg-id="dn1m1gh9vny4moe_srv2" tvg-name="MSPCC City Club vs Abahani Limited" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh1glymd7o/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 15:30 WIB] MSPCC City Club vs Abahani Limited (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-8.m3u8?auth_key=3000001798220713-0-0-8ab070750f141fbf1b7efa1b479a12dc
+https://live2.vortexstreamnodecdn.com/livecdn/channel-8.m3u8?auth_key=3000001798236722-0-0-7fd36765f0b9d35597da7ab7dae0ae80
 
 #EXTINF:-1 tvg-id="jw2r09h54xyjrz8" tvg-name="Rahmatgonj MFS vs Fortis FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1ghexe0moep/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 15:30 WIB] Rahmatgonj MFS vs Fortis FC
-https://live1.zelvarmediatransit.com/live/channel11.m3u8?wsSecret=c0f22520183dfe786e16c5aa22c87e33&wsABSTime=1798263915
+https://live1.zelvarmediatransit.com/live/channel11.m3u8?wsSecret=eb24af0a188aff1b2ad7209e4cbf5c36&wsABSTime=1798279923
 
 #EXTINF:-1 tvg-id="3glrw7hnv2oyqdy_srv1" tvg-name="PSS Sleman vs Persija Jakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergph3lnzr8k0/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:00 WIB] PSS Sleman vs Persija Jakarta (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel12.m3u8
 
 #EXTINF:-1 tvg-id="3glrw7hnv2oyqdy_srv2" tvg-name="PSS Sleman vs Persija Jakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergph3lnzr8k0/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:00 WIB] PSS Sleman vs Persija Jakarta (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-12.m3u8?auth_key=3000001798220716-0-0-31aacd28892d6089b4032614b3a91457
+https://live2.vortexstreamnodecdn.com/livecdn/channel-12.m3u8?auth_key=3000001798236724-0-0-60f06e7a11330c671db706aabdf1c5be
 
 #EXTINF:-1 tvg-id="6ypq3nhvjy15md7_srv1" tvg-name="Garudayaksa FC vs Isenmulang Kalteng" tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7ho791qdyj/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:00 WIB] Garudayaksa FC vs Isenmulang Kalteng (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel22.m3u8
 
 #EXTINF:-1 tvg-id="6ypq3nhvjy15md7_srv2" tvg-name="Garudayaksa FC vs Isenmulang Kalteng" tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7ho791qdyj/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:00 WIB] Garudayaksa FC vs Isenmulang Kalteng (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-22.m3u8?auth_key=3000001798220717-0-0-f8b36baa74b893b4aad9cf03c15ef63c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-22.m3u8?auth_key=3000001798236725-0-0-2ba481603003555f5eb4edc8467604ff
 
 #EXTINF:-1 tvg-id="pxwrxlhyk8v9ryk_srv1" tvg-name="Persijap Jepara vs PSM Makassar" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hldwdrz84/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:00 WIB] Persijap Jepara vs PSM Makassar (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel3.m3u8
 
 #EXTINF:-1 tvg-id="pxwrxlhyk8v9ryk_srv2" tvg-name="Persijap Jepara vs PSM Makassar" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hldwdrz84/image/small" group-title="UPCOMING | Liga 1 Indonesia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:00 WIB] Persijap Jepara vs PSM Makassar (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-3.m3u8?auth_key=3000001798220718-0-0-a3216a7f860c99e9e11246635a3b519c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-3.m3u8?auth_key=3000001798236726-0-0-8fdc5588d7f1a521200abd11faf83cc6
 
 #EXTINF:-1 tvg-id="3glrw7hn5gv8qdy" tvg-name="Barry Town United vs Pen-y-Bont FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hlo0drz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:00 WIB] Barry Town United vs Pen-y-Bont FC
-https://live1.zelvarmediatransit.com/live/channel6.m3u8?wsSecret=40ac5ab81ddb1655017deaed959fcd94&wsABSTime=1798263919
+https://live1.zelvarmediatransit.com/live/channel6.m3u8?wsSecret=6043fc62d875b777edbdb79883127581&wsABSTime=1798279927
 
 #EXTINF:-1 tvg-id="965mkyhk9x58r1g_srv1" tvg-name="Aston Villa vs Leeds United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:30 WIB] Aston Villa vs Leeds United (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="965mkyhk9x58r1g_srv2" tvg-name="Aston Villa vs Leeds United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:30 WIB] Aston Villa vs Leeds United (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798220708-0-0-bd5941dd2b769887336753d551647e39
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798236723-0-0-009df2b745d61d2c2e242180a5d331b2
 
 #EXTINF:-1 tvg-id="965mkyhk9x58r1g_srv3" tvg-name="Aston Villa vs Leeds United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:30 WIB] Aston Villa vs Leeds United (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-4.m3u8?auth_key=3000001798220708-0-0-49beb4da8f54cb66f2d97aecce18b04b
+https://live2.vortexstreamnodecdn.com/livecdn/channel-4.m3u8?auth_key=3000001798236723-0-0-a89983cc53f0b989250724fe0f377b52
 
 #EXTINF:-1 tvg-id="965mkyhk9x58r1g_srv4" tvg-name="Aston Villa vs Leeds United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:30 WIB] Aston Villa vs Leeds United (Server 4)
-https://live1.zelvarmediatransit.com/live/channel4.m3u8?wsSecret=010b2a2e4c9a21befe982d546a8ec579&wsABSTime=1798263908
+https://live1.zelvarmediatransit.com/live/channel4.m3u8?wsSecret=7057af8213efae083c501808e6fd74ff&wsABSTime=1798279924
+
+#EXTINF:-1 tvg-id="965mkyhk9x58r1g_srv5" tvg-name="Aston Villa vs Leeds United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:30 WIB] Aston Villa vs Leeds United (Server 5)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798236724-0-0-be8c2ee937401c4f5e60c951c38d4417
 
 #EXTINF:-1 tvg-id="3glrw7hn5gxwqdy" tvg-name="Holywell vs Flint Town" tvg-logo="https://imgts.sportpulseapiz.com/football/team/zp5rzgh7pnyq82w/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 21:30 WIB] Holywell vs Flint Town
-https://live1.zelvarmediatransit.com/live/channel16.m3u8?wsSecret=8a9b73ef6e6816bcea4b9fa5844f663f&wsABSTime=1798263920
+https://live1.zelvarmediatransit.com/live/channel16.m3u8?wsSecret=724e3919d2cba2c1d4e9b34788871d90&wsABSTime=1798279928
 
 #EXTINF:-1 tvg-id="pxwrxlhyo06pryk" tvg-name="Haverfordwest County vs Ammanford" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllh6joqvy9/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 21:30 WIB] Haverfordwest County vs Ammanford
-https://live1.zelvarmediatransit.com/live/channel17.m3u8?wsSecret=cea3c9aae4d2fc55507c63f6a5b84314&wsABSTime=1798263921
+https://live1.zelvarmediatransit.com/live/channel17.m3u8?wsSecret=ed4bdef7baec42f1b17824fcb145bab8&wsABSTime=1798279929
 
 #EXTINF:-1 tvg-id="vjxm8ghe67ngr6o" tvg-name="Llandudno vs Colwyn Bay" tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllhe2o1qvy9/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 21:30 WIB] Llandudno vs Colwyn Bay
-https://live1.zelvarmediatransit.com/live/channel18.m3u8?wsSecret=559980b4b8cbbbdc941f86d36f892fd7&wsABSTime=1798263923
+https://live1.zelvarmediatransit.com/live/channel18.m3u8?wsSecret=8abb3f2ff1ef1c536f43455747b8c229&wsABSTime=1798279930
 
 #EXTINF:-1 tvg-id="2y8m4zh5d9p0ql0_srv1" tvg-name="Everton vs Sunderland" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7he21qdyj/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Everton vs Sunderland (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel6.m3u8
 
 #EXTINF:-1 tvg-id="2y8m4zh5d9p0ql0_srv2" tvg-name="Everton vs Sunderland" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7he21qdyj/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Everton vs Sunderland (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798220724-0-0-5299805bb0d3866f27128a9c10ce4f97
+https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798236730-0-0-0902106d147a55ead3b66a451e69a66e
 
 #EXTINF:-1 tvg-id="2y8m4zh5d9p0ql0_srv3" tvg-name="Everton vs Sunderland" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7he21qdyj/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Everton vs Sunderland (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-24.m3u8?auth_key=3000001798220724-0-0-de3665ae1a2e672a06ca682d3c7a0ddc
+https://live2.vortexstreamnodecdn.com/livecdn/channel-24.m3u8?auth_key=3000001798236730-0-0-1c54455d51bd6e7bef4b28fb6c530fc0
 
 #EXTINF:-1 tvg-id="2y8m4zh5d9p0ql0_srv4" tvg-name="Everton vs Sunderland" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7he21qdyj/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Everton vs Sunderland (Server 4)
-https://live1.zelvarmediatransit.com/live/channel24.m3u8?wsSecret=7e9c404f186cf391f67db3cdd101e58b&wsABSTime=1798263924
+https://live1.zelvarmediatransit.com/live/channel24.m3u8?wsSecret=c0ea09ce3cfca06cb0e635c48bb80418&wsABSTime=1798279931
+
+#EXTINF:-1 tvg-id="2y8m4zh5d9p0ql0_srv5" tvg-name="Everton vs Sunderland" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7he21qdyj/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Everton vs Sunderland (Server 5)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798236731-0-0-401fd12fc92291de84146c44a3d70706
 
 #EXTINF:-1 tvg-id="dn1m1ghldz0zmoe_srv1" tvg-name="Tottenham vs AFC Bournemouth" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Tottenham vs AFC Bournemouth (Server 1)
-https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=3733137ef9b6f1b44c5e17de96f310fd&wsABSTime=1798263925
+https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=543d5bc30992d7238aba53795b942925&wsABSTime=1798279931
 
 #EXTINF:-1 tvg-id="dn1m1ghldz0zmoe_srv2" tvg-name="Tottenham vs AFC Bournemouth" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Tottenham vs AFC Bournemouth (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001798220725-0-0-46ca179a92cc96b49748919577c01fd0
+https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001798236731-0-0-c81766eb3e0fdb68aeb375d34875371f
 
 #EXTINF:-1 tvg-id="dn1m1ghldz0zmoe_srv3" tvg-name="Tottenham vs AFC Bournemouth" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Tottenham vs AFC Bournemouth (Server 3)
 https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
 
 #EXTINF:-1 tvg-id="dn1m1ghldz0zmoe_srv4" tvg-name="Tottenham vs AFC Bournemouth" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Tottenham vs AFC Bournemouth (Server 4)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-11.m3u8?auth_key=3000001798220726-0-0-18aca815c650bbb64b34f09eb75bfec5
+https://live2.vortexstreamnodecdn.com/livecdn/channel-11.m3u8?auth_key=3000001798236732-0-0-36859522e67334997d0191d95ff20867
 
 #EXTINF:-1 tvg-id="dn1m1ghldz0zmoe_srv5" tvg-name="Tottenham vs AFC Bournemouth" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Tottenham vs AFC Bournemouth (Server 5)
-https://live1.zelvarmediatransit.com/live/channel16.m3u8?wsSecret=68868de3292e75927229b92ccd799480&wsABSTime=1798263926
+https://live1.zelvarmediatransit.com/live/channel16.m3u8?wsSecret=aa3fb651a5d6e4710148389818b6396c&wsABSTime=1798279932
 
 #EXTINF:-1 tvg-id="dn1m1ghldz0zmoe_srv6" tvg-name="Tottenham vs AFC Bournemouth" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Tottenham vs AFC Bournemouth (Server 6)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-16.m3u8?auth_key=3000001798220726-0-0-a686338e474da5f17a6a393ed1e072a3
+https://live2.vortexstreamnodecdn.com/livecdn/channel-16.m3u8?auth_key=3000001798236732-0-0-8b5b56665e86be393055377ef02f20e7
 
 #EXTINF:-1 tvg-id="jw2r09hkdv3nrz8_srv1" tvg-name="Fulham vs Brighton" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Fulham vs Brighton (Server 1)
-https://live1.zelvarmediatransit.com/live/channel15.m3u8?wsSecret=19cb556233f6526a64f9afc429c6f4fe&wsABSTime=1798263927
+https://live1.zelvarmediatransit.com/live/channel15.m3u8?wsSecret=249ac670138d15928c38f3b5c3826992&wsABSTime=1798279932
 
 #EXTINF:-1 tvg-id="jw2r09hkdv3nrz8_srv2" tvg-name="Fulham vs Brighton" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Fulham vs Brighton (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-15.m3u8?auth_key=3000001798220727-0-0-77fd2abc3c47df47f7583065e4f019e0
+https://live2.vortexstreamnodecdn.com/livecdn/channel-15.m3u8?auth_key=3000001798236732-0-0-b26bb69088a86b79f7b1e41f854ac565
 
 #EXTINF:-1 tvg-id="jw2r09hkdv3nrz8_srv3" tvg-name="Fulham vs Brighton" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Fulham vs Brighton (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-19.m3u8?auth_key=3000001798220727-0-0-7e85baf9a9d8d23ac85bf4a3785d3ce0
+https://live2.vortexstreamnodecdn.com/livecdn/channel-19.m3u8?auth_key=3000001798236732-0-0-b92028aee7bad9625b2a5b854712e796
 
 #EXTINF:-1 tvg-id="jw2r09hkdv3nrz8_srv4" tvg-name="Fulham vs Brighton" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Fulham vs Brighton (Server 4)
 https://live1080.nyxelledgepipeline.com/live/channel19.m3u8
+
+#EXTINF:-1 tvg-id="jw2r09hkdv3nrz8_srv5" tvg-name="Fulham vs Brighton" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Fulham vs Brighton (Server 5)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-15.m3u8?auth_key=3000001798236733-0-0-3cda7be7c2cfeecc8e1c1db1e5bfc68c
 
 #EXTINF:-1 tvg-id="zp5rzghge9wwq82_srv1" tvg-name="Ipswich Town vs Brentford" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Ipswich Town vs Brentford (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel2.m3u8
 
 #EXTINF:-1 tvg-id="zp5rzghge9wwq82_srv2" tvg-name="Ipswich Town vs Brentford" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Ipswich Town vs Brentford (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-2.m3u8?auth_key=3000001798220729-0-0-fb15ec4dd49803361ad96f27a343541a
+https://live2.vortexstreamnodecdn.com/livecdn/channel-2.m3u8?auth_key=3000001798236733-0-0-f4aab4d8b3d25fa56f05bc2ef8721150
 
 #EXTINF:-1 tvg-id="zp5rzghge9wwq82_srv3" tvg-name="Ipswich Town vs Brentford" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Ipswich Town vs Brentford (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-18.m3u8?auth_key=3000001798220729-0-0-ca5b32b5026812ac879ef529d55e5e31
+https://live2.vortexstreamnodecdn.com/livecdn/channel-18.m3u8?auth_key=3000001798236733-0-0-e8ba42748855399fcad188b86ff36810
 
 #EXTINF:-1 tvg-id="zp5rzghge9wwq82_srv4" tvg-name="Ipswich Town vs Brentford" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Ipswich Town vs Brentford (Server 4)
-https://live1.zelvarmediatransit.com/live/channel18.m3u8?wsSecret=a59e6bcf64409efefd6c2bc35e511c3a&wsABSTime=1798263929
+https://live1.zelvarmediatransit.com/live/channel18.m3u8?wsSecret=be35b8dc237bb7ee7bee594a3ea6dbbd&wsABSTime=1798279934
+
+#EXTINF:-1 tvg-id="zp5rzghge9wwq82_srv5" tvg-name="Ipswich Town vs Brentford" tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] Ipswich Town vs Brentford (Server 5)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-2.m3u8?auth_key=3000001798236734-0-0-e865aa86e8e8ae3ba9049160092670fd
 
 #EXTINF:-1 tvg-id="x7lm7phjde7pm2w_srv1" tvg-name="Hull City vs Liverpool" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 00:30 WIB] Hull City vs Liverpool (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="x7lm7phjde7pm2w_srv2" tvg-name="Hull City vs Liverpool" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 00:30 WIB] Hull City vs Liverpool (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798220730-0-0-bf8a6628cd265091b1ae56344df570b3
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798236734-0-0-75fc9a7e7bd6c79fff4d19adf0b15857
 
 #EXTINF:-1 tvg-id="x7lm7phjde7pm2w_srv3" tvg-name="Hull City vs Liverpool" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 00:30 WIB] Hull City vs Liverpool (Server 3)
-https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=960ef945cd4daec56c366a418a050029&wsABSTime=1798263930
+https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=b45375d9433c0a1a591e9ffc98c33d03&wsABSTime=1798279934
 
 #EXTINF:-1 tvg-id="x7lm7phjde7pm2w_srv4" tvg-name="Hull City vs Liverpool" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 00:30 WIB] Hull City vs Liverpool (Server 4)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001798220731-0-0-aa00d4f492933ea053cc3cc58d489af5
+https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001798236735-0-0-a1f1b5fc42bfed120d0c32b4aed5b35d
 
 #EXTINF:-1 tvg-id="x7lm7phjde7pm2w_srv5" tvg-name="Hull City vs Liverpool" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 00:30 WIB] Hull City vs Liverpool (Server 5)
 https://live1080.nyxelledgepipeline.com/live/channel6.m3u8
 
 #EXTINF:-1 tvg-id="x7lm7phjde7pm2w_srv6" tvg-name="Hull City vs Liverpool" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 00:30 WIB] Hull City vs Liverpool (Server 6)
-https://live1.zelvarmediatransit.com/live/channel6.m3u8?wsSecret=c92111b2a348dd5061da4ef2caa9d8b7&wsABSTime=1798263931
+https://live1.zelvarmediatransit.com/live/channel6.m3u8?wsSecret=4a1d88d4798213221a66cba0ca2da9cc&wsABSTime=1798279935
+
+#EXTINF:-1 tvg-id="2y8m4zhvjd67ql0" tvg-name="F.C. Nouadhibou vs AS Armee" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4hk5v9q0j6/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 02:50 WIB] F.C. Nouadhibou vs AS Armee
+https://live1.zelvarmediatransit.com/live/channel1.m3u8?wsSecret=738c13736ee2894f34700a0e8f3b9d33&wsABSTime=1798279936
+
+#EXTINF:-1 tvg-id="k82rekhgd4xjrep_srv1" tvg-name="Newcastle United vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 03:00 WIB] Newcastle United vs Manchester City (Server 1)
+https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="k82rekhgd4xjrep_srv2" tvg-name="Newcastle United vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 03:00 WIB] Newcastle United vs Manchester City (Server 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798236736-0-0-ee94eac304d987e6739b0f8050ec9728
+
+#EXTINF:-1 tvg-id="k82rekhgd4xjrep_srv3" tvg-name="Newcastle United vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 03:00 WIB] Newcastle United vs Manchester City (Server 3)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798236737-0-0-339f4447579824485b7c2f6f01797487
+
+#EXTINF:-1 tvg-id="k82rekhgd4xjrep_srv4" tvg-name="Newcastle United vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 03:00 WIB] Newcastle United vs Manchester City (Server 4)
+https://live1.zelvarmediatransit.com/live/channel2.m3u8?wsSecret=0308a1594dcf3e27c96fb6738136dc23&wsABSTime=1798279937
+
+#EXTINF:-1 tvg-id="k82rekhgd4xjrep_srv5" tvg-name="Newcastle United vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 03:00 WIB] Newcastle United vs Manchester City (Server 5)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-2.m3u8?auth_key=3000001798236737-0-0-07e77e240f0a7494cd20e187ba882093
+
+#EXTINF:-1 tvg-id="k82rekhgd4xjrep_srv6" tvg-name="Newcastle United vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 03:00 WIB] Newcastle United vs Manchester City (Server 6)
+https://live1080.nyxelledgepipeline.com/live/channel15.m3u8
+
+#EXTINF:-1 tvg-id="k82rekhgd4xjrep_srv7" tvg-name="Newcastle United vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 03:00 WIB] Newcastle United vs Manchester City (Server 7)
+https://live1.zelvarmediatransit.com/live/channel15.m3u8?wsSecret=7855469a612829edb1ecd71bfece54f8&wsABSTime=1798279937
