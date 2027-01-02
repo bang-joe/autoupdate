@@ -1,80 +1,93 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"
 
 ########################################################
-## [JADWAL] PERTANDINGAN MENDATANG
+## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
 ########################################################
 
-#EXTINF:-1 tvg-id="6ypq3nhk6zyemd7_srv1" tvg-name="Abahani Limited vs Fortis FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4heweoq86p/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 15:30 WIB] Abahani Limited vs Fortis FC (Server 1)
+#EXTINF:-1 tvg-id="6ypq3nhk6zyemd7_srv1" tvg-name="Abahani Limited vs Fortis FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4heweoq86p/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Abahani Limited vs Fortis FC (LIVE) (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel7.m3u8
 
-#EXTINF:-1 tvg-id="6ypq3nhk6zyemd7_srv2" tvg-name="Abahani Limited vs Fortis FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4heweoq86p/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 15:30 WIB] Abahani Limited vs Fortis FC (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-7.m3u8?auth_key=3000001798854420-0-0-8e60a8a9686f51040f1b0a80271a983e
+#EXTINF:-1 tvg-id="6ypq3nhk6zyemd7_srv2" tvg-name="Abahani Limited vs Fortis FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4heweoq86p/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Abahani Limited vs Fortis FC (LIVE) (Server 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001798879168-0-0-94f2a06eb5e257be8b46114c87beba77
 
-#EXTINF:-1 tvg-id="pxwrxlhlp983ryk_srv1" tvg-name="Dhaka Wanderers vs Rahmatgonj MFS" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1hyknomojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 15:30 WIB] Dhaka Wanderers vs Rahmatgonj MFS (Server 1)
+#EXTINF:-1 tvg-id="pxwrxlhlp983ryk_srv1" tvg-name="Dhaka Wanderers vs Rahmatgonj MFS" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1hyknomojx/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Dhaka Wanderers vs Rahmatgonj MFS (LIVE) (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel10.m3u8
 
-#EXTINF:-1 tvg-id="pxwrxlhlp983ryk_srv2" tvg-name="Dhaka Wanderers vs Rahmatgonj MFS" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1hyknomojx/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 15:30 WIB] Dhaka Wanderers vs Rahmatgonj MFS (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-10.m3u8?auth_key=3000001798854421-0-0-4cddf4cb7446bf1a5209d5a9b120ef59
+#EXTINF:-1 tvg-id="pxwrxlhlp983ryk_srv2" tvg-name="Dhaka Wanderers vs Rahmatgonj MFS" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1hyknomojx/image/small" group-title="LIVE | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Dhaka Wanderers vs Rahmatgonj MFS (LIVE) (Server 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001798879172-0-0-eb30b08d232302e248413899f7d2c56f
+
+#EXTINF:-1 tvg-id="2y8m4zhvg4ldql0" tvg-name="Shaoguan Team vs Zhanjiang Redian" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4hzj8lq0j6/image/small" group-title="LIVE | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Shaoguan Team vs Zhanjiang Redian (LIVE)
+https://live2.jorvakstreamcache.com/live/channel16.m3u8
+
+#EXTINF:-1 tvg-id="6ypq3nhkz4xymd7" tvg-name="Gaozhou United vs Wuhua Huajing" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l7oqdeheyzlr510/image/small" group-title="LIVE | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Gaozhou United vs Wuhua Huajing (LIVE)
+https://live2.jorvakstreamcache.com/live/channel16.m3u8
+
+#EXTINF:-1 tvg-id="8yomo4hy25noq0j" tvg-name="Nansha Construction Youth vs Guangdong Red" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hp4djrz84/image/small" group-title="LIVE | UEFA Champions League" tvg-country="ID" tvg-language="Indonesian" catchup="false",Nansha Construction Youth vs Guangdong Red (LIVE)
+https://live2.jorvakstreamcache.com/live/channel16.m3u8
+
+########################################################
+## [JADWAL] PERTANDINGAN MENDATANG
+########################################################
 
 #EXTINF:-1 tvg-id="3glrw7hnewx4qdy_srv1" tvg-name="Cagliari vs Genoa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllh6xwqvy9/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 18:30 WIB] Cagliari vs Genoa (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel15.m3u8
 
 #EXTINF:-1 tvg-id="3glrw7hnewx4qdy_srv2" tvg-name="Cagliari vs Genoa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllh6xwqvy9/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 18:30 WIB] Cagliari vs Genoa (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-15.m3u8?auth_key=3000001798854423-0-0-b98bb20531d4ceb907a3b398725260eb
+https://live2.vortexstreamnodecdn.com/livecdn/channel-15.m3u8?auth_key=3000001798879164-0-0-d35be09f1824ccba4d7d863f122a5bdc
 
 #EXTINF:-1 tvg-id="3glrw7hnewx4qdy_srv3" tvg-name="Cagliari vs Genoa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllh6xwqvy9/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 18:30 WIB] Cagliari vs Genoa (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-19.m3u8?auth_key=3000001798854423-0-0-c05e2e88cd964f1386a938fb99124112
+https://live2.vortexstreamnodecdn.com/livecdn/channel-19.m3u8?auth_key=3000001798879164-0-0-8204ca5004634c8e570841f57a6b62cd
 
 #EXTINF:-1 tvg-id="3glrw7hnewx4qdy_srv4" tvg-name="Cagliari vs Genoa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllh6xwqvy9/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 18:30 WIB] Cagliari vs Genoa (Server 4)
 https://live1080.nyxelledgepipeline.com/live/channel19.m3u8
 
 #EXTINF:-1 tvg-id="6ypq3nhvdo34md7_srv1" tvg-name="Brighton vs Manchester United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 19:30 WIB] Brighton vs Manchester United (Server 1)
-https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798879165-0-0-e9efe8e17d291d8b5650caf685ce969c
 
 #EXTINF:-1 tvg-id="6ypq3nhvdo34md7_srv2" tvg-name="Brighton vs Manchester United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 19:30 WIB] Brighton vs Manchester United (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798854425-0-0-999a042f0f915968cc31e70108b4c7d3
+https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="6ypq3nhvdo34md7_srv3" tvg-name="Brighton vs Manchester United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 19:30 WIB] Brighton vs Manchester United (Server 3)
-https://live1.zelvarmediatransit.com/live/channel16.m3u8?wsSecret=c81c1b647aac113f84e929be744d810a&wsABSTime=1798897625
+https://live1.zelvarmediatransit.com/live/channel16.m3u8?wsSecret=26b62cdef77ef211fe6977db0e0f813d&wsABSTime=1798922365
 
 #EXTINF:-1 tvg-id="6ypq3nhvdo34md7_srv4" tvg-name="Brighton vs Manchester United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 19:30 WIB] Brighton vs Manchester United (Server 4)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-16.m3u8?auth_key=3000001798854425-0-0-fb1aa1f8d88849af503a827f2c3c810f
-
-#EXTINF:-1 tvg-id="6ypq3nhvdo34md7_srv5" tvg-name="Brighton vs Manchester United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 19:30 WIB] Brighton vs Manchester United (Server 5)
 https://live1080.nyxelledgepipeline.com/live/channel5.m3u8
 
+#EXTINF:-1 tvg-id="6ypq3nhvdo34md7_srv5" tvg-name="Brighton vs Manchester United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 19:30 WIB] Brighton vs Manchester United (Server 5)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-16.m3u8?auth_key=3000001798879165-0-0-d7ec21a529ade9f63830b5384c0d0d72
+
 #EXTINF:-1 tvg-id="6ypq3nhvdo34md7_srv6" tvg-name="Brighton vs Manchester United" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 19:30 WIB] Brighton vs Manchester United (Server 6)
-https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=57efb06cd705f0640bc22aba8bf8ad4f&wsABSTime=1798897626
+https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=8ba04530fb2f69b47243b633c1fbc7dd&wsABSTime=1798922366
 
 #EXTINF:-1 tvg-id="965mkyh8lg92r1g" tvg-name="Ethiopia Nigd Bank vs Sheger Ketema" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hn223rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 19:30 WIB] Ethiopia Nigd Bank vs Sheger Ketema
-https://live1.zelvarmediatransit.com/live/channel4.m3u8?wsSecret=998b653a265f937a8be3f9bd198871ff&wsABSTime=1798897627
+https://live1.zelvarmediatransit.com/live/channel30.m3u8?wsSecret=13b93d49ed21f4f634203c64eee0b66e&wsABSTime=1798922382
 
 #EXTINF:-1 tvg-id="k82rekhg41gvrep_srv1" tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhp88qwzv/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 20:00 WIB] Rayo Vallecano vs Atletico Madrid (Server 1)
-https://live1.zelvarmediatransit.com/live/channel18.m3u8?wsSecret=cd28457992d752c27a70a3fc11bb26e6&wsABSTime=1798897628
+https://live1.zelvarmediatransit.com/live/channel18.m3u8?wsSecret=bcf0691969adf3cec657f5ab3fcb00ef&wsABSTime=1798922383
 
 #EXTINF:-1 tvg-id="k82rekhg41gvrep_srv2" tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhp88qwzv/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 20:00 WIB] Rayo Vallecano vs Atletico Madrid (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-18.m3u8?auth_key=3000001798854428-0-0-6d4d9418911fea9966e1b6b584301442
+https://live2.vortexstreamnodecdn.com/livecdn/channel-18.m3u8?auth_key=3000001798879183-0-0-deb4e1acde4eebecb95e5fdd8b74d948
 
 #EXTINF:-1 tvg-id="k82rekhg41gvrep_srv3" tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhp88qwzv/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 20:00 WIB] Rayo Vallecano vs Atletico Madrid (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-14.m3u8?auth_key=3000001798854428-0-0-7da0df3f9d437c8ac93d16c4bce90e69
+https://live2.vortexstreamnodecdn.com/livecdn/channel-14.m3u8?auth_key=3000001798879184-0-0-9b411d0d4f32b6f10cdbc12227f76b58
 
 #EXTINF:-1 tvg-id="k82rekhg41gvrep_srv4" tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhp88qwzv/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 20:00 WIB] Rayo Vallecano vs Atletico Madrid (Server 4)
 https://live1080.nyxelledgepipeline.com/live/channel14.m3u8
 
 #EXTINF:-1 tvg-id="k82rekhg41gvrep_srv5" tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhp88qwzv/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 20:00 WIB] Rayo Vallecano vs Atletico Madrid (Server 5)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-18.m3u8?auth_key=3000001798854429-0-0-93b51f5c32928d64c2a44999b06867f4
+https://live2.vortexstreamnodecdn.com/livecdn/channel-18.m3u8?auth_key=3000001798879184-0-0-87dbc09c5bb02ea7557f730d39c7e3b8
 
 #EXTINF:-1 tvg-id="6ypq3nhk64pxmd7" tvg-name="Welwalo Adigrat vs Ethiopian Coffee" tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlh9j0gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 20:00 WIB] Welwalo Adigrat vs Ethiopian Coffee
-https://live1.zelvarmediatransit.com/live/channel9.m3u8?wsSecret=103c2b78df7dfdd5361781e12865d684&wsABSTime=1798897630
+https://live1.zelvarmediatransit.com/live/channel9.m3u8?wsSecret=382b7e23d3aeb5d22436b88d0098aafb&wsABSTime=1798922385
 
 #EXTINF:-1 tvg-id="2y8m4zh5d3kpql0_srv1" tvg-name="Torino vs Venezia" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hw6lq0j6/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 21:00 WIB] Torino vs Venezia (Server 1)
-https://live1.zelvarmediatransit.com/live/channel8.m3u8?wsSecret=466ac613591e2fafb487673930bc9af5&wsABSTime=1798897631
+https://live1.zelvarmediatransit.com/live/channel8.m3u8?wsSecret=5a29e79570fb8f73d352e2b82caae6b0&wsABSTime=1798922386
 
 #EXTINF:-1 tvg-id="2y8m4zh5d3kpql0_srv2" tvg-name="Torino vs Venezia" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hw6lq0j6/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 21:00 WIB] Torino vs Venezia (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-8.m3u8?auth_key=3000001798854431-0-0-842f20acece8d7c70f8818201715c9eb
+https://live2.vortexstreamnodecdn.com/livecdn/channel-8.m3u8?auth_key=3000001798879187-0-0-c63f93a3362181fdb8581465a4b71432
 
 #EXTINF:-1 tvg-id="2y8m4zh5d3kpql0_srv3" tvg-name="Torino vs Venezia" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hw6lq0j6/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 21:00 WIB] Torino vs Venezia (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-23.m3u8?auth_key=3000001798854431-0-0-5722141363934728fa9d1d2254e3751a
+https://live2.vortexstreamnodecdn.com/livecdn/channel-23.m3u8?auth_key=3000001798879187-0-0-211245c5571faa75748a5967fb5efd95
 
 #EXTINF:-1 tvg-id="2y8m4zh5d3kpql0_srv4" tvg-name="Torino vs Venezia" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hw6lq0j6/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 21:00 WIB] Torino vs Venezia (Server 4)
 https://live1080.nyxelledgepipeline.com/live/channel23.m3u8
@@ -83,37 +96,40 @@ https://live1080.nyxelledgepipeline.com/live/channel23.m3u8
 https://live1080.nyxelledgepipeline.com/live/channel22.m3u8
 
 #EXTINF:-1 tvg-id="zp5rzghgejlkq82_srv2" tvg-name="Fiorentina vs Lazio" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 21:00 WIB] Fiorentina vs Lazio (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-22.m3u8?auth_key=3000001798854433-0-0-59d5c7185f8874918b15c08ea39656b0
+https://live2.vortexstreamnodecdn.com/livecdn/channel-22.m3u8?auth_key=3000001798879188-0-0-e1c0227a8adb7cc26f07917730f79bef
 
 #EXTINF:-1 tvg-id="zp5rzghgejlkq82_srv3" tvg-name="Fiorentina vs Lazio" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 21:00 WIB] Fiorentina vs Lazio (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-10.m3u8?auth_key=3000001798854433-0-0-78d58e12762277171deeec9f84e4af80
+https://live2.vortexstreamnodecdn.com/livecdn/channel-10.m3u8?auth_key=3000001798879189-0-0-13339cfc6c7f50fe707ee3a1bc8121c8
 
 #EXTINF:-1 tvg-id="zp5rzghgejlkq82_srv4" tvg-name="Fiorentina vs Lazio" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 21:00 WIB] Fiorentina vs Lazio (Server 4)
-https://live1.zelvarmediatransit.com/live/channel10.m3u8?wsSecret=064a6ffb3f27bddb0a8a07e7917cc200&wsABSTime=1798897633
+https://live1.zelvarmediatransit.com/live/channel10.m3u8?wsSecret=ed561a10615036286cb93093d07cfe37&wsABSTime=1798922389
+
+#EXTINF:-1 tvg-id="zp5rzghgejlkq82_srv5" tvg-name="Fiorentina vs Lazio" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 21:00 WIB] Fiorentina vs Lazio (Server 5)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-22.m3u8?auth_key=3000001798879189-0-0-baef2f4cbfab179f8d4f35e7e229382e
 
 #EXTINF:-1 tvg-id="2y8m4zh5d96zql0_srv1" tvg-name="Brentford vs Crystal Palace" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Brentford vs Crystal Palace (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel6.m3u8
 
 #EXTINF:-1 tvg-id="2y8m4zh5d96zql0_srv2" tvg-name="Brentford vs Crystal Palace" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Brentford vs Crystal Palace (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798854434-0-0-88e71f91010f979696f71148eaa867b4
+https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798879190-0-0-e3cef6139225f6641ad4e0d18bce8e0d
 
 #EXTINF:-1 tvg-id="2y8m4zh5d96zql0_srv3" tvg-name="Brentford vs Crystal Palace" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Brentford vs Crystal Palace (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-16.m3u8?auth_key=3000001798854435-0-0-7fcc2187d118d9ae6b9821011c42509f
+https://live2.vortexstreamnodecdn.com/livecdn/channel-16.m3u8?auth_key=3000001798879190-0-0-9e9489bf8cc6fa90c0527707bee7892a
 
 #EXTINF:-1 tvg-id="2y8m4zh5d96zql0_srv4" tvg-name="Brentford vs Crystal Palace" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Brentford vs Crystal Palace (Server 4)
-https://live1.zelvarmediatransit.com/live/channel16.m3u8?wsSecret=044739dbbfe27abdc388bbb09b4fc3fa&wsABSTime=1798897635
+https://live1.zelvarmediatransit.com/live/channel16.m3u8?wsSecret=c829ef6b66bc4d61a24e9b458534bb10&wsABSTime=1798922390
 
 #EXTINF:-1 tvg-id="2y8m4zh5d96zql0_srv5" tvg-name="Brentford vs Crystal Palace" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Brentford vs Crystal Palace (Server 5)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798854435-0-0-df9b058d94b5b604b1d5071f7db51622
+https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798879191-0-0-b4974e674feac9036cd8676f9895b1c3
 
 #EXTINF:-1 tvg-id="ednm9whwl474ryo_srv1" tvg-name="Nottingham Forest vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdx6ql07/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Nottingham Forest vs Fulham (Server 1)
-https://live1.zelvarmediatransit.com/live/channel19.m3u8?wsSecret=08415388e90b4c80e1c5e5e3933ab4fc&wsABSTime=1798897636
+https://live1.zelvarmediatransit.com/live/channel19.m3u8?wsSecret=4e79faa5076d595848a66e4bcaefe2da&wsABSTime=1798922392
 
 #EXTINF:-1 tvg-id="ednm9whwl474ryo_srv2" tvg-name="Nottingham Forest vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdx6ql07/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Nottingham Forest vs Fulham (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-19.m3u8?auth_key=3000001798854436-0-0-763c9e2896bff18e623b9a9c0de43ccd
+https://live2.vortexstreamnodecdn.com/livecdn/channel-19.m3u8?auth_key=3000001798879192-0-0-566ac5836054f4ddaa88d02ee4dc9f19
 
 #EXTINF:-1 tvg-id="ednm9whwl474ryo_srv3" tvg-name="Nottingham Forest vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdx6ql07/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Nottingham Forest vs Fulham (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-21.m3u8?auth_key=3000001798854436-0-0-883a90cefc03aaa232997362943929a6
+https://live2.vortexstreamnodecdn.com/livecdn/channel-21.m3u8?auth_key=3000001798879192-0-0-327b3081a70e4ac346e91bc52eb66b0d
 
 #EXTINF:-1 tvg-id="ednm9whwl474ryo_srv4" tvg-name="Nottingham Forest vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdx6ql07/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Nottingham Forest vs Fulham (Server 4)
 https://live1080.nyxelledgepipeline.com/live/channel21.m3u8
@@ -122,121 +138,115 @@ https://live1080.nyxelledgepipeline.com/live/channel21.m3u8
 https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="l7oqdehgzko4r51_srv2" tvg-name="Arsenal vs Ipswich Town" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Arsenal vs Ipswich Town (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798854437-0-0-80737114ac9cbc8b407ae2360013a19f
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798879193-0-0-38cc00c2c5d2d3268a79df55a02cb23c
 
 #EXTINF:-1 tvg-id="l7oqdehgzko4r51_srv3" tvg-name="Arsenal vs Ipswich Town" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Arsenal vs Ipswich Town (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798854438-0-0-656a6834b47d053af8aefadf30161287
+https://live1.zelvarmediatransit.com/live/channel4.m3u8?wsSecret=40f3b5950a005bc4680d6d377f2f4dd3&wsABSTime=1798922393
 
 #EXTINF:-1 tvg-id="l7oqdehgzko4r51_srv4" tvg-name="Arsenal vs Ipswich Town" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Arsenal vs Ipswich Town (Server 4)
-https://live1.zelvarmediatransit.com/live/channel4.m3u8?wsSecret=c2f9cd69922f65dadc7d13ead9e7edb4&wsABSTime=1798897638
+https://live2.vortexstreamnodecdn.com/livecdn/channel-4.m3u8?auth_key=3000001798879194-0-0-94eb0a8973aa92c23552ccb3736b08bf
 
 #EXTINF:-1 tvg-id="l7oqdehgzko4r51_srv5" tvg-name="Arsenal vs Ipswich Town" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Arsenal vs Ipswich Town (Server 5)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-4.m3u8?auth_key=3000001798854438-0-0-d5e7c67b85b07467e5fa9b4738b27f9d
-
-#EXTINF:-1 tvg-id="l7oqdehgzko4r51_srv6" tvg-name="Arsenal vs Ipswich Town" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Arsenal vs Ipswich Town (Server 6)
 https://live1080.nyxelledgepipeline.com/live/channel15.m3u8
 
-#EXTINF:-1 tvg-id="l7oqdehgzko4r51_srv7" tvg-name="Arsenal vs Ipswich Town" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Arsenal vs Ipswich Town (Server 7)
-https://live1.zelvarmediatransit.com/live/channel15.m3u8?wsSecret=f5be9dfd41fea35546fe7ae9478f35b0&wsABSTime=1798897638
+#EXTINF:-1 tvg-id="l7oqdehgzko4r51_srv6" tvg-name="Arsenal vs Ipswich Town" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Arsenal vs Ipswich Town (Server 6)
+https://live1.zelvarmediatransit.com/live/channel15.m3u8?wsSecret=42ad6dcb5f21cbfaa1cd8a5cd29b7999&wsABSTime=1798922394
 
 #EXTINF:-1 tvg-id="n54qllhny67nqvy_srv1" tvg-name="Liverpool vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Liverpool vs Coventry City (Server 1)
-https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=36a0a5435d35f7d498e90045e40ce7d1&wsABSTime=1798897639
+https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=7adcc46a6fb12c282235898a20c42102&wsABSTime=1798922395
 
 #EXTINF:-1 tvg-id="n54qllhny67nqvy_srv2" tvg-name="Liverpool vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Liverpool vs Coventry City (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001798854439-0-0-dd38193a5005870f8a6429794519c2f1
+https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001798879195-0-0-a4e53a5eaf9815e81e115d85a954b10c
 
 #EXTINF:-1 tvg-id="n54qllhny67nqvy_srv3" tvg-name="Liverpool vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Liverpool vs Coventry City (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001798854440-0-0-0d38a598176fb220a51e79212e3be5ef
-
-#EXTINF:-1 tvg-id="n54qllhny67nqvy_srv4" tvg-name="Liverpool vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Liverpool vs Coventry City (Server 4)
 https://live1080.nyxelledgepipeline.com/live/channel24.m3u8
 
+#EXTINF:-1 tvg-id="n54qllhny67nqvy_srv4" tvg-name="Liverpool vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Liverpool vs Coventry City (Server 4)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-24.m3u8?auth_key=3000001798879196-0-0-1a02843fd6248430a853c49a3160b6eb
+
 #EXTINF:-1 tvg-id="n54qllhny67nqvy_srv5" tvg-name="Liverpool vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Liverpool vs Coventry City (Server 5)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-24.m3u8?auth_key=3000001798854440-0-0-ff0b6d4f1db3852668d9473619462be6
+https://live1.zelvarmediatransit.com/live/channel2.m3u8?wsSecret=1b2f2aae2d425ca6074e417808a90fc8&wsABSTime=1798922396
 
 #EXTINF:-1 tvg-id="n54qllhny67nqvy_srv6" tvg-name="Liverpool vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Liverpool vs Coventry City (Server 6)
-https://live1.zelvarmediatransit.com/live/channel2.m3u8?wsSecret=b71b457a14ddd71cd862755609bf8b7a&wsABSTime=1798897640
-
-#EXTINF:-1 tvg-id="n54qllhny67nqvy_srv7" tvg-name="Liverpool vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Liverpool vs Coventry City (Server 7)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-2.m3u8?auth_key=3000001798854440-0-0-2c175f411eb951fb42ffefa995a62f4d
+https://live2.vortexstreamnodecdn.com/livecdn/channel-2.m3u8?auth_key=3000001798879196-0-0-e840fb0da359eac8a9e8418b6bb7275a
 
 #EXTINF:-1 tvg-id="y39mp1h68nzlmoj_srv1" tvg-name="Sunderland vs Hull City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7he6gqdyj/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Sunderland vs Hull City (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
 
 #EXTINF:-1 tvg-id="y39mp1h68nzlmoj_srv2" tvg-name="Sunderland vs Hull City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7he6gqdyj/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Sunderland vs Hull City (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-11.m3u8?auth_key=3000001798854441-0-0-acb8233ae1bce599c8cf01f54e23191c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-11.m3u8?auth_key=3000001798879197-0-0-3b5206a232ba10f8ffe2e4d055513b06
 
 #EXTINF:-1 tvg-id="y39mp1h68nzlmoj_srv3" tvg-name="Sunderland vs Hull City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7he6gqdyj/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Sunderland vs Hull City (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-12.m3u8?auth_key=3000001798854442-0-0-1aa8a3fd0aab245bc7dac4a3ac37cfd1
+https://live2.vortexstreamnodecdn.com/livecdn/channel-12.m3u8?auth_key=3000001798879197-0-0-14b1bcc473aecdde50c5cf62f8109d4e
 
 #EXTINF:-1 tvg-id="y39mp1h68nzlmoj_srv4" tvg-name="Sunderland vs Hull City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7he6gqdyj/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Sunderland vs Hull City (Server 4)
-https://live1.zelvarmediatransit.com/live/channel12.m3u8?wsSecret=68f1624b762c5faea4193677e72f0a98&wsABSTime=1798897642
+https://live1.zelvarmediatransit.com/live/channel12.m3u8?wsSecret=9d15f15edc9f3764a0d701bdc727b19e&wsABSTime=1798922398
 
 #EXTINF:-1 tvg-id="y39mp1h68nzlmoj_srv5" tvg-name="Sunderland vs Hull City" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7he6gqdyj/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:00 WIB] Sunderland vs Hull City (Server 5)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-11.m3u8?auth_key=3000001798854442-0-0-e4fa83e1db20178627403f1a1d1dc40a
+https://live2.vortexstreamnodecdn.com/livecdn/channel-11.m3u8?auth_key=3000001798879198-0-0-f74bf17d0c4157be52931fb250bc4f12
 
 #EXTINF:-1 tvg-id="ednm9whw4e7jryo_srv1" tvg-name="Levante vs Valencia CF" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9z9q82w/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:15 WIB] Levante vs Valencia CF (Server 1)
-https://live1.zelvarmediatransit.com/live/channel3.m3u8?wsSecret=4e763205057f4355113ba68917e5378d&wsABSTime=1798897643
+https://live1.zelvarmediatransit.com/live/channel3.m3u8?wsSecret=77520ceec1b03d5d7f95773d29b043ee&wsABSTime=1798922399
 
 #EXTINF:-1 tvg-id="ednm9whw4e7jryo_srv2" tvg-name="Levante vs Valencia CF" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9z9q82w/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:15 WIB] Levante vs Valencia CF (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-3.m3u8?auth_key=3000001798854443-0-0-10cfd913e5c28c64fd83253a24b76fe7
+https://live2.vortexstreamnodecdn.com/livecdn/channel-3.m3u8?auth_key=3000001798879199-0-0-0c344cf72d1c38cfd183dc48e7deaf56
 
 #EXTINF:-1 tvg-id="ednm9whw4e7jryo_srv3" tvg-name="Levante vs Valencia CF" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9z9q82w/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:15 WIB] Levante vs Valencia CF (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-20.m3u8?auth_key=3000001798854443-0-0-6591776fca12a0266fc9cba413dfd6f2
+https://live2.vortexstreamnodecdn.com/livecdn/channel-20.m3u8?auth_key=3000001798879199-0-0-979b0b996ea2959ad63d9981cece84c8
 
 #EXTINF:-1 tvg-id="ednm9whw4e7jryo_srv4" tvg-name="Levante vs Valencia CF" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9z9q82w/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:15 WIB] Levante vs Valencia CF (Server 4)
 https://live1080.nyxelledgepipeline.com/live/channel20.m3u8
-
-#EXTINF:-1 tvg-id="ednm9whw4e7jryo_srv5" tvg-name="Levante vs Valencia CF" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9z9q82w/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 22:15 WIB] Levante vs Valencia CF (Server 5)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-3.m3u8?auth_key=3000001798854444-0-0-13273bd6a4a37a8679bc6467ea27272e
 
 #EXTINF:-1 tvg-id="4jwq2ghndxl5m0v_srv1" tvg-name="Brest vs Marseille" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2ghdn7m0ve/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 23:00 WIB] Brest vs Marseille (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel18.m3u8
 
 #EXTINF:-1 tvg-id="4jwq2ghndxl5m0v_srv2" tvg-name="Brest vs Marseille" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2ghdn7m0ve/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[02/01 23:00 WIB] Brest vs Marseille (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-18.m3u8?auth_key=3000001798854445-0-0-60da3ef11eacb2d4eb90d847a8d8475c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-18.m3u8?auth_key=3000001798879201-0-0-8aea4203c30c916289f214f64d747064
 
 #EXTINF:-1 tvg-id="y0or5jh8dl7vqwz_srv1" tvg-name="AS Roma vs Frosinone" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 00:00 WIB] AS Roma vs Frosinone (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel13.m3u8
 
 #EXTINF:-1 tvg-id="y0or5jh8dl7vqwz_srv2" tvg-name="AS Roma vs Frosinone" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 00:00 WIB] AS Roma vs Frosinone (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-13.m3u8?auth_key=3000001798854446-0-0-6c0f65799614c48ef9042575ece2c2db
+https://live2.vortexstreamnodecdn.com/livecdn/channel-13.m3u8?auth_key=3000001798879202-0-0-de629b1445874377ab43d247249cc4e4
 
 #EXTINF:-1 tvg-id="dj2ryohl301gq1z_srv1" tvg-name="AFC Bournemouth vs Aston Villa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 00:30 WIB] AFC Bournemouth vs Aston Villa (Server 1)
-https://live1.zelvarmediatransit.com/live/channel15.m3u8?wsSecret=219fdc974f0e8f491b1b5f8ca72580e8&wsABSTime=1798897648
+https://live1.zelvarmediatransit.com/live/channel15.m3u8?wsSecret=8d0ff4612cb2a00706e6cde7c25fc22f&wsABSTime=1798922403
 
 #EXTINF:-1 tvg-id="dj2ryohl301gq1z_srv2" tvg-name="AFC Bournemouth vs Aston Villa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 00:30 WIB] AFC Bournemouth vs Aston Villa (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-15.m3u8?auth_key=3000001798854448-0-0-69f7e4bd4307796f013d5dabfa9f745e
+https://live2.vortexstreamnodecdn.com/livecdn/channel-15.m3u8?auth_key=3000001798879203-0-0-e78767f25a171a54b4a9a421dc5e71f7
 
 #EXTINF:-1 tvg-id="dj2ryohl301gq1z_srv3" tvg-name="AFC Bournemouth vs Aston Villa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 00:30 WIB] AFC Bournemouth vs Aston Villa (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-9.m3u8?auth_key=3000001798854448-0-0-a40c2b0bd55ec58c81978b9fe1355adb
+https://live2.vortexstreamnodecdn.com/livecdn/channel-9.m3u8?auth_key=3000001798879204-0-0-4f0a841686a13ad6bd8ffabe853a08ba
 
 #EXTINF:-1 tvg-id="dj2ryohl301gq1z_srv4" tvg-name="AFC Bournemouth vs Aston Villa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 00:30 WIB] AFC Bournemouth vs Aston Villa (Server 4)
 https://live1080.nyxelledgepipeline.com/live/channel9.m3u8
+
+#EXTINF:-1 tvg-id="dj2ryohl301gq1z_srv5" tvg-name="AFC Bournemouth vs Aston Villa" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small" group-title="UPCOMING | Premier League" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 00:30 WIB] AFC Bournemouth vs Aston Villa (Server 5)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-15.m3u8?auth_key=3000001798879204-0-0-431b878fe575db044b35b9bb0bc46fe1
 
 #EXTINF:-1 tvg-id="dn1m1ghlz1lnmoe_srv1" tvg-name="Real Sociedad vs Osasuna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 00:30 WIB] Real Sociedad vs Osasuna (Server 1)
 https://live1080.nyxelledgepipeline.com/live/channel6.m3u8
 
 #EXTINF:-1 tvg-id="dn1m1ghlz1lnmoe_srv2" tvg-name="Real Sociedad vs Osasuna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 00:30 WIB] Real Sociedad vs Osasuna (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798854449-0-0-ffe8303116b144a278f5d7c91d6739fe
+https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798879205-0-0-ea97fd9cdf6804ec055815668bd38966
 
 #EXTINF:-1 tvg-id="dn1m1ghlz1lnmoe_srv3" tvg-name="Real Sociedad vs Osasuna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 00:30 WIB] Real Sociedad vs Osasuna (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-17.m3u8?auth_key=3000001798854449-0-0-411470e63cbf37f1d4766313213b4363
+https://live2.vortexstreamnodecdn.com/livecdn/channel-17.m3u8?auth_key=3000001798879205-0-0-fd815f995dc494b6e86d2ef73425ef74
 
 #EXTINF:-1 tvg-id="dn1m1ghlz1lnmoe_srv4" tvg-name="Real Sociedad vs Osasuna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 00:30 WIB] Real Sociedad vs Osasuna (Server 4)
-https://live1.zelvarmediatransit.com/live/channel17.m3u8?wsSecret=44d09b0c126cf1d223cd0e26cb5a7347&wsABSTime=1798897650
+https://live1.zelvarmediatransit.com/live/channel17.m3u8?wsSecret=f3919c5ceefb99a64e3eeda884b8ed9a&wsABSTime=1798922406
 
 #EXTINF:-1 tvg-id="dn1m1ghlz1lnmoe_srv5" tvg-name="Real Sociedad vs Osasuna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 00:30 WIB] Real Sociedad vs Osasuna (Server 5)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798854450-0-0-e64fc5295bf2379a69980630f949b457
+https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798879206-0-0-0007a16227351feed11da3a09413137e
 
 #EXTINF:-1 tvg-id="k82rekhgdv59rep_srv1" tvg-name="Monza vs AC Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l7oqdehn42er510/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 02:45 WIB] Monza vs AC Milan (Server 1)
-https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=0186b6ce17c4baef228057e0be8be676&wsABSTime=1798897651
+https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=f57a0c6d20123ef4be86dd8fac96b142&wsABSTime=1798922407
 
 #EXTINF:-1 tvg-id="k82rekhgdv59rep_srv2" tvg-name="Monza vs AC Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l7oqdehn42er510/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 02:45 WIB] Monza vs AC Milan (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001798854451-0-0-c2738f85019edf2c133b19f36a575817
+https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001798879207-0-0-b45379f305465865cde0499c378d2ea5
 
 #EXTINF:-1 tvg-id="k82rekhgdv59rep_srv3" tvg-name="Monza vs AC Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l7oqdehn42er510/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 02:45 WIB] Monza vs AC Milan (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-19.m3u8?auth_key=3000001798854451-0-0-a50c92e28a0d1aa5528060d218a26840
+https://live2.vortexstreamnodecdn.com/livecdn/channel-19.m3u8?auth_key=3000001798879207-0-0-72c6e747637434bdf51212e4d765f38e
 
 #EXTINF:-1 tvg-id="k82rekhgdv59rep_srv4" tvg-name="Monza vs AC Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l7oqdehn42er510/image/small" group-title="UPCOMING | Serie A Italia" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 02:45 WIB] Monza vs AC Milan (Server 4)
 https://live1080.nyxelledgepipeline.com/live/channel19.m3u8
@@ -245,10 +255,28 @@ https://live1080.nyxelledgepipeline.com/live/channel19.m3u8
 https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="4jwq2ghnj1e3m0v_srv2" tvg-name="Espanyol vs Barcelona" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehzzpr510/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 03:00 WIB] Espanyol vs Barcelona (Server 2)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798854453-0-0-85a3701311c5a37b2d5dff6e5dc2c62a
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798879209-0-0-b2cf4f00e7573a85931d4f4e2b720488
 
 #EXTINF:-1 tvg-id="4jwq2ghnj1e3m0v_srv3" tvg-name="Espanyol vs Barcelona" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehzzpr510/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 03:00 WIB] Espanyol vs Barcelona (Server 3)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-3.m3u8?auth_key=3000001798854453-0-0-54d051df96202e0b25678c659d290193
+https://live2.vortexstreamnodecdn.com/livecdn/channel-3.m3u8?auth_key=3000001798879209-0-0-34e1a2d4bd2dc5822d8164276ed3ecce
 
 #EXTINF:-1 tvg-id="4jwq2ghnj1e3m0v_srv4" tvg-name="Espanyol vs Barcelona" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehzzpr510/image/small" group-title="UPCOMING | La Liga" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 03:00 WIB] Espanyol vs Barcelona (Server 4)
-https://live1.zelvarmediatransit.com/live/channel3.m3u8?wsSecret=64d1a972aff1b192458e54568606f495&wsABSTime=1798897653
+https://live1.zelvarmediatransit.com/live/channel3.m3u8?wsSecret=5732b901a671ebda7072a29dce87f244&wsABSTime=1798922409
+
+#EXTINF:-1 tvg-id="4wyrn4h614ggq86_srv1" tvg-name="Troyes vs Rennes" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlh47jryk0/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 03:00 WIB] Troyes vs Rennes (Server 1)
+https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
+
+#EXTINF:-1 tvg-id="4wyrn4h614ggq86_srv2" tvg-name="Troyes vs Rennes" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlh47jryk0/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 03:00 WIB] Troyes vs Rennes (Server 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-11.m3u8?auth_key=3000001798879210-0-0-e23499977898cf41ef1687900095b3ff
+
+#EXTINF:-1 tvg-id="dn1m1ghld365moe_srv1" tvg-name="Toulouse FC vs Angers" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kdj2ryoh6k5q1zp/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 03:00 WIB] Toulouse FC vs Angers (Server 1)
+https://live1080.nyxelledgepipeline.com/live/channel16.m3u8
+
+#EXTINF:-1 tvg-id="dn1m1ghld365moe_srv2" tvg-name="Toulouse FC vs Angers" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kdj2ryoh6k5q1zp/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 03:00 WIB] Toulouse FC vs Angers (Server 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-16.m3u8?auth_key=3000001798879212-0-0-1bbf2048d3c21d4a24ff006e2ffc1047
+
+#EXTINF:-1 tvg-id="k82rekhgdolkrep_srv1" tvg-name="AS Monaco vs OGC Nice" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph6ner8k0/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 03:00 WIB] AS Monaco vs OGC Nice (Server 1)
+https://live1080.nyxelledgepipeline.com/live/channel2.m3u8
+
+#EXTINF:-1 tvg-id="k82rekhgdolkrep_srv2" tvg-name="AS Monaco vs OGC Nice" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph6ner8k0/image/small" group-title="UPCOMING | Ligue 1" tvg-country="ID" tvg-language="Indonesian" catchup="false",[03/01 03:00 WIB] AS Monaco vs OGC Nice (Server 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-2.m3u8?auth_key=3000001798879213-0-0-b5d4cfbb12c5b72a76bcdc65064ce3db
